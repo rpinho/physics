@@ -1,4 +1,4 @@
-![AI for Physics: certified bounds, exact seeds and bug reports on published physics software](assets/banner.png)
+![rpinho/physics: Physics, Wave Mechanics & Experimental Audits](assets/social_preview.png)
 
 # ai-physics
 
