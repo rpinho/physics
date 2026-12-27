@@ -10,7 +10,7 @@ What was easy, what was hard, and what is still open: [RETRO.md](RETRO.md).
 
 Every result in one file, with its claim, derivation, checks and verdict copied from the result folders: [PAPER.md](PAPER.md).
 
-Sister hubs: [AI for biology](https://github.com/rpinho/ai-biology) · [math](https://github.com/rpinho/math-certificates) · [astronomy](https://github.com/rpinho/planet-hunt)
+Sister hubs: [biology](https://github.com/rpinho/biology) · [math](https://github.com/rpinho/math) · [lean](https://github.com/rpinho/lean) · [space](https://github.com/rpinho/space) · [earth](https://github.com/rpinho/earth) · [history](https://github.com/rpinho/history) · [science](https://github.com/rpinho/science) · [oss](https://github.com/rpinho/oss) · [aliens](https://github.com/rpinho/aliens)
 
 ## What this is, and what it isn't
 
@@ -19,6 +19,12 @@ A physicist I studied with put the objection plainly: a number alone isn't worth
 Brian Armstrong's November 7 [post](https://x.com/brian_armstrong/status/2119150702446420027) is the format argument: every experiment as a repo, data and code versioned, replication rewarded. Some referenced evidence isn't included in this repository.
 
 **Referee verdicts** are the separate agent's words: HOLDS, HOLDS WITH CAVEATS, CONFIRMED, CONFIRMED-MINOR. Nothing here has been refereed by a journal, and no priority is claimed.
+
+## Indexed Physics Studies
+
+| Repo | What it is | Status / DOI |
+|---|---|---|
+| [ham-radio-flare-blackouts](https://github.com/rpinho/ham-radio-flare-blackouts) | How big must a solar flare be to black out shortwave radio? Flare-by-flare census of solar X-ray flare ionospheric absorption from WSPR and Reverse Beacon Network reports, 2008-2026. | Zenodo [`10.5281/zenodo.25127487`](https://doi.org/10.5281/zenodo.25127487) |
 
 ## Results
 
