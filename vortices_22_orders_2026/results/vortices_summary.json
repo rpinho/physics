@@ -1,0 +1,818 @@
+{
+  "study": "Vortices Across 22 Orders of Magnitude: Empirical Scaling, Rossby Transition & Cosmic Spin Symmetry",
+  "span": {
+    "r_min_lab_m": 0.015,
+    "r_min_empirical_m": 0.4572,
+    "r_max_galaxy_m": 1.376459055551669e+21,
+    "r_max_galaxy_kpc": 44.61,
+    "r_max_galaxy_ly": 145491.8,
+    "decades_with_lab": 22.96,
+    "decades_empirical_only": 21.48,
+    "decades_reff_with_lab": 22.41
+  },
+  "datasets": {
+    "tornadoes": {
+      "source": "NOAA Storm Prediction Center (SPC) 1950-2025 Actual Tornadoes",
+      "file": "1950-2025_actual_tornadoes.csv",
+      "total_rows": 73458,
+      "valid_rated_n": 71439,
+      "ef_era_2007_2025_n": 22616,
+      "R_m": {
+        "n": 71439,
+        "median": 22.86,
+        "iqr_low": 9.144,
+        "iqr_high": 45.72,
+        "p05": 4.572,
+        "p95": 201.168,
+        "min": 0.4572,
+        "max": 2092.1472,
+        "geom_mean": 22.6184021118816,
+        "log10_mean": 1.3544619207262931,
+        "log10_std": 0.5361397754509074
+      },
+      "V_ms": {
+        "n": 71439,
+        "median": 43.80992,
+        "iqr_low": 33.528,
+        "iqr_high": 43.80992,
+        "p05": 33.528,
+        "p95": 54.98592,
+        "min": 33.528,
+        "max": 96.1136,
+        "geom_mean": 40.86830798411751,
+        "log10_mean": 1.6113866575703528,
+        "log10_std": 0.09321835462205956
+      },
+      "T_s": {
+        "n": 71439,
+        "median": 3.2785637618631887,
+        "iqr_low": 1.5081393304570667,
+        "iqr_high": 6.557127523726377,
+        "p05": 0.6557127523726377,
+        "p95": 26.22851009490551,
+        "min": 0.05224378027034023,
+        "max": 214.199499108395,
+        "geom_mean": 3.4774038572011348,
+        "log10_mean": 0.5412551315140552,
+        "log10_std": 0.5024896092050378
+      },
+      "Gamma_m2s": {
+        "n": 71439,
+        "median": 4815.747881342619,
+        "iqr_low": 1926.2991525370473,
+        "iqr_high": 12585.154463242043,
+        "p05": 963.1495762685237,
+        "p95": 69500.87342353667,
+        "min": 96.31495762685236,
+        "max": 1034037.385081887,
+        "geom_mean": 5808.024593262307,
+        "log10_mean": 3.764028446654761,
+        "log10_std": 0.5829024219875529
+      },
+      "Ro": {
+        "n": 71439,
+        "median": 20715.731982908343,
+        "iqr_low": 9890.530988362909,
+        "iqr_high": 49836.96297876838,
+        "p05": 2644.3421317043717,
+        "p95": 114321.16719492382,
+        "min": 337.9756908461594,
+        "max": 1626219.3129099235,
+        "geom_mean": 20758.954258411704,
+        "log10_mean": 4.317205471949043,
+        "log10_std": 0.5034238961883712
+      },
+      "ef_era_R_m": {
+        "n": 22616,
+        "median": 34.29,
+        "iqr_low": 22.86,
+        "iqr_high": 91.44,
+        "p05": 9.144,
+        "p95": 320.04,
+        "min": 0.4572,
+        "max": 2092.1472,
+        "geom_mean": 40.645568086397915,
+        "log10_mean": 1.6090131978869469,
+        "log10_std": 0.49591760022808096
+      },
+      "ef_era_Ro": {
+        "n": 22616,
+        "median": 11962.37746084273,
+        "iqr_low": 5649.551837339777,
+        "iqr_high": 21711.616808725576,
+        "p05": 1853.7321196871012,
+        "p95": 51888.77690045065,
+        "min": 340.1269300477329,
+        "max": 1623717.438438195,
+        "geom_mean": 11176.27544930946,
+        "log10_mean": 4.048297096814159,
+        "log10_std": 0.44531363927883294
+      },
+      "frac_Ro_gt_100": 1.0,
+      "frac_Ro_gt_10": 1.0,
+      "proxy_note": "Wind speeds are NWS damage-based EF/F-scale midpoints (EF5 proxied at 215 mph); damage path width is a proxy for funnel diameter (average width pre-1995, max width 1995+)."
+    },
+    "hurricanes": {
+      "source": "NOAA NCEI IBTrACS v04r01 (since 1980, main tracks, NATURE=TS)",
+      "file": "ibtracs.since1980.list.v04r01.csv",
+      "total_track_observations": 312689,
+      "total_unique_storms_all": 5024,
+      "total_unique_ts_main_storms": 4746,
+      "nh_storms": 3446,
+      "sh_storms": 1300,
+      "spin_direction_note": "IBTrACS records hemisphere (NH/SH) and equatorial genesis gap, not observed spin sense; cyclonic rotation (CCW in NH, CW in SH) follows established geostrophic/gradient-wind dynamics.",
+      "genesis_within_5deg_equator_n": 99,
+      "genesis_within_5deg_equator_frac": 0.020859671302149177,
+      "genesis_within_3deg_equator_n": 18,
+      "core_peak_storms_n": 2157,
+      "core_hurricane_ge64kt_n": 1147,
+      "core_hurricane_ge64kt_Ro_med": 40.98100900252189,
+      "core_obs_n": 70500,
+      "core_R_m": {
+        "n": 2157,
+        "median": 37040.0,
+        "iqr_low": 27780.0,
+        "iqr_high": 55560.0,
+        "p05": 9260.0,
+        "p95": 92600.0,
+        "min": 9260.0,
+        "max": 277800.0,
+        "geom_mean": 36930.38576610084,
+        "log10_mean": 4.567383844212416,
+        "log10_std": 0.26764044531593506
+      },
+      "core_V_ms": {
+        "n": 2157,
+        "median": 33.43888888888889,
+        "iqr_low": 23.150000000000002,
+        "iqr_high": 54.01666666666667,
+        "p05": 18.005555555555556,
+        "p95": 72.02222222222223,
+        "min": 18.005555555555556,
+        "max": 95.17222222222223,
+        "geom_mean": 35.37911522531716,
+        "log10_mean": 1.5487469677040826,
+        "log10_std": 0.19677021888928636
+      },
+      "core_T_s": {
+        "n": 2157,
+        "median": 6462.704887384717,
+        "iqr_low": 3015.928947446201,
+        "iqr_high": 15079.644737231007,
+        "p05": 1413.7166941154069,
+        "p95": 29082.171993231226,
+        "min": 611.3369488066623,
+        "max": 84823.0016469244,
+        "geom_mean": 6558.684572981948,
+        "log10_mean": 3.8168167448664474,
+        "log10_std": 0.42449139672691033
+      },
+      "core_Gamma_m2s": {
+        "n": 2157,
+        "median": 8380836.495825303,
+        "iqr_low": 6285627.371868977,
+        "iqr_high": 10775361.208918247,
+        "p05": 3591787.0696394155,
+        "p95": 17509961.96449215,
+        "min": 1496577.9456830898,
+        "max": 46094600.727039166,
+        "geom_mean": 8209386.073418315,
+        "log10_mean": 6.914310680274612,
+        "log10_std": 0.20126328062052537
+      },
+      "core_Ro": {
+        "n": 2157,
+        "median": 20.337544450301564,
+        "iqr_low": 9.147125961686752,
+        "iqr_high": 43.991163668779684,
+        "p05": 4.074505694920035,
+        "p95": 114.23977280260492,
+        "min": 1.16036967900734,
+        "max": 432.03460132402967,
+        "geom_mean": 20.595521052484013,
+        "log10_mean": 1.3137727837824131,
+        "log10_std": 0.4521117641451935
+      },
+      "outer_peak_storms_n": 2125,
+      "outer_R_m": {
+        "n": 2125,
+        "median": 333360.0,
+        "iqr_low": 277800.0,
+        "iqr_high": 388920.0,
+        "p05": 185200.0,
+        "p95": 555600.0,
+        "min": 74080.0,
+        "max": 916740.0,
+        "geom_mean": 327467.29343202413,
+        "log10_mean": 5.515167930308524,
+        "log10_std": 0.13534928590739423
+      },
+      "outer_V_ms": {
+        "n": 2125,
+        "median": 9.793241929171687,
+        "iqr_low": 7.960855501523855,
+        "iqr_high": 12.144094983746253,
+        "p05": 5.90941487070697,
+        "p95": 16.97033785244028,
+        "min": 3.4102049111742536,
+        "max": 34.38734107320441,
+        "geom_mean": 9.889213636995091,
+        "log10_mean": 0.9951617590702294,
+        "log10_std": 0.13794152871463233
+      },
+      "outer_T_s": {
+        "n": 2125,
+        "median": 211373.1836884959,
+        "iqr_low": 154890.82149220505,
+        "iqr_high": 282314.7337624535,
+        "p05": 91499.75171530375,
+        "p95": 454559.30248654954,
+        "min": 24934.328013068043,
+        "max": 956519.9455111229,
+        "geom_mean": 208058.77617779485,
+        "log10_mean": 5.31818603959641,
+        "log10_std": 0.2073781267575743
+      },
+      "outer_Gamma_m2s": {
+        "n": 2125,
+        "median": 19973659.104697827,
+        "iqr_low": 15359014.202996612,
+        "iqr_high": 27085511.64712084,
+        "p05": 10656597.860432759,
+        "p95": 40915034.810250625,
+        "min": 4755633.12016615,
+        "max": 74275421.71806842,
+        "geom_mean": 20347429.74968743,
+        "log10_mean": 7.308509557736868,
+        "log10_std": 0.17801376806882666
+      },
+      "outer_Ro_rankine": {
+        "n": 2125,
+        "median": 0.6577779350209463,
+        "iqr_low": 0.4482548207645554,
+        "iqr_high": 0.9350141843491107,
+        "p05": 0.2581612387953111,
+        "p95": 1.724632048671292,
+        "min": 0.08297803591722862,
+        "max": 14.49908623381347,
+        "geom_mean": 0.6521900719909917,
+        "log10_mean": -0.18562581655788435,
+        "log10_std": 0.24983297184917236
+      },
+      "outer_Ro_vmax": {
+        "n": 2125,
+        "median": 2.331720818219099,
+        "iqr_low": 1.5468193947830757,
+        "iqr_high": 3.4662244268164515,
+        "p05": 0.90766304784607,
+        "p95": 5.82492153866975,
+        "min": 0.3404823936856563,
+        "max": 19.22262184616878,
+        "geom_mean": 2.32444534168667,
+        "log10_mean": 0.3663193383947956,
+        "log10_std": 0.25038885345354894
+      },
+      "outer_frac_Ro_lt_1": 0.7896470588235294,
+      "outer_rankine_sensitivity": {
+        "alpha_0.4": {
+          "median_V_ms": 14.785726580466285,
+          "median_Ro": 1.002419870936892,
+          "frac_Ro_lt_1": 0.4978823529411765
+        },
+        "alpha_0.5": {
+          "median_V_ms": 12.014833704892839,
+          "median_Ro": 0.8087677037045164,
+          "frac_Ro_lt_1": 0.6611764705882353
+        },
+        "alpha_0.6": {
+          "median_V_ms": 9.793241929171687,
+          "median_Ro": 0.6577779350209463,
+          "frac_Ro_lt_1": 0.7896470588235294
+        },
+        "alpha_0.7": {
+          "median_V_ms": 7.952809845992604,
+          "median_Ro": 0.5324668618282106,
+          "frac_Ro_lt_1": 0.8635294117647059
+        },
+        "alpha_0.8": {
+          "median_V_ms": 6.466768718750965,
+          "median_Ro": 0.4230917655155039,
+          "frac_Ro_lt_1": 0.9087058823529411
+        }
+      }
+    },
+    "ocean_eddies": {
+      "source": "AVISO+ py-eddy-tracker Global Satellite Altimetry Snapshot (2019-02-23)",
+      "files": [
+        "Anticyclonic_20190223.nc",
+        "Cyclonic_20190223.nc"
+      ],
+      "total_eddies": 6497,
+      "anticyclonic_total": 3137,
+      "cyclonic_total": 3360,
+      "non_equatorial_valid_n": 6272,
+      "nh_valid_n": 2410,
+      "sh_valid_n": 3862,
+      "R_m": {
+        "n": 6272,
+        "median": 46700.0,
+        "iqr_low": 36000.0,
+        "iqr_high": 63512.5,
+        "p05": 27550.0,
+        "p95": 100850.0,
+        "min": 14150.0,
+        "max": 270950.0,
+        "geom_mean": 48788.64234568378,
+        "log10_mean": 4.68831873305423,
+        "log10_std": 0.17509190797571655
+      },
+      "R_eff_m": {
+        "n": 6272,
+        "median": 54050.0,
+        "iqr_low": 39237.5,
+        "iqr_high": 77550.0,
+        "p05": 28127.5,
+        "p95": 125072.49999999999,
+        "min": 14150.0,
+        "max": 270950.0,
+        "geom_mean": 55962.244338371835,
+        "log10_mean": 4.747895123336322,
+        "log10_std": 0.20108541375195052
+      },
+      "V_ms": {
+        "n": 6272,
+        "median": 0.12100000000000001,
+        "iqr_low": 0.0762,
+        "iqr_high": 0.1887,
+        "p05": 0.0403,
+        "p95": 0.36848,
+        "min": 0.0073,
+        "max": 1.697,
+        "geom_mean": 0.12029583071790503,
+        "log10_mean": -0.9197494244272796,
+        "log10_std": 0.29386653297527915
+      },
+      "T_s": {
+        "n": 6272,
+        "median": 2516913.328186952,
+        "iqr_low": 1650566.1750610757,
+        "iqr_high": 3889494.5155344536,
+        "p05": 867706.4891816349,
+        "p95": 7332354.569246637,
+        "min": 108854.24162114308,
+        "max": 72256631.03256525,
+        "geom_mean": 2548285.1642838623,
+        "log10_mean": 6.406248025839625,
+        "log10_std": 0.2855783441460961
+      },
+      "Gamma_m2s": {
+        "n": 6272,
+        "median": 35581.88259808048,
+        "iqr_low": 19529.318031959254,
+        "iqr_high": 66449.7661495413,
+        "p05": 8924.802914728525,
+        "p95": 177483.15855757063,
+        "min": 1966.7626648533542,
+        "max": 918786.2604780539,
+        "geom_mean": 36876.45602803565,
+        "log10_mean": 4.566749176985066,
+        "log10_std": 0.39047975650185646
+      },
+      "Ro": {
+        "n": 6272,
+        "median": 0.032050436682606334,
+        "iqr_low": 0.01925574669180843,
+        "iqr_high": 0.0532727949819903,
+        "p05": 0.008483823973094566,
+        "p95": 0.11300699455024925,
+        "min": 0.0006427575326739003,
+        "max": 1.059925803058278,
+        "geom_mean": 0.03162111897417603,
+        "log10_mean": -1.5000227657854812,
+        "log10_std": 0.3491972718547934
+      },
+      "frac_Ro_lt_0_2": 0.9869260204081632,
+      "frac_Ro_lt_1_0": 0.9998405612244898
+    },
+    "sparc_galaxies": {
+      "source": "SPARC Galaxy Rotation Curve Catalog (Lelli, McGaugh & Schombert 2016, AJ 152, 157)",
+      "file": "SPARC_Lelli2016c.mrt",
+      "total_galaxies": 175,
+      "valid_vflat_n": 135,
+      "radius_definition": "R_opt = 3.2 * R_disk (optical disk radius); Reff sensitivity also reported",
+      "r_max_kpc": 44.608000000000004,
+      "r_max_ly": 145491.83697188488,
+      "R_m": {
+        "n": 135,
+        "median": 2.438919560410777e+20,
+        "iqr_low": 1.500873575637401e+20,
+        "iqr_high": 3.717624350180799e+20,
+        "p05": 5.2333091782093595e+19,
+        "p95": 7.304909679319402e+20,
+        "min": 1.9748336521544753e+19,
+        "max": 1.376459055551669e+21,
+        "geom_mean": 2.3361303549423177e+20,
+        "log10_mean": 20.368497072538236,
+        "log10_std": 0.3406979192236331
+      },
+      "R_eff_m": {
+        "n": 135,
+        "median": 1.0553017328700475e+20,
+        "iqr_low": 6.1867835508901904e+19,
+        "iqr_high": 1.5906667932588e+20,
+        "p05": 2.4839704531005506e+19,
+        "p95": 2.9872444666417925e+20,
+        "min": 9.874168260772375e+18,
+        "max": 3.81389749072333e+20,
+        "geom_mean": 9.45470341823947e+19,
+        "log10_mean": 19.975647910141163,
+        "log10_std": 0.3233649407545928
+      },
+      "V_ms": {
+        "n": 135,
+        "median": 113000.0,
+        "iqr_low": 79550.0,
+        "iqr_high": 182550.0,
+        "p05": 46730.0,
+        "p95": 266250.0,
+        "min": 18600.0,
+        "max": 332000.0,
+        "geom_mean": 116495.66893124436,
+        "log10_mean": 5.066309779488853,
+        "log10_std": 0.24807444711383483
+      },
+      "T_s": {
+        "n": 135,
+        "median": 1.2768651266641154e+16,
+        "iqr_low": 9214404950188456.0,
+        "iqr_high": 1.832290313193251e+16,
+        "p05": 4899848903448497.0,
+        "p95": 2.8369837692735652e+16,
+        "min": 2476695765936288.0,
+        "max": 4.428410149570812e+16,
+        "geom_mean": 1.2599901830249952e+16,
+        "log10_mean": 16.100367161407497,
+        "log10_std": 0.234308478030997
+      },
+      "T_Myr": {
+        "n": 135,
+        "median": 404.6141426040369,
+        "iqr_low": 291.98687321559487,
+        "iqr_high": 580.6177634526234,
+        "p05": 155.26684232794943,
+        "p95": 898.9859080771558,
+        "min": 78.48175291962278,
+        "max": 1403.2784969613697,
+        "geom_mean": 399.26679564510493,
+        "log10_mean": 2.60126319432227,
+        "log10_std": 0.234308478030997
+      },
+      "Gamma_m2s": {
+        "n": 135,
+        "median": 1.9856605527336798e+26,
+        "iqr_low": 7.893629640074722e+25,
+        "iqr_high": 3.915363019027899e+26,
+        "p05": 1.953014458067186e+25,
+        "p95": 1.0703770353630918e+27,
+        "min": 6.116024348580281e+24,
+        "max": 2.1768393588775545e+27,
+        "geom_mean": 1.709963027993743e+26,
+        "log10_mean": 26.232986720385203,
+        "log10_std": 0.5480251308754863
+      },
+      "note_rossby": "Galaxies are self-gravitating extragalactic disks; Earth Coriolis Rossby number is not physically applicable."
+    },
+    "galaxy_zoo_1": {
+      "source": "SDSS Galaxy Zoo 1 Data Release Table 2 (Lintott et al. 2011, MNRAS 410, 166)",
+      "file": "GalaxyZoo1_DR_table2.csv.gz",
+      "total_galaxies_in_catalog": 667944,
+      "thresholds": {
+        "clean_80pct (P>=0.8)": {
+          "n_cw": 14777,
+          "n_acw": 15948,
+          "n_total": 30725,
+          "frac_cw": 0.480944,
+          "frac_acw": 0.519056,
+          "asymmetry_acw_minus_cw": 0.038112,
+          "z_score_raw": 6.681,
+          "p_value_raw": 2.461985569026435e-11
+        },
+        "superclean_95pct (P>=0.95)": {
+          "n_cw": 5226,
+          "n_acw": 6070,
+          "n_total": 11296,
+          "frac_cw": 0.462642,
+          "frac_acw": 0.537358,
+          "asymmetry_acw_minus_cw": 0.074717,
+          "z_score_raw": 7.941,
+          "p_value_raw": 2.099687560707183e-15
+        },
+        "majority_50pct (P>0.5)": {
+          "n_cw": 30356,
+          "n_acw": 32189,
+          "n_total": 62545,
+          "frac_cw": 0.485347,
+          "frac_acw": 0.514653,
+          "asymmetry_acw_minus_cw": 0.029307,
+          "z_score_raw": 7.329,
+          "p_value_raw": 2.3734055687108283e-13
+        },
+        "spiral_flag_plurality (SPIRAL=1, P_CW!=P_ACW)": {
+          "n_cw": 75873,
+          "n_acw": 85299,
+          "n_total": 161172,
+          "frac_cw": 0.470758,
+          "frac_acw": 0.529242,
+          "asymmetry_acw_minus_cw": 0.058484,
+          "z_score_raw": 23.479,
+          "p_value_raw": 6.033928912744854e-122
+        }
+      },
+      "hemisphere_split_clean80": {
+        "North_DEC_ge_0": {
+          "n_cw": 13716,
+          "n_acw": 14771,
+          "n_total": 28487,
+          "frac_acw": 0.518517,
+          "asymmetry": 0.037034
+        },
+        "South_DEC_lt_0": {
+          "n_cw": 1061,
+          "n_acw": 1177,
+          "n_total": 2238,
+          "frac_acw": 0.525916,
+          "asymmetry": 0.051832
+        }
+      },
+      "north_vs_south_diff_z": -0.675,
+      "north_vs_south_diff_p": 0.5,
+      "sky_dipole_3d_clean80": {
+        "n": 30725,
+        "monopole_acw": 0.521906,
+        "monopole_se": 0.005806,
+        "dipole_vec": [
+          0.000941,
+          -0.003428,
+          -0.006584
+        ],
+        "dipole_amplitude": 0.007482,
+        "dipole_chi2_3dof": 0.8192,
+        "dipole_p_value": 0.8449
+      },
+      "land_2008_mirrored_control": {
+        "citation": "Land et al. (2008, MNRAS 388, 1686; arXiv:0803.3247)",
+        "mirrored_clean_cw": 864,
+        "mirrored_clean_acw": 905,
+        "mirrored_clean_frac_acw": 0.511588,
+        "joint_agreed_cw": 739,
+        "joint_agreed_acw": 739,
+        "bias_subtracted_gz1_clean80_acw": 0.507468
+      },
+      "bias_control_note": "Raw GZ1 clean spirals (P>=0.8) show a 3.8% asymmetry (51.91% ACW vs 48.09% CW), with no significant 3D sky dipole (chi2=0.82, 3 dof, p=0.84) and no North/South difference (p=0.50). Land et al. (2008, arXiv:0803.3247) found 864 CW vs 905 ACW (51.16% ACW) on mirrored clean images and 739 vs 739 under joint original+mirrored agreement, consistent with human click bias and 50/50 isotropy."
+    },
+    "lab_benchmarks": [
+      {
+        "name": "Everyday Bathtub Drain Funnel (illustrative; Andersen et al. 2003 / Shapiro 1962)",
+        "regime": "Bathtub Drain (Lab)",
+        "R_m": 0.05,
+        "V_ms": 0.3,
+        "f_s": 9.826661186407541e-05,
+        "T_s": 1.0471975511965979,
+        "Gamma_m2s": 0.09424777960769379,
+        "Ro": 61058.378692239174
+      },
+      {
+        "name": "Shapiro (1962) Settled Tank Float Core (illustrative; ~1 rev / 3.5 s at R=1.5 cm)",
+        "regime": "Bathtub Drain (Lab)",
+        "R_m": 0.015,
+        "V_ms": 0.026927937030769653,
+        "f_s": 9.826661186407541e-05,
+        "T_s": 3.5,
+        "Gamma_m2s": 0.0025378982745658347,
+        "Ro": 18268.624184727825
+      }
+    ]
+  },
+  "regime_medians": [
+    {
+      "regime": "Bathtub Drain (Lab)",
+      "n": 2,
+      "R_med_m": 0.0325,
+      "V_med_ms": 0.16346396851538483,
+      "T_med_s": 2.273598775598299,
+      "Gamma_med_m2s": 0.048392838941129813,
+      "Ro_med": 39663.5014384835
+    },
+    {
+      "regime": "Tornadoes",
+      "n": 71439,
+      "R_med_m": 22.86,
+      "V_med_ms": 43.80992,
+      "T_med_s": 3.2785637618631887,
+      "Gamma_med_m2s": 4815.747881342619,
+      "Ro_med": 20715.731982908343
+    },
+    {
+      "regime": "Tropical Cyclone Core (RMW)",
+      "n": 2157,
+      "R_med_m": 37040.0,
+      "V_med_ms": 33.43888888888889,
+      "T_med_s": 6462.704887384717,
+      "Gamma_med_m2s": 8380836.495825303,
+      "Ro_med": 20.337544450301564
+    },
+    {
+      "regime": "Ocean Eddies",
+      "n": 6272,
+      "R_med_m": 46700.0,
+      "V_med_ms": 0.12100000000000001,
+      "T_med_s": 2516913.328186952,
+      "Gamma_med_m2s": 35581.88259808048,
+      "Ro_med": 0.032050436682606334
+    },
+    {
+      "regime": "Tropical Cyclone Outer (ROCI)",
+      "n": 2125,
+      "R_med_m": 333360.0,
+      "V_med_ms": 9.793241929171687,
+      "T_med_s": 211373.1836884959,
+      "Gamma_med_m2s": 19973659.104697827,
+      "Ro_med": 0.6577779350209463
+    },
+    {
+      "regime": "Spiral Galaxies",
+      "n": 135,
+      "R_med_m": 2.438919560410777e+20,
+      "V_med_ms": 113000.0,
+      "T_med_s": 1.2768651266641154e+16,
+      "Gamma_med_m2s": 1.9856605527336798e+26,
+      "Ro_med": null
+    }
+  ],
+  "power_law_fits": {
+    "regime_medians_all_6": {
+      "Gamma_vs_R": {
+        "slope": 1.2458675004571744,
+        "slope_se": 0.0716813291042008,
+        "intercept_log10": 0.6352028342036711,
+        "r_squared": 0.9869318075380994,
+        "p_value": 6.43226584418674e-05,
+        "n_points": 6,
+        "max_point_leverage": 0.9006
+      },
+      "T_vs_R": {
+        "slope": 0.7468652727032747,
+        "slope_se": 0.07518950108970021,
+        "intercept_log10": 1.0600593919670542,
+        "r_squared": 0.9610389325950472,
+        "p_value": 0.0005767958276949241,
+        "n_points": 6,
+        "max_point_leverage": 0.9006
+      },
+      "V_vs_R": {
+        "slope": 0.2452940581785966,
+        "slope_se": 0.07356773043857645,
+        "intercept_log10": -0.18065505285715044,
+        "r_squared": 0.7354024925271195,
+        "p_value": 0.02899027830489961,
+        "n_points": 6,
+        "max_point_leverage": 0.9006
+      }
+    },
+    "regime_medians_empirical_5": {
+      "Gamma_vs_R": {
+        "slope": 1.2420856737663282,
+        "slope_se": 0.09379595485227106,
+        "intercept_log10": 0.6821007112527635,
+        "r_squared": 0.9831802508839418,
+        "p_value": 0.0009305161268666702,
+        "n_points": 5,
+        "max_point_leverage": 0.9641
+      },
+      "T_vs_R": {
+        "slope": 0.7628701215323854,
+        "slope_se": 0.09654421818291342,
+        "intercept_log10": 0.8615856135694955,
+        "r_squared": 0.9541550466728367,
+        "p_value": 0.0042248145914674535,
+        "n_points": 5,
+        "max_point_leverage": 0.9641
+      },
+      "V_vs_R": {
+        "slope": 0.2358460491106179,
+        "slope_se": 0.09568694812128412,
+        "intercept_log10": -0.06349168080171363,
+        "r_squared": 0.6694243013284441,
+        "p_value": 0.0904835900930984,
+        "n_points": 5,
+        "max_point_leverage": 0.9641
+      }
+    },
+    "terrestrial_only_5_with_lab": {
+      "V_vs_R": {
+        "slope": 0.127163474580753,
+        "slope_se": 0.23494419287846982,
+        "intercept_log10": 0.11846398289841531,
+        "r_squared": 0.088963127421375,
+        "p_value": 0.6259433092190577,
+        "n_points": 5,
+        "max_point_leverage": 0.3959
+      }
+    },
+    "terrestrial_empirical_4_no_lab": {
+      "V_vs_R": {
+        "slope": -0.26541224411912806,
+        "slope_se": 0.41757929482490025,
+        "intercept_log10": 1.8794938936336278,
+        "r_squared": 0.16804765275756814,
+        "p_value": 0.5900638430711824,
+        "n_points": 4,
+        "max_point_leverage": 0.4715
+      }
+    },
+    "balanced_individual_empirical": {
+      "n_per_regime": 135,
+      "Gamma_vs_R": {
+        "slope": 1.2373102242024039,
+        "slope_se": 0.0065553905241908,
+        "intercept_log10": 0.7217700698544629,
+        "r_squared": 0.981459251110597,
+        "p_value": 0.0,
+        "n_points": 675,
+        "max_point_leverage": 0.0078
+      },
+      "T_vs_R": {
+        "slope": 0.7626897757975949,
+        "slope_se": 0.0065553905241907025,
+        "intercept_log10": 0.8745896668617741,
+        "r_squared": 0.9526365225631201,
+        "p_value": 0.0,
+        "n_points": 675,
+        "max_point_leverage": 0.0078
+      },
+      "V_vs_R": {
+        "slope": 0.23731022420240452,
+        "slope_se": 0.006555390524190637,
+        "intercept_log10": -0.07640979850365515,
+        "r_squared": 0.6607001289670863,
+        "p_value": 4.157693186232426e-160,
+        "n_points": 675,
+        "max_point_leverage": 0.0078
+      }
+    }
+  },
+  "rossby_crossover": {
+    "terrestrial_fit": {
+      "slope": -0.813234216981825,
+      "slope_se": 0.2485356646223976,
+      "intercept_log10": 4.089206614050467,
+      "r_squared": 0.7811282346513528,
+      "p_value": 0.04670290801711578,
+      "n_points": 5,
+      "max_point_leverage": 0.3959
+    },
+    "R_crossover_Ro_eq_1_m": 106739.66213848323,
+    "R_crossover_Ro_eq_1_km": 106.7,
+    "loo_crossover_km": {
+      "drop_Bathtub Drain (Lab)": 71.5,
+      "drop_Tornadoes": 58.5,
+      "drop_Tropical Cyclone Core (RMW)": 38.4,
+      "drop_Ocean Eddies": 1409.4,
+      "drop_Tropical Cyclone Outer (ROCI)": 74.6
+    },
+    "core_to_eddy_Ro_ratio_at_40km": 634.5,
+    "note": "Ro = V/(fR) crosses unity along the velocity-dependent locus R = V/f, not a single universal radius. Across terrestrial catalogs, the transition spans roughly an order-of-magnitude band of 10-1,000 km (median fit ~O(100 km), LOO range 38.4-1,409.4 km)."
+  },
+  "raw_sources_manifest": [
+    {
+      "file": "1950-2025_actual_tornadoes.csv",
+      "bytes": 9023445,
+      "sha256": "2b2679ead1920ab96eaa390baeb41aeeaeef49d067f613dfcc5e233403b82d76"
+    },
+    {
+      "file": "Anticyclonic_20190223.nc",
+      "bytes": 909431,
+      "sha256": "ba558939ef05c0da54dee1d9f40ef5adca72f319bc7282d624d0580043f57546"
+    },
+    {
+      "file": "Cyclonic_20190223.nc",
+      "bytes": 959238,
+      "sha256": "5a9834a8073b31d3c90039d415056f6d23fd59a06ff1a1c3463af99599473618"
+    },
+    {
+      "file": "GalaxyZoo1_DR_table2.csv.gz",
+      "bytes": 20384458,
+      "sha256": "5121e43f502856c9f73e31934a6e7d7282669c3ae065564a31f5d5115f45541d"
+    },
+    {
+      "file": "SPARC_Lelli2016c.mrt",
+      "bytes": 28259,
+      "sha256": "5aa0501f6b0d881fa579030e315e7b5b6ef561a5bd3a07472f9929c7e5728243"
+    },
+    {
+      "file": "ibtracs.since1980.list.v04r01.csv",
+      "bytes": 145507839,
+      "sha256": "aff81905546db64b2fc25f18dbeafe2e0804f5a0fb65b94a41fcf1ea4c12d50e"
+    }
+  ]
+}
