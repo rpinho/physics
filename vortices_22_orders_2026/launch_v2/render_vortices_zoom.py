@@ -26,11 +26,11 @@ from matplotlib.transforms import Affine2D
 from PIL import Image, ImageDraw, ImageFont
 
 HERE = Path(__file__).resolve().parent
-AUDIO_PATH = HERE / "vo_charon_master.wav"
+AUDIO_PATH = HERE / "vo_charon_v2_master.wav"
 QC_DIR = HERE / "qc_kf"
 
 FPS = 30
-DURATION = 27.79
+DURATION = 28.50
 N_FRAMES = int(round(DURATION * FPS))
 
 BG_DARK = "#0B1120"
@@ -52,8 +52,8 @@ REGIMES = [
     {
         "idx": 0,
         "t_start": 0.00,
-        "t_mid": 7.80,
-        "t_end": 9.85,
+        "t_mid": 11.00,
+        "t_end": 14.31,
         "log_r": -9.89,
         "log_gamma": -7.00,
         "exp_label": "10^-10 m",
@@ -65,16 +65,16 @@ REGIMES = [
         "extra_label": "QUANTUM ANOMALY",
         "extra_val": "+4.7 dex above classical",
         "callout": "+4.7 DEX QUANTUM JUMP",
-        "mute_hook": "1 atom wide: spins at 277 mph",
+        "mute_hook": "1 atom wide: +4.7 dex jump at 277 mph",
         "color": "#38BDF8",
         "color2": "#A78BFA",
         "morph": "quantum",
     },
     {
         "idx": 1,
-        "t_start": 9.85,
-        "t_mid": 10.80,
-        "t_end": 11.75,
+        "t_start": 14.31,
+        "t_mid": 14.75,
+        "t_end": 15.20,
         "log_r": -4.40,
         "log_gamma": -8.50,
         "exp_label": "10^-5 m",
@@ -93,9 +93,9 @@ REGIMES = [
     },
     {
         "idx": 2,
-        "t_start": 11.75,
-        "t_mid": 12.85,
-        "t_end": 13.91,
+        "t_start": 15.20,
+        "t_mid": 15.65,
+        "t_end": 16.10,
         "log_r": -1.49,
         "log_gamma": -1.32,
         "exp_label": "10^-1 m",
@@ -114,9 +114,9 @@ REGIMES = [
     },
     {
         "idx": 3,
-        "t_start": 13.91,
-        "t_mid": 15.20,
-        "t_end": 16.50,
+        "t_start": 16.10,
+        "t_mid": 16.75,
+        "t_end": 17.39,
         "log_r": 1.36,
         "log_gamma": 3.68,
         "exp_label": "10^2 m",
@@ -135,9 +135,9 @@ REGIMES = [
     },
     {
         "idx": 4,
-        "t_start": 16.50,
-        "t_mid": 18.70,
-        "t_end": 20.83,
+        "t_start": 17.39,
+        "t_mid": 19.30,
+        "t_end": 21.29,
         "log_r": 4.62,
         "log_gamma": 6.92,
         "exp_label": "10^5 m",
@@ -149,15 +149,15 @@ REGIMES = [
         "extra_label": "CORIOLIS SPLIT",
         "extra_val": "4,746 cyclones vs 6,497 eddies",
         "callout": "634x ROSSBY CLIFF",
-        "mute_hook": "Same 25-mi size: 634x Rossby split",
+        "mute_hook": "Same 25-mi size: 634x Rossby cliff",
         "color": "#FB7185",
         "color2": "#2DD4BF",
         "morph": "hurricane_eddy",
     },
     {
         "idx": 5,
-        "t_start": 20.83,
-        "t_mid": 21.45,
+        "t_start": 21.29,
+        "t_mid": 21.67,
         "t_end": 22.05,
         "log_r": 6.79,
         "log_gamma": 9.59,
@@ -178,8 +178,8 @@ REGIMES = [
     {
         "idx": 6,
         "t_start": 22.05,
-        "t_mid": 22.70,
-        "t_end": 23.35,
+        "t_mid": 22.45,
+        "t_end": 22.85,
         "log_r": 13.10,
         "log_gamma": 17.40,
         "exp_label": "10^13 m",
@@ -198,9 +198,9 @@ REGIMES = [
     },
     {
         "idx": 7,
-        "t_start": 23.35,
+        "t_start": 22.85,
         "t_mid": 25.50,
-        "t_end": 27.80,
+        "t_end": 28.55,
         "log_r": 20.39,
         "log_gamma": 26.30,
         "exp_label": "10^21 m",
@@ -281,35 +281,30 @@ def lerp_hex(c1, c2, u):
 
 def get_scale_state(t):
     """Return continuous log10(R), active regime index, and smooth morph blend."""
-    # During intro hook (0.0 -> 6.16s), do a sweeping logarithmic preview then lock to He-4 at 6.16s
-    if t < 6.16:
-        if t < 2.40:
-            # Sweep slightly around 10^-10 -> 10^21 teaser? Better: start at quantum core and subtly pulse
-            # Actually: start right at 10^-10 m so the continuous zoom-out is strictly monotonic!
-            log_r = -10.0 + 0.11 * smoothstep(t / 6.16)
-        else:
-            log_r = -10.0 + 0.11 * smoothstep(t / 6.16)
+    # During intro hook (0.0 -> 8.42s), hold on quantum core scale while presenting the 750,000+ vortex audit hook
+    if t < 8.42:
+        log_r = -10.0 + 0.11 * smoothstep(t / 8.42)
         return log_r, 0, 0, 0.0, True  # is_hook=True
 
-    # Strictly monotonic continuous zoom-out across all 8 regimes from t=6.16s to t=27.79s
-    # Anchor knots (time, log10_R) aligned to silencedetect speech beats
+    # Strictly monotonic continuous zoom-out across all 8 regimes from t=8.42s to t=28.50s
+    # Anchor knots (time, log10_R) aligned to silencedetect speech beats on vo_charon_v2_master.wav
     knots = [
-        (6.16, -9.89),   # He-4 start
-        (9.35, -9.89),   # He-4 hold
-        (10.05, -4.40),  # Bacteria arrive
-        (11.35, -4.40),  # Bacteria hold
-        (12.00, -1.49),  # Bathtub arrive
-        (13.55, -1.49),  # Bathtub hold
-        (14.20, 1.36),   # Tornado arrive
-        (16.15, 1.36),   # Tornado hold
-        (16.85, 4.62),   # Hurricane/Eddy arrive
-        (20.45, 4.62),   # Hurricane/Eddy hold
-        (21.05, 6.79),   # Jupiter GRS arrive
-        (21.75, 6.79),   # Jupiter GRS hold
+        (8.42, -9.89),   # He-4 start
+        (13.85, -9.89),  # He-4 hold
+        (14.50, -4.40),  # Bacteria arrive
+        (15.00, -4.40),  # Bacteria hold
+        (15.40, -1.49),  # Bathtub arrive
+        (15.90, -1.49),  # Bathtub hold
+        (16.35, 1.36),   # Tornado arrive
+        (17.15, 1.36),   # Tornado hold
+        (17.75, 4.62),   # Hurricane/Eddy arrive
+        (20.95, 4.62),   # Hurricane/Eddy hold
+        (21.45, 6.79),   # Jupiter GRS arrive
+        (21.85, 6.79),   # Jupiter GRS hold
         (22.25, 13.10),  # ALMA Disk arrive
-        (23.05, 13.10),  # ALMA Disk hold
-        (23.75, 20.39),  # Spiral Galaxy arrive
-        (27.80, 21.14),  # Zoom out to full 145,492 ly (1.38e21 m) optical disk!
+        (22.65, 13.10),  # ALMA Disk hold
+        (23.35, 20.39),  # Spiral Galaxy arrive
+        (28.50, 21.14),  # Zoom out to full 145,492 ly (1.38e21 m) optical disk!
     ]
     log_r = knots[-1][1]
     for i in range(len(knots) - 1):
@@ -590,7 +585,18 @@ def draw_vortex_wireframe(cv, cx, cy, radius, t, morph, c1, c2, alpha_scale=1.0)
             sx, sy, _ = project_3d(x, y, z, h_cx, cy, radius * 0.85, tilt_deg=44)
             cv.polyline(np.column_stack([sx, sy]), c1, width=4.5, alpha=0.22 * a)
             cv.polyline(np.column_stack([sx, sy]), "#FFE4E6", width=1.8, alpha=0.88 * a)
-        cv.circle(h_cx, cy, radius * 0.085, radius * 0.06, c1, alpha=0.95 * a, width=2.4)
+        # Exact 3D-projected eyewall ring at u=0.16 matching the spiral arms' exact center & elevation
+        theta_eye = np.linspace(0, 2 * np.pi, 64)
+        r_eye = 0.16 * 0.56
+        z_eye = 0.12 * math.exp(-((0.16 - 0.22) ** 2) / 0.02)
+        ex, ey, _ = project_3d(
+            r_eye * np.cos(theta_eye),
+            r_eye * np.sin(theta_eye),
+            np.full_like(theta_eye, z_eye),
+            h_cx, cy, radius * 0.85, tilt_deg=44,
+        )
+        cv.polyline(np.column_stack([ex, ey]), c1, width=5.0, alpha=0.30 * a)
+        cv.polyline(np.column_stack([ex, ey]), c1, width=2.4, alpha=0.96 * a)
 
         # Right slow ocean eddy rings
         e_cx = cx + radius * 0.46
@@ -791,9 +797,9 @@ def render_frame_9x16(frame_idx):
 
     # 3. Upper HUD Header (y = 276..505)
     if is_hook:
-        draw_cmds.append(("text", X_L, 276, "31.03 ORDERS OF MAGNITUDE", 24, "mono", CYAN, "lt"))
-        draw_cmds.append(("text_fit", X_L, 314, "VORTICES ACROSS THE UNIVERSE", 54, "display", TEXT_WHITE, CW, "lt"))
-        draw_cmds.append(("text", X_L, 382, "QUANTUM HELIUM ATOM  ->  SPIRAL GALAXY", 25, "bold", TEXT_MUTED, "lt"))
+        draw_cmds.append(("text", X_L, 276, "ORIGINAL AUDIT  |  31.03 ORDERS OF MAGNITUDE", 21, "mono", CYAN, "lt"))
+        draw_cmds.append(("text_fit", X_L, 314, "750,000+ REAL VORTICES AUDITED", 54, "display", TEXT_WHITE, CW, "lt"))
+        draw_cmds.append(("text_fit", X_L, 382, "TESTING IF ONE SCALING LAW RULES THEM ALL", 25, "bold", TEXT_MUTED, CW, "lt"))
     else:
         draw_cmds.append(("text", X_L, 276, f"REGIME 0{active + 1} / 08   |   POWERS OF TEN", 22, "mono", reg["color"], "lt"))
         draw_cmds.append(("text_fit", X_L, 312, reg["name"], 54, "display", TEXT_WHITE, CW, "lt"))
@@ -807,7 +813,7 @@ def render_frame_9x16(frame_idx):
     draw_scale_ruler(cv, draw_cmds, X_L, 474, CW, log_r, reg["color"])
 
     # 4. Crisp Callout Pill below 3D Vortex (y = 1054..1106)
-    pill_txt = "TWO SHARP BREAKS IN ONE CURVE" if is_hook else reg["callout"]
+    pill_txt = "QUANTUM HELIUM -> 667,944 GALAXIES" if is_hook else reg["callout"]
     pw_box = 620
     px_box = VCX - pw_box // 2
     draw_card(cv, px_box, 1052, pw_box, 50, border_col=reg["color"])
@@ -866,8 +872,8 @@ def render_frame_16x9(frame_idx):
 
     # Top-Left Header
     if is_hook:
-        draw_cmds.append(("text", 56, 44, "31.03 ORDERS OF MAGNITUDE   |   POWERS OF TEN ZOOM-OUT", 22, "mono", CYAN, "lt"))
-        draw_cmds.append(("text", 56, 78, "VORTICES ACROSS THE UNIVERSE", 54, "display", TEXT_WHITE, "lt"))
+        draw_cmds.append(("text", 56, 44, "ORIGINAL AUDIT   |   31.03 ORDERS OF MAGNITUDE", 22, "mono", CYAN, "lt"))
+        draw_cmds.append(("text_fit", 56, 78, "750,000+ REAL VORTICES AUDITED", 54, "display", TEXT_WHITE, 1020, "lt"))
     else:
         draw_cmds.append(("text", 56, 44, f"REGIME 0{active + 1} / 08   |   POWERS OF TEN ZOOM-OUT", 22, "mono", reg["color"], "lt"))
         draw_cmds.append(("text_fit", 56, 78, reg["name"], 54, "display", TEXT_WHITE, 1020, "lt"))
@@ -887,8 +893,8 @@ def render_frame_16x9(frame_idx):
 
     # Mute-Proof Headline Banner Card (y = 44..172)
     draw_card(cv, RX, 44, RW, 128, border_col=reg["color"])
-    top_pill = "QUANTUM HELIUM -> SPIRAL GALAXY" if is_hook else reg["callout"]
-    main_mute = "31 orders of size, one curve, two sharp breaks" if is_hook else reg["mute_hook"]
+    top_pill = "ORIGINAL RESEARCH: 5 ARCHIVES + 12 BENCHMARKS" if is_hook else reg["callout"]
+    main_mute = "Does one scaling law rule 31 orders of size?" if is_hook else reg["mute_hook"]
     draw_cmds.append(("text", RX + 22, 62, top_pill, 22, "mono", reg["color"], "lt"))
     draw_cmds.append(("text_fit", RX + 22, 104, main_mute, 36, "bold", TEXT_WHITE, RW - 44, "lt"))
 
@@ -969,8 +975,8 @@ def render_video(aspect, out_mp4):
 
 def render_keyframes():
     QC_DIR.mkdir(parents=True, exist_ok=True)
-    # 5 representative keyframes spanning the full 31-order zoom-out
-    times = [2.0, 7.8, 15.2, 18.7, 25.5]
+    # 5 representative keyframes spanning the full 31-order zoom-out (aligned to v2 beats)
+    times = [2.0, 11.0, 16.75, 19.3, 25.5]
     labels = ["kf1_hook", "kf2_quantum_he4", "kf3_tornado", "kf4_hurricane_eddy", "kf5_galaxy"]
     for aspect, fn in [("9x16", render_frame_9x16), ("16x9", render_frame_16x9)]:
         for t, lbl in zip(times, labels):
@@ -991,9 +997,9 @@ def main():
     if args.keyframes_only:
         return
     if args.aspect in ("9x16", "both"):
-        render_video("9x16", HERE / "vortices_31_orders_zoom_v1_9x16.mp4")
+        render_video("9x16", HERE / "vortices_31_orders_zoom_v2_9x16.mp4")
     if args.aspect in ("16x9", "both"):
-        render_video("16x9", HERE / "vortices_31_orders_zoom_v1_16x9.mp4")
+        render_video("16x9", HERE / "vortices_31_orders_zoom_v2_16x9.mp4")
 
 
 if __name__ == "__main__":

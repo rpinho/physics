@@ -1,8 +1,8 @@
 {
-  "asset": "vortices_31_orders_zoom_v1_9x16.mp4",
+  "asset": "vortices_31_orders_zoom_v2_9x16.mp4",
   "assets": [
-    "vortices_31_orders_zoom_v1_9x16.mp4",
-    "vortices_31_orders_zoom_v1_16x9.mp4"
+    "vortices_31_orders_zoom_v2_9x16.mp4",
+    "vortices_31_orders_zoom_v2_16x9.mp4"
   ],
   "ai_broll": false,
   "ai_broll_used": false,
@@ -53,7 +53,7 @@
     {
       "type": "narration_tts",
       "provider": "Gemini TTS (Charon voice, deadpan measured pacing, -16 LUFS)",
-      "script": "vo_script.txt"
+      "script": "vo_script_v2.txt"
     }
   ]
 }
