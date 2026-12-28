@@ -1,0 +1,59 @@
+{
+  "asset": "vortices_31_orders_zoom_v1_9x16.mp4",
+  "assets": [
+    "vortices_31_orders_zoom_v1_9x16.mp4",
+    "vortices_31_orders_zoom_v1_16x9.mp4"
+  ],
+  "ai_broll": false,
+  "ai_broll_used": false,
+  "doi": "10.5281/zenodo.25722797",
+  "study": "Vortices Across 31 Orders of Magnitude (v2): From Quantum Superfluid Cores to Spiral Galaxies",
+  "cross_lab_referee": "Claude Opus 5.6 (Blue) + GPT-6.3 Astra (Red) + Claude Fable 5.2 (Blind Arbiter)",
+  "sources": [
+    {
+      "type": "tier1_public_archive",
+      "name": "NOAA Storm Prediction Center (SPC) 1950-2025 Actual Tornadoes",
+      "records": 71439,
+      "metrics": "median R = 22.86 m, V = 43.8 m/s (EF damage proxy), T = 3.28 s, Ro = 20,716"
+    },
+    {
+      "type": "tier1_public_archive",
+      "name": "NOAA NCEI IBTrACS v04r01 Tropical Cyclones (since 1980)",
+      "records": 4746,
+      "metrics": "2,157 peak RMW cores (median R = 37.0 km, V = 33.4 m/s, Ro = 20.34); 2,125 paired ROCI outer radii"
+    },
+    {
+      "type": "tier1_public_archive",
+      "name": "AVISO+ py-eddy-tracker Ocean Mesoscale Eddies (2019-02-23)",
+      "records": 6497,
+      "metrics": "6,272 |lat| >= 5 deg eddies (median R = 46.7 km, V = 0.121 m/s, Ro = 0.0321; 634.5x Ro split vs cyclone cores)"
+    },
+    {
+      "type": "tier1_public_archive",
+      "name": "ALMA DSHARP I & II Protoplanetary Disks (arXiv:1812.04040, 1812.04041)",
+      "records": 18,
+      "metrics": "median R_dust = 1.26e13 m (~84 au), Keplerian V = 2.78 km/s, T ~ 900 yr"
+    },
+    {
+      "type": "tier1_public_archive",
+      "name": "SPARC Spiral Galaxies (Lelli et al. 2016) & SDSS Galaxy Zoo 1 (Lintott et al. 2011)",
+      "records": "135 SPARC + 667,944 Galaxy Zoo (30,725 clean spirals P >= 0.8)",
+      "metrics": "max R_opt = 1.38e21 m (145,492 ly), median T ~ 405 Myr, 50.75 +/- 1.2 pp ACW (50/50 spin isotropy)"
+    },
+    {
+      "type": "tier2_primary_literature_benchmarks",
+      "name": "Quantum Superfluid He-4 (Rayfield & Reif 1964), B. subtilis (Dunkel et al. 2013), Bathtub Drain (Shapiro 1962; Andersen et al. 2003), Jupiter GRS (Wong et al. 2021)",
+      "metrics": "He-4 core 1.28 A (124 m/s, 6.5 ps, +4.7 dex jump); B. subtilis 40 um (12.5 um/s); Bathtub Ro > 10^4; Jupiter GRS R = 6,205 km (99 m/s, Ro = 0.121)"
+    },
+    {
+      "type": "procedural_visualization",
+      "engine": "Python 3 + numpy + PIL + matplotlib Agg + ffmpeg",
+      "description": "100% procedural 3D glowing wireframe vortex zoom-out from 10^-10 m to 10^21 m with live logarithmic odometer, live Gamma ~ R^1.18 (R^2 = 0.98) power-law plot, and telemetry HUD; zero generative visual assets"
+    },
+    {
+      "type": "narration_tts",
+      "provider": "Gemini TTS (Charon voice, deadpan measured pacing, -16 LUFS)",
+      "script": "vo_script.txt"
+    }
+  ]
+}

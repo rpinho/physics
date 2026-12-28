@@ -1,0 +1,33 @@
+{
+  "topic": "Vortices across 31 orders of magnitude (quantum superfluid helium to spiral galaxies)",
+  "scraped_at": "2026-12-28",
+  "source": "grok-ask live X search",
+  "tone_notes": "Concrete, visual, direct science communication: lead with the striking physical object and exact numbers, plain-English scale, zero hype filler or lecture voice.",
+  "benchmarks": [
+    {
+      "url": "https://x.com/NASA/status/2102761519985332442",
+      "handle": "NASA",
+      "likes": 9600,
+      "text": "This galaxy is a little extra.\n\nMeet Messier 106, a spiral galaxy with an extra set of arms. These two additional arms are made of gas heated up by jets from the galaxy's central black hole. The jets' superheated shockwaves are depicted in royal blue by @chandraxray. https://t.co/421Lzs0r0c",
+      "slop_score": 1
+    },
+    {
+      "url": "https://x.com/Rainmaker1973/status/2106708413711536182",
+      "handle": "Rainmaker1973",
+      "likes": 3908,
+      "text": "A container that washes berries and beans almost automatically.  It shape takes advantage of fluid dynamics. https://t.co/kCJqUqtds5",
+      "slop_score": 1
+    },
+    {
+      "url": "https://x.com/ReedTimmerUSA/status/2105376443643404772",
+      "handle": "ReedTimmerUSA",
+      "likes": 978,
+      "text": "Live emergency update from McPherson, Kansas on an increased #tornado threat in central Kansas. Hurricane Polo is now a jet streak rounding the southeastern periphery of an upper-level trough. A handful of tornadoes and flash flooding are likely Dallas to Oklahoma City to Salina to Omaha. Stay tuned to severe weather watches and warnings today. Storm chase mode activated in between speaking events",
+      "slop_score": 1
+    }
+  ],
+  "vo_slop_score": 1,
+  "draft_slop_score": 1,
+  "visual_slop_score": 1,
+  "visual_readability_pass": true
+}
