@@ -1,17 +1,21 @@
 {
-  "study": "Vortices Across 22 Orders of Magnitude: Empirical Scaling, Rossby Transition & Cosmic Spin Symmetry",
+  "study": "Vortices Across 31 Orders of Magnitude (v2): From Quantum Superfluid Cores to Spiral Galaxies",
+  "version": "v2",
   "span": {
+    "r_min_quantum_he4_m": 1.28e-10,
     "r_min_lab_m": 0.015,
-    "r_min_empirical_m": 0.4572,
+    "r_min_public_catalog_m": 0.4572,
     "r_max_galaxy_m": 1.376459055551669e+21,
     "r_max_galaxy_kpc": 44.61,
     "r_max_galaxy_ly": 145491.8,
-    "decades_with_lab": 22.96,
-    "decades_empirical_only": 21.48,
-    "decades_reff_with_lab": 22.41
+    "decades_total_31_orders": 31.03,
+    "decades_v1_lab_to_galaxy": 22.96,
+    "decades_public_catalogs_only": 21.48
   },
-  "datasets": {
+  "datasets_tier1_public_catalogs": {
     "tornadoes": {
+      "tier": "public_catalog",
+      "v_provenance": "damage_proxy",
       "source": "NOAA Storm Prediction Center (SPC) 1950-2025 Actual Tornadoes",
       "file": "1950-2025_actual_tornadoes.csv",
       "total_rows": 73458,
@@ -113,6 +117,9 @@
       "proxy_note": "Wind speeds are NWS damage-based EF/F-scale midpoints (EF5 proxied at 215 mph); damage path width is a proxy for funnel diameter (average width pre-1995, max width 1995+)."
     },
     "hurricanes": {
+      "tier": "public_catalog",
+      "v_provenance_core": "measured",
+      "v_provenance_outer": "model_derived",
       "source": "NOAA NCEI IBTrACS v04r01 (since 1980, main tracks, NATURE=TS)",
       "file": "ibtracs.since1980.list.v04r01.csv",
       "total_track_observations": 312689,
@@ -302,6 +309,8 @@
       }
     },
     "ocean_eddies": {
+      "tier": "public_catalog",
+      "v_provenance": "measured",
       "source": "AVISO+ py-eddy-tracker Global Satellite Altimetry Snapshot (2019-02-23)",
       "files": [
         "Anticyclonic_20190223.nc",
@@ -394,7 +403,263 @@
       "frac_Ro_lt_0_2": 0.9869260204081632,
       "frac_Ro_lt_1_0": 0.9998405612244898
     },
+    "dsharp_protoplanetary_disks": {
+      "tier": "public_catalog",
+      "v_provenance": "model_derived",
+      "source": "ALMA DSHARP Survey (Andrews et al. 2018 ApJL 869 L41; Huang et al. 2018 ApJL 869 L42)",
+      "files": [
+        "dsharp_I_andrews2018_arXiv1812.04040.tex",
+        "dsharp_II_huang2018_arXiv1812.04041.tex"
+      ],
+      "n_disks": 18,
+      "radius_definition": "R_dust (1.25 mm continuum 95%-flux outer extent in au from DSHARP II Table 2); V_K = sqrt(G*M_*/R_dust) using DSHARP I Table 1 evolutionary-model stellar masses",
+      "R_au": {
+        "n": 18,
+        "median": 84.5,
+        "iqr_low": 60.0,
+        "iqr_high": 138.25,
+        "p05": 30.4,
+        "p95": 255.5,
+        "min": 27.0,
+        "max": 264.0,
+        "geom_mean": 86.69852973355567,
+        "log10_mean": 1.9380117326086455,
+        "log10_std": 0.2919648657495862
+      },
+      "R_m": {
+        "n": 18,
+        "median": 12641020074150.0,
+        "iqr_low": 8975872242000.0,
+        "iqr_high": 20681905624275.0,
+        "p05": 4547775269280.0,
+        "p95": 38222255963850.0,
+        "min": 4039142508900.0,
+        "max": 39493837864800.0,
+        "geom_mean": 12969915440960.521,
+        "log10_mean": 13.112937144654323,
+        "log10_std": 0.2919648657495862
+      },
+      "V_ms": {
+        "n": 18,
+        "median": 2778.2809514283435,
+        "iqr_low": 2254.1825036915443,
+        "iqr_high": 3617.515725243219,
+        "p05": 1582.0016612342904,
+        "p95": 5049.814898170749,
+        "min": 1307.9249338010188,
+        "max": 6002.301344520609,
+        "geom_mean": 2807.5477051875505,
+        "log10_mean": 3.4483271444254604,
+        "log10_std": 0.17777105804524856
+      },
+      "T_s": {
+        "n": 18,
+        "median": 28396665201.336754,
+        "iqr_low": 18145725974.187096,
+        "iqr_high": 55084752781.78006,
+        "p05": 6264984443.424211,
+        "p95": 149260313491.55142,
+        "min": 4228158402.7254324,
+        "max": 182539214747.38864,
+        "geom_mean": 29026178961.60067,
+        "log10_mean": 10.46278986858698,
+        "log10_std": 0.436364581461913
+      },
+      "T_yr": {
+        "n": 18,
+        "median": 899.8360205255391,
+        "iqr_low": 575.0033581193467,
+        "iqr_high": 1745.530483363122,
+        "p05": 198.52537719675166,
+        "p95": 4729.773921069771,
+        "min": 133.9822547571879,
+        "max": 5784.31866641914,
+        "geom_mean": 919.7841078409215,
+        "log10_mean": 2.9636859015017514,
+        "log10_std": 0.43636458146191287
+      },
+      "Gamma_m2s": {
+        "n": 18,
+        "median": 2.5217695544715786e+17,
+        "iqr_low": 1.6034150150511126e+17,
+        "iqr_high": 3.094558917065288e+17,
+        "p05": 1.0646444549207869e+17,
+        "p95": 4.4303579744655277e+17,
+        "min": 8.888305116347026e+16,
+        "max": 5.200538431343418e+17,
+        "geom_mean": 2.2879375045059066e+17,
+        "log10_mean": 17.359444157437895,
+        "log10_std": 0.20803368925962828
+      },
+      "disks": [
+        {
+          "Disk": "AS 209",
+          "M_msun": 0.832,
+          "R_dust_au": 139.0,
+          "R_m": 20794104027300.0,
+          "V_ms": 2304.052004475818,
+          "T_yr": 1796.89970051658,
+          "Gamma_m2s": 3.01031787857923e+17
+        },
+        {
+          "Disk": "DoAr 25",
+          "M_msun": 0.955,
+          "R_dust_au": 165.0,
+          "R_m": 24683648665500.0,
+          "V_ms": 2265.9885199406863,
+          "T_yr": 2168.840189204156,
+          "Gamma_m2s": 3.514365524542763e+17
+        },
+        {
+          "Disk": "DoAr 33",
+          "M_msun": 1.096,
+          "R_dust_au": 27.0,
+          "R_m": 4039142508900.0,
+          "V_ms": 6002.301344520609,
+          "T_yr": 133.9822547571879,
+          "Gamma_m2s": 1.523304902813e+17
+        },
+        {
+          "Disk": "Elias 20",
+          "M_msun": 0.479,
+          "R_dust_au": 64.0,
+          "R_m": 9574263724800.0,
+          "V_ms": 2575.7854782363424,
+          "T_yr": 740.0679503415342,
+          "Gamma_m2s": 1.5495120030865482e+17
+        },
+        {
+          "Disk": "Elias 24",
+          "M_msun": 0.776,
+          "R_dust_au": 136.0,
+          "R_m": 20345310415200.0,
+          "V_ms": 2250.2471649418303,
+          "T_yr": 1800.1554037399105,
+          "Gamma_m2s": 2.8765664573315194e+17
+        },
+        {
+          "Disk": "Elias 27",
+          "M_msun": 0.49,
+          "R_dust_au": 254.0,
+          "R_m": 37997859157800.0,
+          "V_ms": 1307.9249338010188,
+          "T_yr": 5784.31866641914,
+          "Gamma_m2s": 3.122639263227307e+17
+        },
+        {
+          "Disk": "GW Lup",
+          "M_msun": 0.457,
+          "R_dust_au": 105.0,
+          "R_m": 15707776423500.0,
+          "V_ms": 1965.192182550156,
+          "T_yr": 1591.422831902748,
+          "Gamma_m2s": 1.9395438704586352e+17
+        },
+        {
+          "Disk": "HD 142666",
+          "M_msun": 1.585,
+          "R_dust_au": 59.0,
+          "R_m": 8826274371300.0,
+          "V_ms": 4881.729054697246,
+          "T_yr": 359.98106160336386,
+          "Gamma_m2s": 2.7072662153023024e+17
+        },
+        {
+          "Disk": "HD 143006",
+          "M_msun": 1.778,
+          "R_dust_au": 82.0,
+          "R_m": 12267025397400.0,
+          "V_ms": 4386.2436369942825,
+          "T_yr": 556.8297295159324,
+          "Gamma_m2s": 3.380740871059567e+17
+        },
+        {
+          "Disk": "HD 163296",
+          "M_msun": 2.042,
+          "R_dust_au": 169.0,
+          "R_m": 25282040148300.0,
+          "V_ms": 3273.8315153072467,
+          "T_yr": 1537.5586569587285,
+          "Gamma_m2s": 5.200538431343418e+17
+        },
+        {
+          "Disk": "IM Lup",
+          "M_msun": 0.891,
+          "R_dust_au": 264.0,
+          "R_m": 39493837864800.0,
+          "V_ms": 1730.6040429676937,
+          "T_yr": 4543.677789537532,
+          "Gamma_m2s": 4.29444377619296e+17
+        },
+        {
+          "Disk": "MY Lup",
+          "M_msun": 1.23,
+          "R_dust_au": 87.0,
+          "R_m": 13015014750900.0,
+          "V_ms": 3541.930629716363,
+          "T_yr": 731.6114855738933,
+          "Gamma_m2s": 2.8964403176473165e+17
+        },
+        {
+          "Disk": "RU Lup",
+          "M_msun": 0.631,
+          "R_dust_au": 63.0,
+          "R_m": 9424665854100.0,
+          "V_ms": 2980.776424620344,
+          "T_yr": 629.5242439295894,
+          "Gamma_m2s": 1.765124050944806e+17
+        },
+        {
+          "Disk": "SR 4",
+          "M_msun": 0.676,
+          "R_dust_au": 31.0,
+          "R_m": 4637533991700.0,
+          "V_ms": 4398.644164930552,
+          "T_yr": 209.9153399802041,
+          "Gamma_m2s": 1.2816982894763176e+17
+        },
+        {
+          "Disk": "Sz 114",
+          "M_msun": 0.174,
+          "R_dust_au": 58.0,
+          "R_m": 8676676500600.0,
+          "V_ms": 1630.368142546044,
+          "T_yr": 1059.604090709544,
+          "Gamma_m2s": 8.888305116347026e+16
+        },
+        {
+          "Disk": "Sz 129",
+          "M_msun": 0.832,
+          "R_dust_au": 76.0,
+          "R_m": 11369438173200.0,
+          "V_ms": 3115.9672272673893,
+          "T_yr": 726.477259444778,
+          "Gamma_m2s": 2.225931287580477e+17
+        },
+        {
+          "Disk": "WaOph 6",
+          "M_msun": 0.676,
+          "R_dust_au": 103.0,
+          "R_m": 15408580682100.0,
+          "V_ms": 2413.1319237371326,
+          "T_yr": 1271.3275927761167,
+          "Gamma_m2s": 2.3362728936408547e+17
+        },
+        {
+          "Disk": "WSB 52",
+          "M_msun": 0.479,
+          "R_dust_au": 32.0,
+          "R_m": 4787131862400.0,
+          "V_ms": 3642.710757085504,
+          "T_yr": 261.653533112664,
+          "Gamma_m2s": 1.0956704449124488e+17
+        }
+      ],
+      "note_physics": "Calculated Keplerian orbital anchor (V_K proportional to R^-0.5 within each disk) anchoring the middle of the ~14-decade gap between planetary vortices and spiral galaxies."
+    },
     "sparc_galaxies": {
+      "tier": "public_catalog",
+      "v_provenance": "measured",
       "source": "SPARC Galaxy Rotation Curve Catalog (Lelli, McGaugh & Schombert 2016, AJ 152, 157)",
       "file": "SPARC_Lelli2016c.mrt",
       "total_galaxies": 175,
@@ -483,6 +748,7 @@
       "note_rossby": "Galaxies are self-gravitating extragalactic disks; Earth Coriolis Rossby number is not physically applicable."
     },
     "galaxy_zoo_1": {
+      "tier": "public_catalog",
       "source": "SDSS Galaxy Zoo 1 Data Release Table 2 (Lintott et al. 2011, MNRAS 410, 166)",
       "file": "GalaxyZoo1_DR_table2.csv.gz",
       "total_galaxies_in_catalog": 667944,
@@ -567,35 +833,211 @@
         "joint_agreed_cw": 739,
         "joint_agreed_acw": 739,
         "bias_subtracted_gz1_clean80_acw": 0.507468
-      },
-      "bias_control_note": "Raw GZ1 clean spirals (P>=0.8) show a 3.8% asymmetry (51.91% ACW vs 48.09% CW), with no significant 3D sky dipole (chi2=0.82, 3 dof, p=0.84) and no North/South difference (p=0.50). Land et al. (2008, arXiv:0803.3247) found 864 CW vs 905 ACW (51.16% ACW) on mirrored clean images and 739 vs 739 under joint original+mirrored agreement, consistent with human click bias and 50/50 isotropy."
-    },
-    "lab_benchmarks": [
+      }
+    }
+  },
+  "datasets_tier2_verified_benchmarks": {
+    "quantum_he4": [
       {
-        "name": "Everyday Bathtub Drain Funnel (illustrative; Andersen et al. 2003 / Shapiro 1962)",
+        "name": "Superfluid He-4 Quantized Vortex Core",
+        "regime": "Quantum Superfluid He-4",
+        "tier": "literature_benchmark",
+        "v_provenance": "theoretical_scale",
+        "citation": "Rayfield & Reif (1964, Phys. Rev. 136, A1194, eq. 12); Donnelly (1991)",
+        "R_m": 1.28e-10,
+        "V_ms": 123.95799696192738,
+        "T_s": 6.4880664340357545e-12,
+        "Gamma_m2s": 9.969293634798002e-08,
+        "Ro": null,
+        "physics_note": "Constructed characteristic speed V_a0 = kappa/(2*pi*a_0) using exact Gamma = h/m_He4 = 9.969e-8 m^2/s and model-dependent core parameter a_0 = 1.28 +/- 0.13 A (exceeds Landau critical velocity ~58 m/s; not a directly measured flow speed)."
+      }
+    ],
+    "quantum_bec_he3": [
+      {
+        "name": "Superfluid He-3B Cooper-Pair Core",
+        "regime": "Quantum BEC & He-3B",
+        "tier": "literature_benchmark",
+        "v_provenance": "theoretical_scale",
+        "citation": "Thuneberg et al. (1996); Lounasmaa & Thuneberg (1999, PNAS 96, 7760)",
+        "R_m": 7.7e-08,
+        "V_ms": 0.13673219424892658,
+        "T_s": 3.5383420218653174e-06,
+        "Gamma_m2s": 6.61517559720926e-08,
+        "Ro": null
+      },
+      {
+        "name": "Ultracold Na-23 BEC Quantized Vortex",
+        "regime": "Quantum BEC & He-3B",
+        "tier": "literature_benchmark",
+        "v_provenance": "theoretical_scale",
+        "citation": "Abo-Shaeer et al. (2001, Science 292, 476)",
+        "R_m": 2e-07,
+        "V_ms": 0.013812187178219693,
+        "T_s": 9.098030928928449e-05,
+        "Gamma_m2s": 1.735690630764085e-08,
+        "Ro": null
+      },
+      {
+        "name": "Ultracold Rb-87 BEC Quantized Vortex",
+        "regime": "Quantum BEC & He-3B",
+        "tier": "literature_benchmark",
+        "v_provenance": "theoretical_scale",
+        "citation": "Madison et al. (2000, Phys. Rev. Lett. 84, 806, p. 2: 2*xi=0.4 um)",
+        "R_m": 2e-07,
+        "V_ms": 0.0036536876143922945,
+        "T_s": 0.0003439366454006303,
+        "Gamma_m2s": 4.59135926715474e-09,
+        "Ro": null
+      }
+    ],
+    "micro_vortices": [
+      {
+        "name": "Kolmogorov Dissipation Scale (Water, R_lambda=970)",
+        "regime": "Micro-Vortices (Lab & Bio)",
+        "tier": "literature_benchmark",
+        "v_provenance": "theoretical_scale",
+        "citation": "La Porta et al. (2001, Nature 409, 1017)",
+        "R_m": 1.8e-05,
+        "V_ms": 0.060000000000000005,
+        "T_s": 0.0018849555921538756,
+        "Gamma_m2s": 6.785840131753954e-06,
+        "Ro": 33921321.49568844
+      },
+      {
+        "name": "Bacterial Active Turbulence (B. subtilis, Table I midpoint)",
+        "regime": "Micro-Vortices (Lab & Bio)",
+        "tier": "literature_benchmark",
+        "v_provenance": "measured",
+        "citation": "Dunkel et al. (2013, PRL 110, 228102, Table I: 3-22 um/s)",
+        "R_m": 4e-05,
+        "V_ms": 1.25e-05,
+        "T_s": 20.106192982974676,
+        "Gamma_m2s": 3.1415926535897936e-09,
+        "Ro": 3180.1238902207906
+      },
+      {
+        "name": "Insect Leading-Edge Vortex (Hawkmoth M. sexta)",
+        "regime": "Micro-Vortices (Lab & Bio)",
+        "tier": "literature_benchmark",
+        "v_provenance": "model_derived",
+        "citation": "Bomphrey et al. (2005, J. Exp. Biol. 208, 1079: D=2-3 mm, Gamma=0.011 m^2/s)",
+        "R_m": 0.00125,
+        "V_ms": 1.4005634992086788,
+        "T_s": 0.005607729773346227,
+        "Gamma_m2s": 0.011,
+        "Ro": 11402151.535628153
+      }
+    ],
+    "lab_bathtub": [
+      {
+        "name": "Everyday Bathtub Drain Funnel (illustrative)",
         "regime": "Bathtub Drain (Lab)",
+        "tier": "literature_benchmark",
+        "v_provenance": "illustrative_estimate",
+        "citation": "Andersen et al. (2003, PRL 91, 104502); Shapiro (1962, Nature 196, 1080)",
         "R_m": 0.05,
         "V_ms": 0.3,
-        "f_s": 9.826661186407541e-05,
         "T_s": 1.0471975511965979,
         "Gamma_m2s": 0.09424777960769379,
         "Ro": 61058.378692239174
       },
       {
-        "name": "Shapiro (1962) Settled Tank Float Core (illustrative; ~1 rev / 3.5 s at R=1.5 cm)",
+        "name": "Shapiro (1962) Settled Tank Float Core (~1 rev / 3.5 s)",
         "regime": "Bathtub Drain (Lab)",
+        "tier": "literature_benchmark",
+        "v_provenance": "measured",
+        "citation": "Shapiro (1962, Nature 196, 1080)",
         "R_m": 0.015,
         "V_ms": 0.026927937030769653,
-        "f_s": 9.826661186407541e-05,
         "T_s": 3.5,
         "Gamma_m2s": 0.0025378982745658347,
         "Ro": 18268.624184727825
+      }
+    ],
+    "planetary_giants": [
+      {
+        "name": "Saturn North Polar Cyclone Eyewall (89 N)",
+        "regime": "Planetary Giant Vortices",
+        "tier": "literature_benchmark",
+        "v_provenance": "measured",
+        "citation": "Sayanagi et al. (2017, Icarus 285, 68)",
+        "R_m": 948782.6235564809,
+        "V_ms": 140.0,
+        "T_s": 42581.264571695574,
+        "Gamma_m2s": 834592785.6052333,
+        "Ro": null,
+        "Ro_host_planet": 0.451
+      },
+      {
+        "name": "Jupiter Oval BA (Characteristic Scale)",
+        "regime": "Planetary Giant Vortices",
+        "tier": "literature_benchmark",
+        "v_provenance": "measured",
+        "citation": "Wong et al. (2011, Icarus 215, 211, p. 8: L=3,500 km, V=80 m/s)",
+        "R_m": 3500000.0,
+        "V_ms": 80.0,
+        "T_s": 274889.3571891069,
+        "Gamma_m2s": 1759291886.0102842,
+        "Ro": null,
+        "Ro_host_planet": 0.119
+      },
+      {
+        "name": "Jupiter Great Red Spot (2020.72 Mean Ring)",
+        "regime": "Planetary Giant Vortices",
+        "tier": "literature_benchmark",
+        "v_provenance": "measured",
+        "citation": "Wong et al. (2021, GRL 48, e2021GL093982, Table 1: 12,410 km, 99 m/s)",
+        "R_m": 6205000.0,
+        "V_ms": 99.0,
+        "T_s": 393809.74576817505,
+        "Gamma_m2s": 3859729318.273884,
+        "Ro": null,
+        "Ro_host_planet": 0.121
       }
     ]
   },
   "regime_medians": [
     {
+      "regime": "Quantum Superfluid He-4",
+      "tier": "literature_benchmark",
+      "domain": "sub_bathtub",
+      "v_provenance": "theoretical_scale",
+      "n": 1,
+      "R_med_m": 1.28e-10,
+      "V_med_ms": 123.95799696192738,
+      "T_med_s": 6.4880664340357545e-12,
+      "Gamma_med_m2s": 9.969293634798002e-08,
+      "Ro_med": null
+    },
+    {
+      "regime": "Quantum BEC & He-3B",
+      "tier": "literature_benchmark",
+      "domain": "sub_bathtub",
+      "v_provenance": "theoretical_scale",
+      "n": 3,
+      "R_med_m": 2e-07,
+      "V_med_ms": 0.013812187178219693,
+      "T_med_s": 9.098030928928449e-05,
+      "Gamma_med_m2s": 1.735690630764085e-08,
+      "Ro_med": null
+    },
+    {
+      "regime": "Micro-Vortices (Lab & Bio)",
+      "tier": "literature_benchmark",
+      "domain": "sub_bathtub",
+      "v_provenance": "mixed",
+      "n": 3,
+      "R_med_m": 4e-05,
+      "V_med_ms": 0.060000000000000005,
+      "T_med_s": 0.005607729773346227,
+      "Gamma_med_m2s": 6.785840131753954e-06,
+      "Ro_med": 11402151.535628153
+    },
+    {
       "regime": "Bathtub Drain (Lab)",
+      "tier": "literature_benchmark",
+      "domain": "terrestrial_macro",
+      "v_provenance": "measured/illustrative",
       "n": 2,
       "R_med_m": 0.0325,
       "V_med_ms": 0.16346396851538483,
@@ -605,6 +1047,9 @@
     },
     {
       "regime": "Tornadoes",
+      "tier": "public_catalog",
+      "domain": "terrestrial_macro",
+      "v_provenance": "damage_proxy",
       "n": 71439,
       "R_med_m": 22.86,
       "V_med_ms": 43.80992,
@@ -614,6 +1059,9 @@
     },
     {
       "regime": "Tropical Cyclone Core (RMW)",
+      "tier": "public_catalog",
+      "domain": "terrestrial_macro",
+      "v_provenance": "measured",
       "n": 2157,
       "R_med_m": 37040.0,
       "V_med_ms": 33.43888888888889,
@@ -623,6 +1071,9 @@
     },
     {
       "regime": "Ocean Eddies",
+      "tier": "public_catalog",
+      "domain": "terrestrial_macro",
+      "v_provenance": "measured",
       "n": 6272,
       "R_med_m": 46700.0,
       "V_med_ms": 0.12100000000000001,
@@ -632,6 +1083,9 @@
     },
     {
       "regime": "Tropical Cyclone Outer (ROCI)",
+      "tier": "public_catalog",
+      "domain": "terrestrial_macro",
+      "v_provenance": "model_derived",
       "n": 2125,
       "R_med_m": 333360.0,
       "V_med_ms": 9.793241929171687,
@@ -640,7 +1094,34 @@
       "Ro_med": 0.6577779350209463
     },
     {
+      "regime": "Planetary Giant Vortices",
+      "tier": "literature_benchmark",
+      "domain": "cosmic",
+      "v_provenance": "measured",
+      "n": 3,
+      "R_med_m": 3500000.0,
+      "V_med_ms": 99.0,
+      "T_med_s": 274889.3571891069,
+      "Gamma_med_m2s": 1759291886.0102842,
+      "Ro_med": null
+    },
+    {
+      "regime": "Protoplanetary Disks (ALMA)",
+      "tier": "public_catalog",
+      "domain": "cosmic",
+      "v_provenance": "model_derived",
+      "n": 18,
+      "R_med_m": 12641020074150.0,
+      "V_med_ms": 2778.2809514283435,
+      "T_med_s": 28396665201.336754,
+      "Gamma_med_m2s": 2.5217695544715786e+17,
+      "Ro_med": null
+    },
+    {
       "regime": "Spiral Galaxies",
+      "tier": "public_catalog",
+      "domain": "cosmic",
+      "v_provenance": "measured",
       "n": 135,
       "R_med_m": 2.438919560410777e+20,
       "V_med_ms": 113000.0,
@@ -650,65 +1131,488 @@
     }
   ],
   "power_law_fits": {
-    "regime_medians_all_6": {
+    "all_11_regimes_31_orders": {
+      "regimes": [
+        "Quantum Superfluid He-4",
+        "Quantum BEC & He-3B",
+        "Micro-Vortices (Lab & Bio)",
+        "Bathtub Drain (Lab)",
+        "Tornadoes",
+        "Tropical Cyclone Core (RMW)",
+        "Ocean Eddies",
+        "Tropical Cyclone Outer (ROCI)",
+        "Planetary Giant Vortices",
+        "Protoplanetary Disks (ALMA)",
+        "Spiral Galaxies"
+      ],
       "Gamma_vs_R": {
-        "slope": 1.2458675004571744,
-        "slope_se": 0.0716813291042008,
-        "intercept_log10": 0.6352028342036711,
-        "r_squared": 0.9869318075380994,
-        "p_value": 6.43226584418674e-05,
-        "n_points": 6,
-        "max_point_leverage": 0.9006
+        "slope": 1.1782901813595363,
+        "slope_se": 0.05705613150582413,
+        "intercept_log10": 1.31617634855288,
+        "r_squared": 0.9793332056922701,
+        "p_value": 6.842477703876001e-09,
+        "n_points": 11,
+        "max_point_leverage": 0.4826,
+        "leverages": {
+          "Quantum Superfluid He-4": 0.3099,
+          "Quantum BEC & He-3B": 0.2152,
+          "Micro-Vortices (Lab & Bio)": 0.1635,
+          "Bathtub Drain (Lab)": 0.1179,
+          "Tornadoes": 0.0947,
+          "Tropical Cyclone Core (RMW)": 0.0939,
+          "Ocean Eddies": 0.0943,
+          "Tropical Cyclone Outer (ROCI)": 0.0988,
+          "Planetary Giant Vortices": 0.1067,
+          "Protoplanetary Disks (ALMA)": 0.2225,
+          "Spiral Galaxies": 0.4826
+        }
       },
       "T_vs_R": {
-        "slope": 0.7468652727032747,
-        "slope_se": 0.07518950108970021,
-        "intercept_log10": 1.0600593919670542,
-        "r_squared": 0.9610389325950472,
-        "p_value": 0.0005767958276949241,
-        "n_points": 6,
-        "max_point_leverage": 0.9006
+        "slope": 0.8230649062227595,
+        "slope_se": 0.05769947058916387,
+        "intercept_log10": 0.2918425136401357,
+        "r_squared": 0.9576433322755751,
+        "p_value": 1.7441889662648276e-07,
+        "n_points": 11,
+        "max_point_leverage": 0.4826,
+        "leverages": {
+          "Quantum Superfluid He-4": 0.3099,
+          "Quantum BEC & He-3B": 0.2152,
+          "Micro-Vortices (Lab & Bio)": 0.1635,
+          "Bathtub Drain (Lab)": 0.1179,
+          "Tornadoes": 0.0947,
+          "Tropical Cyclone Core (RMW)": 0.0939,
+          "Ocean Eddies": 0.0943,
+          "Tropical Cyclone Outer (ROCI)": 0.0988,
+          "Planetary Giant Vortices": 0.1067,
+          "Protoplanetary Disks (ALMA)": 0.2225,
+          "Spiral Galaxies": 0.4826
+        }
       },
       "V_vs_R": {
-        "slope": 0.2452940581785966,
-        "slope_se": 0.07356773043857645,
-        "intercept_log10": -0.18065505285715044,
-        "r_squared": 0.7354024925271195,
-        "p_value": 0.02899027830489961,
-        "n_points": 6,
-        "max_point_leverage": 0.9006
+        "slope": 0.17390313347403677,
+        "slope_se": 0.05647159221702356,
+        "intercept_log10": 0.5546283600908806,
+        "r_squared": 0.5130712371574159,
+        "p_value": 0.013151009397379915,
+        "n_points": 11,
+        "max_point_leverage": 0.4826,
+        "leverages": {
+          "Quantum Superfluid He-4": 0.3099,
+          "Quantum BEC & He-3B": 0.2152,
+          "Micro-Vortices (Lab & Bio)": 0.1635,
+          "Bathtub Drain (Lab)": 0.1179,
+          "Tornadoes": 0.0947,
+          "Tropical Cyclone Core (RMW)": 0.0939,
+          "Ocean Eddies": 0.0943,
+          "Tropical Cyclone Outer (ROCI)": 0.0988,
+          "Planetary Giant Vortices": 0.1067,
+          "Protoplanetary Disks (ALMA)": 0.2225,
+          "Spiral Galaxies": 0.4826
+        }
       }
     },
-    "regime_medians_empirical_5": {
+    "all_11_paired_median_check": {
       "Gamma_vs_R": {
-        "slope": 1.2420856737663282,
-        "slope_se": 0.09379595485227106,
-        "intercept_log10": 0.6821007112527635,
-        "r_squared": 0.9831802508839418,
-        "p_value": 0.0009305161268666702,
-        "n_points": 5,
-        "max_point_leverage": 0.9641
+        "slope": 1.1739031334740366,
+        "slope_se": 0.05647159221702372,
+        "intercept_log10": 1.3528082284489953,
+        "r_squared": 0.9795973926369169,
+        "p_value": 6.456870946656481e-09,
+        "n_points": 11,
+        "max_point_leverage": 0.4826
       },
       "T_vs_R": {
-        "slope": 0.7628701215323854,
-        "slope_se": 0.09654421818291342,
-        "intercept_log10": 0.8615856135694955,
-        "r_squared": 0.9541550466728367,
-        "p_value": 0.0042248145914674535,
-        "n_points": 5,
-        "max_point_leverage": 0.9641
-      },
-      "V_vs_R": {
-        "slope": 0.2358460491106179,
-        "slope_se": 0.09568694812128412,
-        "intercept_log10": -0.06349168080171363,
-        "r_squared": 0.6694243013284441,
-        "p_value": 0.0904835900930984,
-        "n_points": 5,
-        "max_point_leverage": 0.9641
+        "slope": 0.8260968665259633,
+        "slope_se": 0.056471592217023664,
+        "intercept_log10": 0.2435515082672346,
+        "r_squared": 0.9596401953115293,
+        "p_value": 1.4023240182754736e-07,
+        "n_points": 11,
+        "max_point_leverage": 0.4826
       }
     },
-    "terrestrial_only_5_with_lab": {
+    "tier1_6_regimes_5_archives": {
+      "regimes": [
+        "Tornadoes",
+        "Tropical Cyclone Core (RMW)",
+        "Ocean Eddies",
+        "Tropical Cyclone Outer (ROCI)",
+        "Protoplanetary Disks (ALMA)",
+        "Spiral Galaxies"
+      ],
+      "Gamma_vs_R": {
+        "slope": 1.250636828961946,
+        "slope_se": 0.07752873591097052,
+        "intercept_log10": 0.6857431980439088,
+        "r_squared": 0.9848609752548796,
+        "p_value": 8.638372167927369e-05,
+        "n_points": 6,
+        "max_point_leverage": 0.7492,
+        "leverages": {
+          "Tornadoes": 0.356,
+          "Tropical Cyclone Core (RMW)": 0.2209,
+          "Ocean Eddies": 0.218,
+          "Tropical Cyclone Outer (ROCI)": 0.1966,
+          "Protoplanetary Disks (ALMA)": 0.2593,
+          "Spiral Galaxies": 0.7492
+        }
+      },
+      "T_vs_R": {
+        "slope": 0.7551392985918407,
+        "slope_se": 0.07957837810564014,
+        "intercept_log10": 0.8582925590287394,
+        "r_squared": 0.9574675802114293,
+        "p_value": 0.0006882320357906606,
+        "n_points": 6,
+        "max_point_leverage": 0.7492,
+        "leverages": {
+          "Tornadoes": 0.356,
+          "Tropical Cyclone Core (RMW)": 0.2209,
+          "Ocean Eddies": 0.218,
+          "Tropical Cyclone Outer (ROCI)": 0.1966,
+          "Protoplanetary Disks (ALMA)": 0.2593,
+          "Spiral Galaxies": 0.7492
+        }
+      },
+      "V_vs_R": {
+        "slope": 0.24384502062013705,
+        "slope_se": 0.07893854919984306,
+        "intercept_log10": -0.060084404544922476,
+        "r_squared": 0.7046274911035779,
+        "p_value": 0.036608141467381894,
+        "n_points": 6,
+        "max_point_leverage": 0.7492,
+        "leverages": {
+          "Tornadoes": 0.356,
+          "Tropical Cyclone Core (RMW)": 0.2209,
+          "Ocean Eddies": 0.218,
+          "Tropical Cyclone Outer (ROCI)": 0.1966,
+          "Protoplanetary Disks (ALMA)": 0.2593,
+          "Spiral Galaxies": 0.7492
+        }
+      }
+    },
+    "classical_and_cosmic_9_regimes_no_quantum": {
+      "regimes": [
+        "Micro-Vortices (Lab & Bio)",
+        "Bathtub Drain (Lab)",
+        "Tornadoes",
+        "Tropical Cyclone Core (RMW)",
+        "Ocean Eddies",
+        "Tropical Cyclone Outer (ROCI)",
+        "Planetary Giant Vortices",
+        "Protoplanetary Disks (ALMA)",
+        "Spiral Galaxies"
+      ],
+      "Gamma_vs_R": {
+        "slope": 1.261585202518447,
+        "slope_se": 0.04489892117050579,
+        "intercept_log10": 0.6114341084858772,
+        "r_squared": 0.9912117356016572,
+        "p_value": 1.8581583783847158e-08,
+        "n_points": 9,
+        "max_point_leverage": 0.6024,
+        "leverages": {
+          "Micro-Vortices (Lab & Bio)": 0.3346,
+          "Bathtub Drain (Lab)": 0.2233,
+          "Tornadoes": 0.1512,
+          "Tropical Cyclone Core (RMW)": 0.1134,
+          "Ocean Eddies": 0.113,
+          "Tropical Cyclone Outer (ROCI)": 0.1111,
+          "Planetary Giant Vortices": 0.1132,
+          "Protoplanetary Disks (ALMA)": 0.2378,
+          "Spiral Galaxies": 0.6024
+        }
+      },
+      "T_vs_R": {
+        "slope": 0.7397593929874154,
+        "slope_se": 0.04673695947365601,
+        "intercept_log10": 0.9967361279114044,
+        "r_squared": 0.9728187206564844,
+        "p_value": 9.739138691136743e-07,
+        "n_points": 9,
+        "max_point_leverage": 0.6024,
+        "leverages": {
+          "Micro-Vortices (Lab & Bio)": 0.3346,
+          "Bathtub Drain (Lab)": 0.2233,
+          "Tornadoes": 0.1512,
+          "Tropical Cyclone Core (RMW)": 0.1134,
+          "Ocean Eddies": 0.113,
+          "Tropical Cyclone Outer (ROCI)": 0.1111,
+          "Planetary Giant Vortices": 0.1132,
+          "Protoplanetary Disks (ALMA)": 0.2378,
+          "Spiral Galaxies": 0.6024
+        }
+      },
+      "V_vs_R": {
+        "slope": 0.25260178297515296,
+        "slope_se": 0.04598936762770572,
+        "intercept_log10": -0.10821407161927477,
+        "r_squared": 0.8116699716921147,
+        "p_value": 0.000913662061252282,
+        "n_points": 9,
+        "max_point_leverage": 0.6024,
+        "leverages": {
+          "Micro-Vortices (Lab & Bio)": 0.3346,
+          "Bathtub Drain (Lab)": 0.2233,
+          "Tornadoes": 0.1512,
+          "Tropical Cyclone Core (RMW)": 0.1134,
+          "Ocean Eddies": 0.113,
+          "Tropical Cyclone Outer (ROCI)": 0.1111,
+          "Planetary Giant Vortices": 0.1132,
+          "Protoplanetary Disks (ALMA)": 0.2378,
+          "Spiral Galaxies": 0.6024
+        }
+      }
+    },
+    "all_11_drop_sparc_10_regimes": {
+      "regimes": [
+        "Quantum Superfluid He-4",
+        "Quantum BEC & He-3B",
+        "Micro-Vortices (Lab & Bio)",
+        "Bathtub Drain (Lab)",
+        "Tornadoes",
+        "Tropical Cyclone Core (RMW)",
+        "Ocean Eddies",
+        "Tropical Cyclone Outer (ROCI)",
+        "Planetary Giant Vortices",
+        "Protoplanetary Disks (ALMA)"
+      ],
+      "Gamma_vs_R": {
+        "slope": 1.1363544635785363,
+        "slope_se": 0.0769729780732153,
+        "intercept_log10": 1.2759311719740256,
+        "r_squared": 0.964593479948073,
+        "p_value": 4.359496380408255e-07,
+        "n_points": 10,
+        "max_point_leverage": 0.4178,
+        "leverages": {
+          "Quantum Superfluid He-4": 0.3887,
+          "Quantum BEC & He-3B": 0.2478,
+          "Micro-Vortices (Lab & Bio)": 0.1752,
+          "Bathtub Drain (Lab)": 0.1182,
+          "Tornadoes": 0.1,
+          "Tropical Cyclone Core (RMW)": 0.1241,
+          "Ocean Eddies": 0.1256,
+          "Tropical Cyclone Outer (ROCI)": 0.1403,
+          "Planetary Giant Vortices": 0.1624,
+          "Protoplanetary Disks (ALMA)": 0.4178
+        }
+      },
+      "T_vs_R": {
+        "slope": 0.8652623784388966,
+        "slope_se": 0.07787416441736389,
+        "intercept_log10": 0.33233889263115324,
+        "r_squared": 0.9391426932877727,
+        "p_value": 3.845604562373086e-06,
+        "n_points": 10,
+        "max_point_leverage": 0.4178,
+        "leverages": {
+          "Quantum Superfluid He-4": 0.3887,
+          "Quantum BEC & He-3B": 0.2478,
+          "Micro-Vortices (Lab & Bio)": 0.1752,
+          "Bathtub Drain (Lab)": 0.1182,
+          "Tornadoes": 0.1,
+          "Tropical Cyclone Core (RMW)": 0.1241,
+          "Ocean Eddies": 0.1256,
+          "Tropical Cyclone Outer (ROCI)": 0.1403,
+          "Planetary Giant Vortices": 0.1624,
+          "Protoplanetary Disks (ALMA)": 0.4178
+        }
+      },
+      "V_vs_R": {
+        "slope": 0.132257628558841,
+        "slope_se": 0.07616231527316387,
+        "intercept_log10": 0.5146616971192272,
+        "r_squared": 0.2737514729830931,
+        "p_value": 0.12068028573204881,
+        "n_points": 10,
+        "max_point_leverage": 0.4178,
+        "leverages": {
+          "Quantum Superfluid He-4": 0.3887,
+          "Quantum BEC & He-3B": 0.2478,
+          "Micro-Vortices (Lab & Bio)": 0.1752,
+          "Bathtub Drain (Lab)": 0.1182,
+          "Tornadoes": 0.1,
+          "Tropical Cyclone Core (RMW)": 0.1241,
+          "Ocean Eddies": 0.1256,
+          "Tropical Cyclone Outer (ROCI)": 0.1403,
+          "Planetary Giant Vortices": 0.1624,
+          "Protoplanetary Disks (ALMA)": 0.4178
+        }
+      }
+    },
+    "all_11_drop_he4_10_regimes": {
+      "regimes": [
+        "Quantum BEC & He-3B",
+        "Micro-Vortices (Lab & Bio)",
+        "Bathtub Drain (Lab)",
+        "Tornadoes",
+        "Tropical Cyclone Core (RMW)",
+        "Ocean Eddies",
+        "Tropical Cyclone Outer (ROCI)",
+        "Planetary Giant Vortices",
+        "Protoplanetary Disks (ALMA)",
+        "Spiral Galaxies"
+      ],
+      "Gamma_vs_R": {
+        "slope": 1.2600770509993262,
+        "slope_se": 0.03678412030589865,
+        "intercept_log10": 0.6259407868330227,
+        "r_squared": 0.9932287969992397,
+        "p_value": 5.763696291504991e-10,
+        "n_points": 10,
+        "max_point_leverage": 0.5417,
+        "leverages": {
+          "Quantum BEC & He-3B": 0.3101,
+          "Micro-Vortices (Lab & Bio)": 0.2317,
+          "Bathtub Drain (Lab)": 0.1587,
+          "Tornadoes": 0.1154,
+          "Tropical Cyclone Core (RMW)": 0.1001,
+          "Ocean Eddies": 0.1002,
+          "Tropical Cyclone Outer (ROCI)": 0.1023,
+          "Planetary Giant Vortices": 0.1082,
+          "Protoplanetary Disks (ALMA)": 0.2315,
+          "Spiral Galaxies": 0.5417
+        }
+      },
+      "T_vs_R": {
+        "slope": 0.7413208145509266,
+        "slope_se": 0.03828981884295212,
+        "intercept_log10": 0.9817170531705868,
+        "r_squared": 0.9791035342277637,
+        "p_value": 5.257898071188591e-08,
+        "n_points": 10,
+        "max_point_leverage": 0.5417,
+        "leverages": {
+          "Quantum BEC & He-3B": 0.3101,
+          "Micro-Vortices (Lab & Bio)": 0.2317,
+          "Bathtub Drain (Lab)": 0.1587,
+          "Tornadoes": 0.1154,
+          "Tropical Cyclone Core (RMW)": 0.1001,
+          "Ocean Eddies": 0.1002,
+          "Tropical Cyclone Outer (ROCI)": 0.1023,
+          "Planetary Giant Vortices": 0.1082,
+          "Protoplanetary Disks (ALMA)": 0.2315,
+          "Spiral Galaxies": 0.5417
+        }
+      },
+      "V_vs_R": {
+        "slope": 0.253729703481873,
+        "slope_se": 0.03767141599353262,
+        "intercept_log10": -0.11906336612628521,
+        "r_squared": 0.8500883696951,
+        "p_value": 0.00014725287469147195,
+        "n_points": 10,
+        "max_point_leverage": 0.5417,
+        "leverages": {
+          "Quantum BEC & He-3B": 0.3101,
+          "Micro-Vortices (Lab & Bio)": 0.2317,
+          "Bathtub Drain (Lab)": 0.1587,
+          "Tornadoes": 0.1154,
+          "Tropical Cyclone Core (RMW)": 0.1001,
+          "Ocean Eddies": 0.1002,
+          "Tropical Cyclone Outer (ROCI)": 0.1023,
+          "Planetary Giant Vortices": 0.1082,
+          "Protoplanetary Disks (ALMA)": 0.2315,
+          "Spiral Galaxies": 0.5417
+        }
+      }
+    },
+    "sub_bathtub_4_regimes": {
+      "regimes": [
+        "Quantum Superfluid He-4",
+        "Quantum BEC & He-3B",
+        "Micro-Vortices (Lab & Bio)",
+        "Bathtub Drain (Lab)"
+      ],
+      "Gamma_vs_R": {
+        "slope": 0.6989214190431821,
+        "slope_se": 0.2876856659614419,
+        "intercept_log10": -1.383812758993742,
+        "r_squared": 0.7469086807004219,
+        "p_value": 0.1357612131474184,
+        "n_points": 4,
+        "max_point_leverage": 0.7307,
+        "leverages": {
+          "Quantum Superfluid He-4": 0.7307,
+          "Quantum BEC & He-3B": 0.2807,
+          "Micro-Vortices (Lab & Bio)": 0.2893,
+          "Bathtub Drain (Lab)": 0.6993
+        }
+      },
+      "T_vs_R": {
+        "slope": 1.3398281860528642,
+        "slope_se": 0.26160572860148573,
+        "intercept_log10": 3.248243988324691,
+        "r_squared": 0.9291542058630216,
+        "p_value": 0.03607354748247438,
+        "n_points": 4,
+        "max_point_leverage": 0.7307,
+        "leverages": {
+          "Quantum Superfluid He-4": 0.7307,
+          "Quantum BEC & He-3B": 0.2807,
+          "Micro-Vortices (Lab & Bio)": 0.2893,
+          "Bathtub Drain (Lab)": 0.6993
+        }
+      },
+      "V_vs_R": {
+        "slope": -0.30746926665263663,
+        "slope_se": 0.27084779464001446,
+        "intercept_log10": -2.1715318793913387,
+        "r_squared": 0.39185750692436655,
+        "p_value": 0.3740147710014504,
+        "n_points": 4,
+        "max_point_leverage": 0.7307,
+        "leverages": {
+          "Quantum Superfluid He-4": 0.7307,
+          "Quantum BEC & He-3B": 0.2807,
+          "Micro-Vortices (Lab & Bio)": 0.2893,
+          "Bathtub Drain (Lab)": 0.6993
+        }
+      }
+    },
+    "terrestrial_macro_5_regimes": {
+      "regimes": [
+        "Bathtub Drain (Lab)",
+        "Tornadoes",
+        "Tropical Cyclone Core (RMW)",
+        "Ocean Eddies",
+        "Tropical Cyclone Outer (ROCI)"
+      ],
+      "Gamma_vs_R": {
+        "slope": 1.1124780684248388,
+        "slope_se": 0.22513166667045154,
+        "intercept_log10": 0.9729588756478194,
+        "r_squared": 0.8905827510754227,
+        "p_value": 0.015896987789887036,
+        "n_points": 5,
+        "max_point_leverage": 0.7662,
+        "leverages": {
+          "Bathtub Drain (Lab)": 0.7662,
+          "Tornadoes": 0.2714,
+          "Tropical Cyclone Core (RMW)": 0.2784,
+          "Ocean Eddies": 0.2883,
+          "Tropical Cyclone Outer (ROCI)": 0.3959
+        }
+      },
+      "T_vs_R": {
+        "slope": 0.8383789231690096,
+        "slope_se": 0.24496271502278877,
+        "intercept_log10": 0.8283372244124503,
+        "r_squared": 0.7961033925432691,
+        "p_value": 0.041767200722046365,
+        "n_points": 5,
+        "max_point_leverage": 0.7662,
+        "leverages": {
+          "Bathtub Drain (Lab)": 0.7662,
+          "Tornadoes": 0.2714,
+          "Tropical Cyclone Core (RMW)": 0.2784,
+          "Ocean Eddies": 0.2883,
+          "Tropical Cyclone Outer (ROCI)": 0.3959
+        }
+      },
       "V_vs_R": {
         "slope": 0.127163474580753,
         "slope_se": 0.23494419287846982,
@@ -716,49 +1620,167 @@
         "r_squared": 0.088963127421375,
         "p_value": 0.6259433092190577,
         "n_points": 5,
-        "max_point_leverage": 0.3959
+        "max_point_leverage": 0.7662,
+        "leverages": {
+          "Bathtub Drain (Lab)": 0.7662,
+          "Tornadoes": 0.2714,
+          "Tropical Cyclone Core (RMW)": 0.2784,
+          "Ocean Eddies": 0.2883,
+          "Tropical Cyclone Outer (ROCI)": 0.3959
+        }
       }
     },
-    "terrestrial_empirical_4_no_lab": {
-      "V_vs_R": {
-        "slope": -0.26541224411912806,
-        "slope_se": 0.41757929482490025,
-        "intercept_log10": 1.8794938936336278,
-        "r_squared": 0.16804765275756814,
-        "p_value": 0.5900638430711824,
-        "n_points": 4,
-        "max_point_leverage": 0.4715
-      }
-    },
-    "balanced_individual_empirical": {
-      "n_per_regime": 135,
+    "cosmic_3_regimes": {
+      "regimes": [
+        "Planetary Giant Vortices",
+        "Protoplanetary Disks (ALMA)",
+        "Spiral Galaxies"
+      ],
       "Gamma_vs_R": {
-        "slope": 1.2373102242024039,
-        "slope_se": 0.0065553905241908,
-        "intercept_log10": 0.7217700698544629,
-        "r_squared": 0.981459251110597,
-        "p_value": 0.0,
-        "n_points": 675,
-        "max_point_leverage": 0.0078
+        "slope": 1.231645344428167,
+        "slope_se": 0.006524492477023472,
+        "intercept_log10": 1.2128105177656252,
+        "r_squared": 0.9999719385606678,
+        "p_value": 0.0033723848197838068,
+        "n_points": 3,
+        "max_point_leverage": 0.8505,
+        "leverages": {
+          "Planetary Giant Vortices": 0.8155,
+          "Protoplanetary Disks (ALMA)": 0.3339,
+          "Spiral Galaxies": 0.8505
+        }
       },
       "T_vs_R": {
-        "slope": 0.7626897757975949,
-        "slope_se": 0.0065553905241907025,
-        "intercept_log10": 0.8745896668617741,
-        "r_squared": 0.9526365225631201,
-        "p_value": 0.0,
-        "n_points": 675,
-        "max_point_leverage": 0.0078
+        "slope": 0.7706605048828754,
+        "slope_se": 0.0032513501555547493,
+        "intercept_log10": 0.3822271949161884,
+        "r_squared": 0.9999822010840707,
+        "p_value": 0.0026858279387788468,
+        "n_points": 3,
+        "max_point_leverage": 0.8505,
+        "leverages": {
+          "Planetary Giant Vortices": 0.8155,
+          "Protoplanetary Disks (ALMA)": 0.3339,
+          "Spiral Galaxies": 0.8505
+        }
       },
       "V_vs_R": {
-        "slope": 0.23731022420240452,
-        "slope_se": 0.006555390524190637,
-        "intercept_log10": -0.07640979850365515,
-        "r_squared": 0.6607001289670863,
-        "p_value": 4.157693186232426e-160,
-        "n_points": 675,
-        "max_point_leverage": 0.0078
+        "slope": 0.22086414362555398,
+        "slope_se": 1.827566342617137e-05,
+        "intercept_log10": 0.5502083383932841,
+        "r_squared": 0.9999999931530703,
+        "p_value": 5.267785192632345e-05,
+        "n_points": 3,
+        "max_point_leverage": 0.8505,
+        "leverages": {
+          "Planetary Giant Vortices": 0.8155,
+          "Protoplanetary Disks (ALMA)": 0.3339,
+          "Spiral Galaxies": 0.8505
+        }
       }
+    },
+    "individual_tier2_plus_catalog_medians_18": {
+      "Gamma_vs_R": {
+        "slope": 1.2240607977630211,
+        "slope_se": 0.05162456131846166,
+        "intercept_log10": 0.8778199470328669,
+        "r_squared": 0.9723280622115539,
+        "p_value": 6.836353414258034e-14,
+        "n_points": 18,
+        "max_point_leverage": 0.4026
+      },
+      "T_vs_R": {
+        "slope": 0.7771440952929042,
+        "slope_se": 0.05177181577267294,
+        "intercept_log10": 0.7154548977769037,
+        "r_squared": 0.9337003557748194,
+        "p_value": 7.557633894781657e-11,
+        "n_points": 18,
+        "max_point_leverage": 0.4026
+      },
+      "V_vs_R": {
+        "slope": 0.22227874268876469,
+        "slope_se": 0.051704355283937846,
+        "intercept_log10": 0.08068377223661338,
+        "r_squared": 0.5359855786140773,
+        "p_value": 0.0005517713347486492,
+        "n_points": 18,
+        "max_point_leverage": 0.4026
+      }
+    }
+  },
+  "sparc_leverage_decomposition": {
+    "v1_6_regimes": 0.9006,
+    "v1_plus_planetary_and_alma": 0.6753,
+    "v1_plus_sub_bathtub": 0.6711,
+    "v2_all_11_regimes": 0.4826
+  },
+  "leave_one_regime_out_11": {
+    "drop_Quantum Superfluid He-4": {
+      "Gamma_slope": 1.2601,
+      "T_slope": 0.7413,
+      "V_slope": 0.2537,
+      "V_p": 0.0001
+    },
+    "drop_Quantum BEC & He-3B": {
+      "Gamma_slope": 1.1591,
+      "T_slope": 0.8422,
+      "V_slope": 0.1536,
+      "V_p": 0.037
+    },
+    "drop_Micro-Vortices (Lab & Bio)": {
+      "Gamma_slope": 1.1631,
+      "T_slope": 0.8356,
+      "V_slope": 0.1621,
+      "V_p": 0.0283
+    },
+    "drop_Bathtub Drain (Lab)": {
+      "Gamma_slope": 1.1724,
+      "T_slope": 0.8317,
+      "V_slope": 0.1666,
+      "V_p": 0.0223
+    },
+    "drop_Tornadoes": {
+      "Gamma_slope": 1.1802,
+      "T_slope": 0.8209,
+      "V_slope": 0.176,
+      "V_p": 0.0174
+    },
+    "drop_Tropical Cyclone Core (RMW)": {
+      "Gamma_slope": 1.1778,
+      "T_slope": 0.8236,
+      "V_slope": 0.1735,
+      "V_p": 0.0201
+    },
+    "drop_Ocean Eddies": {
+      "Gamma_slope": 1.1835,
+      "T_slope": 0.8178,
+      "V_slope": 0.1792,
+      "V_p": 0.0084
+    },
+    "drop_Tropical Cyclone Outer (ROCI)": {
+      "Gamma_slope": 1.1802,
+      "T_slope": 0.8213,
+      "V_slope": 0.1758,
+      "V_p": 0.0186
+    },
+    "drop_Planetary Giant Vortices": {
+      "Gamma_slope": 1.1772,
+      "T_slope": 0.8243,
+      "V_slope": 0.1724,
+      "V_p": 0.0212
+    },
+    "drop_Protoplanetary Disks (ALMA)": {
+      "Gamma_slope": 1.1674,
+      "T_slope": 0.8335,
+      "V_slope": 0.1636,
+      "V_p": 0.034
+    },
+    "drop_Spiral Galaxies": {
+      "Gamma_slope": 1.1364,
+      "T_slope": 0.8653,
+      "V_slope": 0.1323,
+      "V_p": 0.1207
     }
   },
   "rossby_crossover": {
@@ -769,7 +1791,7 @@
       "r_squared": 0.7811282346513528,
       "p_value": 0.04670290801711578,
       "n_points": 5,
-      "max_point_leverage": 0.3959
+      "max_point_leverage": 0.7662
     },
     "R_crossover_Ro_eq_1_m": 106739.66213848323,
     "R_crossover_Ro_eq_1_km": 106.7,
@@ -781,7 +1803,11 @@
       "drop_Tropical Cyclone Outer (ROCI)": 74.6
     },
     "core_to_eddy_Ro_ratio_at_40km": 634.5,
-    "note": "Ro = V/(fR) crosses unity along the velocity-dependent locus R = V/f, not a single universal radius. Across terrestrial catalogs, the transition spans roughly an order-of-magnitude band of 10-1,000 km (median fit ~O(100 km), LOO range 38.4-1,409.4 km)."
+    "planetary_giants_host_Ro": {
+      "Saturn North Polar Cyclone Eyewall (89 N)": 0.451,
+      "Jupiter Oval BA (Characteristic Scale)": 0.119,
+      "Jupiter Great Red Spot (2020.72 Mean Ring)": 0.121
+    }
   },
   "raw_sources_manifest": [
     {
@@ -808,6 +1834,16 @@
       "file": "SPARC_Lelli2016c.mrt",
       "bytes": 28259,
       "sha256": "5aa0501f6b0d881fa579030e315e7b5b6ef561a5bd3a07472f9929c7e5728243"
+    },
+    {
+      "file": "dsharp_II_huang2018_arXiv1812.04041.tex",
+      "bytes": 167346,
+      "sha256": "a239fb42effd9447f35bad03f6e76f2ca60d10efbe99e4a737940fa8fa424fea"
+    },
+    {
+      "file": "dsharp_I_andrews2018_arXiv1812.04040.tex",
+      "bytes": 104613,
+      "sha256": "288012451f4e9f027f9143a2ebf78f68a72fb64b5115ddba9fee6f0312732a34"
     },
     {
       "file": "ibtracs.since1980.list.v04r01.csv",
