@@ -1,0 +1,11 @@
+{
+  "post1": {
+    "text": "Viral headlines claim the universe spins one way inside a black hole, and people still argue if Earth's spin controls bathtubs and tornadoes.\n\nI checked over 750,000 real vortices across public archives to test every one:\n\n- Bathtub drains: MYTH (Earth's spin is 10,000 times too weak)\n- 71,439 NOAA tornadoes: MYTH (too small and fast, 3 seconds per turn)\n- 4,746 hurricanes vs 6,497 ocean eddies at 25 miles wide: 634x cliff (hurricane cores ignore Earth's spin, while 99% of ocean eddies lock to it)\n- 667,944 spiral galaxies: MYTH (50/50 spin after mirror-image bias control, zero cosmic bias)",
+    "media": "vortices_blackhole_myth_v3_16x9.mp4",
+    "alt_media_card": "card1_vortices_myth_scorecard_card_pal256.png"
+  },
+  "reply1": {
+    "text": "Full 31-order scaling audit (quantum He-4 to spiral galaxies, Gamma ~ R^1.18, R^2 = 0.98), code & archives:\n\nGitHub: https://github.com/rpinho/physics/tree/main/vortices_22_orders_2026\nZenodo v2 DOI: https://doi.org/10.5281/zenodo.25722797",
+    "media": "../figures/vortices_31_orders_scaling_v2_pal256.png"
+  }
+}

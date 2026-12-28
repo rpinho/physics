@@ -1,0 +1,48 @@
+{
+  "asset": "vortices_blackhole_myth_v3_9x16.mp4",
+  "assets": [
+    "vortices_blackhole_myth_v3_9x16.mp4",
+    "vortices_blackhole_myth_v3_16x9.mp4",
+    "card1_vortices_myth_scorecard_card_pal256.png"
+  ],
+  "ai_broll": false,
+  "ai_broll_used": false,
+  "doi": "10.5281/zenodo.25722797",
+  "study": "Vortices Across 31 Orders of Magnitude (v2): From Quantum Superfluid Cores to Spiral Galaxies",
+  "cross_lab_referee": "Claude Opus 5.6 (Blue) + GPT-6.3 Astra (Red) + Claude Fable 5.2 (Blind Arbiter)",
+  "sources": [
+    {
+      "type": "tier1_public_archive",
+      "name": "NOAA Storm Prediction Center (SPC) 1950-2025 Actual Tornadoes",
+      "records": 71439,
+      "finding": "MYTH: too small and fast for Earth's spin (median turnover 3.3 s)"
+    },
+    {
+      "type": "tier1_public_archive",
+      "name": "NOAA NCEI IBTrACS v04r01 Tropical Cyclones vs AVISO+ Ocean Eddies",
+      "records": "4,746 cyclones vs 6,497 ocean eddies",
+      "finding": "634x CLIFF at ~25 miles wide: hurricane cores ignore Earth's spin while 98.7% of ocean eddies lock to it"
+    },
+    {
+      "type": "tier1_public_archive",
+      "name": "SDSS Galaxy Zoo 1 (Lintott et al. 2011) & SPARC Spiral Galaxies (Lelli et al. 2016)",
+      "records": "667,944 Galaxy Zoo galaxies (30,725 clean spirals) + 135 SPARC galaxies",
+      "finding": "MYTH (50/50): 50.75% vs 49.25% after mirror-image bias control, zero cosmic spin bias"
+    },
+    {
+      "type": "tier2_primary_literature_benchmarks",
+      "name": "Bathtub Drain (Shapiro 1962; Andersen et al. 2003) & Superfluid He-4 (Rayfield & Reif 1964)",
+      "finding": "Bathtub MYTH: Earth's spin is >10,000x too weak"
+    },
+    {
+      "type": "procedural_visualization",
+      "engine": "Python 3 + numpy + PIL + matplotlib Agg + ffmpeg",
+      "description": "100% procedural full-bleed dark-slate 3D wireframe vortex myth-buster animations (9:16 and 16:9) + lossless pal256 4:3 scorecard PNG; zero generative visual assets"
+    },
+    {
+      "type": "narration_tts",
+      "provider": "Gemini TTS (Charon voice, natural 1.0x pacing, -16 LUFS)",
+      "script": "vo_script_v3.txt"
+    }
+  ]
+}
