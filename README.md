@@ -25,6 +25,7 @@ Brian Armstrong's November 7 [post](https://x.com/brian_armstrong/status/2119150
 | Repo | What it is | Status / DOI |
 |---|---|---|
 | [ham-radio-flare-blackouts](https://github.com/rpinho/ham-radio-flare-blackouts) | How big must a solar flare be to black out shortwave radio? Flare-by-flare census of solar X-ray flare ionospheric absorption from WSPR and Reverse Beacon Network reports, 2008-2026. | Zenodo [`10.5281/zenodo.25127487`](https://doi.org/10.5281/zenodo.25127487) |
+| [gwosc_subthreshold_audit_2026](gwosc_subthreshold_audit_2026/) | LIGO GWOSC open-strain coherent H1-L1 audit of all 22 O1-O3b marginal triggers + 2 positive controls with 200 unphysical time slides and glitch-morphology vetoes (cross-lab refereed by GPT-6.3 Astra & Claude Opus 5.6). | Zenodo [`10.5281/zenodo.25703081`](https://doi.org/10.5281/zenodo.25703081) |
 
 ## Results
 

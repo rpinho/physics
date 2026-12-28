@@ -1,0 +1,999 @@
+{
+  "source": "GWOSC API v2 (https://gwosc.org/api/v2/)",
+  "n_positive_controls": 2,
+  "n_marginal_audited": 22,
+  "n_excluded_no_hl": 5,
+  "events": [
+    {
+      "role": "positive_control",
+      "catalog": "GWTC-1-confident",
+      "name": "GW150914",
+      "short_name": "GW150914-v3",
+      "run": "O1",
+      "gps": 1126259462.4,
+      "detectors": [
+        "H1",
+        "L1"
+      ],
+      "catalog_params": {
+        "network_matched_filter_snr": null,
+        "far": null,
+        "p_astro": null,
+        "chirp_mass_source": null,
+        "total_mass_source": null,
+        "mass_1_source": null,
+        "mass_2_source": null
+      },
+      "files": {
+        "H1": {
+          "filename": "GW150914-v3_H1_1126259447_32s.hdf5",
+          "url": "https://gwosc.org/eventapi/json/GWTC-1-confident/GW150914/v3/H-H1_GWOSC_4KHZ_R1-1126259447-32.hdf5",
+          "gps_start": 1126259447,
+          "duration": 32,
+          "sample_rate_hz": 4096,
+          "sha256": "c5ea87beced5094b56b4d694f3a36e6d59f74d3a46e546b980a6a199d1f252a9",
+          "size_bytes": 1040781
+        },
+        "L1": {
+          "filename": "GW150914-v3_L1_1126259447_32s.hdf5",
+          "url": "https://gwosc.org/eventapi/json/GWTC-1-confident/GW150914/v3/L-L1_GWOSC_4KHZ_R1-1126259447-32.hdf5",
+          "gps_start": 1126259447,
+          "duration": 32,
+          "sample_rate_hz": 4096,
+          "sha256": "9d65bde82f7ec035bea4c02228bce4acb3dcaae774c047edce71ef2ad64f1cc4",
+          "size_bytes": 1007262
+        }
+      }
+    },
+    {
+      "role": "positive_control",
+      "catalog": "GWTC-2",
+      "name": "GW190521",
+      "short_name": "GW190521-v3",
+      "run": "O3a",
+      "gps": 1242442967.4,
+      "detectors": [
+        "H1",
+        "L1",
+        "V1"
+      ],
+      "catalog_params": {
+        "network_matched_filter_snr": null,
+        "far": null,
+        "p_astro": null,
+        "chirp_mass_source": null,
+        "total_mass_source": null,
+        "mass_1_source": null,
+        "mass_2_source": null
+      },
+      "files": {
+        "H1": {
+          "filename": "GW190521-v3_H1_1242442952_32s.hdf5",
+          "url": "https://gwosc.org/eventapi/json/GWTC-2/GW190521/v3/H-H1_GWOSC_4KHZ_R1-1242442952-32.hdf5",
+          "gps_start": 1242442952,
+          "duration": 32,
+          "sample_rate_hz": 4096,
+          "sha256": "f162b706f823d5a7cf12858ea797d3c291e6744fc54bf5302c4252c48c2016ba",
+          "size_bytes": 1035044
+        },
+        "L1": {
+          "filename": "GW190521-v3_L1_1242442952_32s.hdf5",
+          "url": "https://gwosc.org/eventapi/json/GWTC-2/GW190521/v3/L-L1_GWOSC_4KHZ_R1-1242442952-32.hdf5",
+          "gps_start": 1242442952,
+          "duration": 32,
+          "sample_rate_hz": 4096,
+          "sha256": "77b8ead6ce915bc8c553c5f6f5be210291c81a90b928979ad3b9bb3af3967ead",
+          "size_bytes": 1039581
+        }
+      }
+    },
+    {
+      "role": "marginal_trigger",
+      "catalog": "GWTC-1-marginal",
+      "name": "170720",
+      "short_name": "170720-v1",
+      "run": "O2",
+      "gps": 1184625889.8,
+      "detectors": [
+        "H1",
+        "L1"
+      ],
+      "catalog_params": {
+        "network_matched_filter_snr": null,
+        "far": null,
+        "p_astro": null,
+        "chirp_mass_source": null,
+        "total_mass_source": null,
+        "mass_1_source": null,
+        "mass_2_source": null
+      },
+      "files": {
+        "H1": {
+          "filename": "170720-v1_H1_1184625874_32s.hdf5",
+          "url": "https://gwosc.org/eventapi/json/GWTC-1-marginal/170720/v1/H-H1_GWOSC_4KHZ_R1-1184625874-32.hdf5",
+          "gps_start": 1184625874,
+          "duration": 32,
+          "sample_rate_hz": 4096,
+          "sha256": "a534c7f5c1d0d72eca1e7237ad2f79a992c3b575f3c7ad21771ebc778c123c6b",
+          "size_bytes": 1035639
+        },
+        "L1": {
+          "filename": "170720-v1_L1_1184625874_32s.hdf5",
+          "url": "https://gwosc.org/eventapi/json/GWTC-1-marginal/170720/v1/L-L1_GWOSC_4KHZ_R1-1184625874-32.hdf5",
+          "gps_start": 1184625874,
+          "duration": 32,
+          "sample_rate_hz": 4096,
+          "sha256": "2b927af50360aa3eb054de6667aa5ed1b736b9b0c55ab5c21e88c2de99d50706",
+          "size_bytes": 1037015
+        }
+      }
+    },
+    {
+      "role": "marginal_trigger",
+      "catalog": "GWTC-1-marginal",
+      "name": "170705",
+      "short_name": "170705-v1",
+      "run": "O2",
+      "gps": 1183279534.3,
+      "detectors": [
+        "H1",
+        "L1"
+      ],
+      "catalog_params": {
+        "network_matched_filter_snr": null,
+        "far": null,
+        "p_astro": null,
+        "chirp_mass_source": null,
+        "total_mass_source": null,
+        "mass_1_source": null,
+        "mass_2_source": null
+      },
+      "files": {
+        "H1": {
+          "filename": "170705-v1_H1_1183279519_32s.hdf5",
+          "url": "https://gwosc.org/eventapi/json/GWTC-1-marginal/170705/v1/H-H1_GWOSC_4KHZ_R1-1183279519-32.hdf5",
+          "gps_start": 1183279519,
+          "duration": 32,
+          "sample_rate_hz": 4096,
+          "sha256": "153d60ee363c684daa81d06c6c6d8ee39b9ddf377c0e8eb65f227964fe2a5cf0",
+          "size_bytes": 1031325
+        },
+        "L1": {
+          "filename": "170705-v1_L1_1183279519_32s.hdf5",
+          "url": "https://gwosc.org/eventapi/json/GWTC-1-marginal/170705/v1/L-L1_GWOSC_4KHZ_R1-1183279519-32.hdf5",
+          "gps_start": 1183279519,
+          "duration": 32,
+          "sample_rate_hz": 4096,
+          "sha256": "dc2acecff6686a6620bdb485a97236a811ac0ed85c0ebddf1eacad02be0ec481",
+          "size_bytes": 1040870
+        }
+      }
+    },
+    {
+      "role": "marginal_trigger",
+      "catalog": "GWTC-1-marginal",
+      "name": "170630",
+      "short_name": "170630-v1",
+      "run": "O2",
+      "gps": 1182874645.8,
+      "detectors": [
+        "H1",
+        "L1"
+      ],
+      "catalog_params": {
+        "network_matched_filter_snr": null,
+        "far": null,
+        "p_astro": null,
+        "chirp_mass_source": null,
+        "total_mass_source": null,
+        "mass_1_source": null,
+        "mass_2_source": null
+      },
+      "files": {
+        "H1": {
+          "filename": "170630-v1_H1_1182874630_32s.hdf5",
+          "url": "https://gwosc.org/eventapi/json/GWTC-1-marginal/170630/v1/H-H1_GWOSC_4KHZ_R1-1182874630-32.hdf5",
+          "gps_start": 1182874630,
+          "duration": 32,
+          "sample_rate_hz": 4096,
+          "sha256": "e744d08909b7064b239fbfbdd4913e36a2cdb7b3abcf7f1eed4cb05ced087297",
+          "size_bytes": 1033770
+        },
+        "L1": {
+          "filename": "170630-v1_L1_1182874630_32s.hdf5",
+          "url": "https://gwosc.org/eventapi/json/GWTC-1-marginal/170630/v1/L-L1_GWOSC_4KHZ_R1-1182874630-32.hdf5",
+          "gps_start": 1182874630,
+          "duration": 32,
+          "sample_rate_hz": 4096,
+          "sha256": "ad6c959d548b664c7e5320727c6433da58b882ded9114e5d810f868eec4d17df",
+          "size_bytes": 1039260
+        }
+      }
+    },
+    {
+      "role": "marginal_trigger",
+      "catalog": "GWTC-1-marginal",
+      "name": "170616",
+      "short_name": "170616-v1",
+      "run": "O2",
+      "gps": 1181677658.8,
+      "detectors": [
+        "H1",
+        "L1"
+      ],
+      "catalog_params": {
+        "network_matched_filter_snr": null,
+        "far": null,
+        "p_astro": null,
+        "chirp_mass_source": null,
+        "total_mass_source": null,
+        "mass_1_source": null,
+        "mass_2_source": null
+      },
+      "files": {
+        "H1": {
+          "filename": "170616-v1_H1_1181677643_32s.hdf5",
+          "url": "https://gwosc.org/eventapi/json/GWTC-1-marginal/170616/v1/H-H1_GWOSC_4KHZ_R1-1181677643-32.hdf5",
+          "gps_start": 1181677643,
+          "duration": 32,
+          "sample_rate_hz": 4096,
+          "sha256": "2e26b0d2af9112f7a80cfda743e7c0ddf162c66724aa849bc113d94ed6daccd1",
+          "size_bytes": 1034007
+        },
+        "L1": {
+          "filename": "170616-v1_L1_1181677643_32s.hdf5",
+          "url": "https://gwosc.org/eventapi/json/GWTC-1-marginal/170616/v1/L-L1_GWOSC_4KHZ_R1-1181677643-32.hdf5",
+          "gps_start": 1181677643,
+          "duration": 32,
+          "sample_rate_hz": 4096,
+          "sha256": "60b24ef1a81416f755acbb20b8df54060fbc2179df096e777ca2efbe99eaab76",
+          "size_bytes": 1038351
+        }
+      }
+    },
+    {
+      "role": "marginal_trigger",
+      "catalog": "GWTC-1-marginal",
+      "name": "170423",
+      "short_name": "170423-v1",
+      "run": "O2",
+      "gps": 1176984663.0,
+      "detectors": [
+        "H1",
+        "L1"
+      ],
+      "catalog_params": {
+        "network_matched_filter_snr": null,
+        "far": null,
+        "p_astro": null,
+        "chirp_mass_source": null,
+        "total_mass_source": null,
+        "mass_1_source": null,
+        "mass_2_source": null
+      },
+      "files": {
+        "H1": {
+          "filename": "170423-v1_H1_1176984647_32s.hdf5",
+          "url": "https://gwosc.org/eventapi/json/GWTC-1-marginal/170423/v1/H-H1_GWOSC_4KHZ_R1-1176984647-32.hdf5",
+          "gps_start": 1176984647,
+          "duration": 32,
+          "sample_rate_hz": 4096,
+          "sha256": "4d5b5920aa34100e097e087179f3163fce1aa421016e9f615e2993b7dcf19ab5",
+          "size_bytes": 1032838
+        },
+        "L1": {
+          "filename": "170423-v1_L1_1176984647_32s.hdf5",
+          "url": "https://gwosc.org/eventapi/json/GWTC-1-marginal/170423/v1/L-L1_GWOSC_4KHZ_R1-1176984647-32.hdf5",
+          "gps_start": 1176984647,
+          "duration": 32,
+          "sample_rate_hz": 4096,
+          "sha256": "d8feabbc76d210992ee6e11ab418cf1f51505a8998393f33802cab439f79cf9a",
+          "size_bytes": 1037110
+        }
+      }
+    },
+    {
+      "role": "marginal_trigger",
+      "catalog": "GWTC-1-marginal",
+      "name": "170412",
+      "short_name": "170412-v1",
+      "run": "O2",
+      "gps": 1176047817.0,
+      "detectors": [
+        "H1",
+        "L1"
+      ],
+      "catalog_params": {
+        "network_matched_filter_snr": null,
+        "far": null,
+        "p_astro": null,
+        "chirp_mass_source": null,
+        "total_mass_source": null,
+        "mass_1_source": null,
+        "mass_2_source": null
+      },
+      "files": {
+        "H1": {
+          "filename": "170412-v1_H1_1176047801_32s.hdf5",
+          "url": "https://gwosc.org/eventapi/json/GWTC-1-marginal/170412/v1/H-H1_GWOSC_4KHZ_R1-1176047801-32.hdf5",
+          "gps_start": 1176047801,
+          "duration": 32,
+          "sample_rate_hz": 4096,
+          "sha256": "8b1b06a7062270dfb7c708f99e700b33fea341391a6c8832b827115115daa9a3",
+          "size_bytes": 1034926
+        },
+        "L1": {
+          "filename": "170412-v1_L1_1176047801_32s.hdf5",
+          "url": "https://gwosc.org/eventapi/json/GWTC-1-marginal/170412/v1/L-L1_GWOSC_4KHZ_R1-1176047801-32.hdf5",
+          "gps_start": 1176047801,
+          "duration": 32,
+          "sample_rate_hz": 4096,
+          "sha256": "5166d6341660a4464544b8b6ef0d2599e4e3982d08d9da6ec2d0e82c8125bacf",
+          "size_bytes": 1037983
+        }
+      }
+    },
+    {
+      "role": "marginal_trigger",
+      "catalog": "GWTC-1-marginal",
+      "name": "170405",
+      "short_name": "170405-v1",
+      "run": "O2",
+      "gps": 1175425510.7,
+      "detectors": [
+        "H1",
+        "L1"
+      ],
+      "catalog_params": {
+        "network_matched_filter_snr": null,
+        "far": null,
+        "p_astro": null,
+        "chirp_mass_source": null,
+        "total_mass_source": null,
+        "mass_1_source": null,
+        "mass_2_source": null
+      },
+      "files": {
+        "H1": {
+          "filename": "170405-v1_H1_1175425495_32s.hdf5",
+          "url": "https://gwosc.org/eventapi/json/GWTC-1-marginal/170405/v1/H-H1_GWOSC_4KHZ_R1-1175425495-32.hdf5",
+          "gps_start": 1175425495,
+          "duration": 32,
+          "sample_rate_hz": 4096,
+          "sha256": "30b5ded70f121beee9540418c474c330b72f559f7a34c7fc9a117a2469dcf1db",
+          "size_bytes": 1032587
+        },
+        "L1": {
+          "filename": "170405-v1_L1_1175425495_32s.hdf5",
+          "url": "https://gwosc.org/eventapi/json/GWTC-1-marginal/170405/v1/L-L1_GWOSC_4KHZ_R1-1175425495-32.hdf5",
+          "gps_start": 1175425495,
+          "duration": 32,
+          "sample_rate_hz": 4096,
+          "sha256": "b7581962737e9df63c1c6665b30e4abef1630294766bc1f10785298762e2589c",
+          "size_bytes": 1035634
+        }
+      }
+    },
+    {
+      "role": "marginal_trigger",
+      "catalog": "GWTC-1-marginal",
+      "name": "170219",
+      "short_name": "170219-v1",
+      "run": "O2",
+      "gps": 1171548267.0,
+      "detectors": [
+        "H1",
+        "L1"
+      ],
+      "catalog_params": {
+        "network_matched_filter_snr": null,
+        "far": null,
+        "p_astro": null,
+        "chirp_mass_source": null,
+        "total_mass_source": null,
+        "mass_1_source": null,
+        "mass_2_source": null
+      },
+      "files": {
+        "H1": {
+          "filename": "170219-v1_H1_1171548251_32s.hdf5",
+          "url": "https://gwosc.org/eventapi/json/GWTC-1-marginal/170219/v1/H-H1_GWOSC_4KHZ_R1-1171548251-32.hdf5",
+          "gps_start": 1171548251,
+          "duration": 32,
+          "sample_rate_hz": 4096,
+          "sha256": "9f7740a27fad54cd972f97272b9869d4dbba7bdb849d73ecf825be4d0c8a5b0f",
+          "size_bytes": 1033422
+        },
+        "L1": {
+          "filename": "170219-v1_L1_1171548251_32s.hdf5",
+          "url": "https://gwosc.org/eventapi/json/GWTC-1-marginal/170219/v1/L-L1_GWOSC_4KHZ_R1-1171548251-32.hdf5",
+          "gps_start": 1171548251,
+          "duration": 32,
+          "sample_rate_hz": 4096,
+          "sha256": "714eccb2f255356a0104ff87cc4b5b992355b1c54fcf5899aa6dfaeeeb2916b4",
+          "size_bytes": 1005136
+        }
+      }
+    },
+    {
+      "role": "marginal_trigger",
+      "catalog": "GWTC-1-marginal",
+      "name": "170208",
+      "short_name": "170208-v1",
+      "run": "O2",
+      "gps": 1170585583.8,
+      "detectors": [
+        "H1",
+        "L1"
+      ],
+      "catalog_params": {
+        "network_matched_filter_snr": null,
+        "far": null,
+        "p_astro": null,
+        "chirp_mass_source": null,
+        "total_mass_source": null,
+        "mass_1_source": null,
+        "mass_2_source": null
+      },
+      "files": {
+        "H1": {
+          "filename": "170208-v1_H1_1170585568_32s.hdf5",
+          "url": "https://gwosc.org/eventapi/json/GWTC-1-marginal/170208/v1/H-H1_GWOSC_4KHZ_R1-1170585568-32.hdf5",
+          "gps_start": 1170585568,
+          "duration": 32,
+          "sample_rate_hz": 4096,
+          "sha256": "f94aca713f62df3fc17b9a57948576e2aae8b55b2f01f022133b1ba681f02b2c",
+          "size_bytes": 1033141
+        },
+        "L1": {
+          "filename": "170208-v1_L1_1170585568_32s.hdf5",
+          "url": "https://gwosc.org/eventapi/json/GWTC-1-marginal/170208/v1/L-L1_GWOSC_4KHZ_R1-1170585568-32.hdf5",
+          "gps_start": 1170585568,
+          "duration": 32,
+          "sample_rate_hz": 4096,
+          "sha256": "ace4bcd4e417df7b27295df83c3b124b5fb90b161fc901e9b3d6bdb669e755dc",
+          "size_bytes": 1012010
+        }
+      }
+    },
+    {
+      "role": "marginal_trigger",
+      "catalog": "GWTC-1-marginal",
+      "name": "161217",
+      "short_name": "161217-v1",
+      "run": "O2",
+      "gps": 1165994201.4,
+      "detectors": [
+        "H1",
+        "L1"
+      ],
+      "catalog_params": {
+        "network_matched_filter_snr": null,
+        "far": null,
+        "p_astro": null,
+        "chirp_mass_source": null,
+        "total_mass_source": null,
+        "mass_1_source": null,
+        "mass_2_source": null
+      },
+      "files": {
+        "H1": {
+          "filename": "161217-v1_H1_1165994186_32s.hdf5",
+          "url": "https://gwosc.org/eventapi/json/GWTC-1-marginal/161217/v1/H-H1_GWOSC_4KHZ_R1-1165994186-32.hdf5",
+          "gps_start": 1165994186,
+          "duration": 32,
+          "sample_rate_hz": 4096,
+          "sha256": "ed81dcd309023bb6c2e21bb22686053cb3352160ba72e488ef40b75560c5a36f",
+          "size_bytes": 1033864
+        },
+        "L1": {
+          "filename": "161217-v1_L1_1165994186_32s.hdf5",
+          "url": "https://gwosc.org/eventapi/json/GWTC-1-marginal/161217/v1/L-L1_GWOSC_4KHZ_R1-1165994186-32.hdf5",
+          "gps_start": 1165994186,
+          "duration": 32,
+          "sample_rate_hz": 4096,
+          "sha256": "367a9828679fce343394b07e7c51af14630b766c58b65a56035a87eb2e9a77a5",
+          "size_bytes": 1023036
+        }
+      }
+    },
+    {
+      "role": "marginal_trigger",
+      "catalog": "GWTC-1-marginal",
+      "name": "161202",
+      "short_name": "161202-v1",
+      "run": "O2",
+      "gps": 1164686041.9,
+      "detectors": [
+        "H1",
+        "L1"
+      ],
+      "catalog_params": {
+        "network_matched_filter_snr": null,
+        "far": null,
+        "p_astro": null,
+        "chirp_mass_source": null,
+        "total_mass_source": null,
+        "mass_1_source": null,
+        "mass_2_source": null
+      },
+      "files": {
+        "H1": {
+          "filename": "161202-v1_H1_1164686026_32s.hdf5",
+          "url": "https://gwosc.org/eventapi/json/GWTC-1-marginal/161202/v1/H-H1_GWOSC_4KHZ_R1-1164686026-32.hdf5",
+          "gps_start": 1164686026,
+          "duration": 32,
+          "sample_rate_hz": 4096,
+          "sha256": "94ed4d261fb0691c66546530134bb121e91cf9f33d5f869ae6566a026b7698e8",
+          "size_bytes": 1033593
+        },
+        "L1": {
+          "filename": "161202-v1_L1_1164686026_32s.hdf5",
+          "url": "https://gwosc.org/eventapi/json/GWTC-1-marginal/161202/v1/L-L1_GWOSC_4KHZ_R1-1164686026-32.hdf5",
+          "gps_start": 1164686026,
+          "duration": 32,
+          "sample_rate_hz": 4096,
+          "sha256": "796c998e00065be5a7f8f1a3673c88cc240812b8da739dbc2786646a1cf9af93",
+          "size_bytes": 1028847
+        }
+      }
+    },
+    {
+      "role": "marginal_trigger",
+      "catalog": "GWTC-1-marginal",
+      "name": "151116",
+      "short_name": "151116-v1",
+      "run": "O1",
+      "gps": 1131748925.7,
+      "detectors": [
+        "H1",
+        "L1"
+      ],
+      "catalog_params": {
+        "network_matched_filter_snr": null,
+        "far": null,
+        "p_astro": null,
+        "chirp_mass_source": null,
+        "total_mass_source": null,
+        "mass_1_source": null,
+        "mass_2_source": null
+      },
+      "files": {
+        "H1": {
+          "filename": "151116-v1_H1_1131748910_32s.hdf5",
+          "url": "https://gwosc.org/eventapi/json/GWTC-1-marginal/151116/v1/H-H1_GWOSC_4KHZ_R1-1131748910-32.hdf5",
+          "gps_start": 1131748910,
+          "duration": 32,
+          "sample_rate_hz": 4096,
+          "sha256": "68dd7b9305921bdedd33ff522832fa7c57c45e8651e13c3c04c0307c32e0096b",
+          "size_bytes": 1039555
+        },
+        "L1": {
+          "filename": "151116-v1_L1_1131748910_32s.hdf5",
+          "url": "https://gwosc.org/eventapi/json/GWTC-1-marginal/151116/v1/L-L1_GWOSC_4KHZ_R1-1131748910-32.hdf5",
+          "gps_start": 1131748910,
+          "duration": 32,
+          "sample_rate_hz": 4096,
+          "sha256": "d8974a6725de7a0f5ef7e72be5ae9a9dcd7974cf00bb1ca3a867729fc3757fc5",
+          "size_bytes": 1014540
+        }
+      }
+    },
+    {
+      "role": "marginal_trigger",
+      "catalog": "GWTC-1-marginal",
+      "name": "151012.2",
+      "short_name": "151012.2-v1",
+      "run": "O1",
+      "gps": 1128666662.2,
+      "detectors": [
+        "H1",
+        "L1"
+      ],
+      "catalog_params": {
+        "network_matched_filter_snr": null,
+        "far": null,
+        "p_astro": null,
+        "chirp_mass_source": null,
+        "total_mass_source": null,
+        "mass_1_source": null,
+        "mass_2_source": null
+      },
+      "files": {
+        "H1": {
+          "filename": "151012.2-v1_H1_1128666647_32s.hdf5",
+          "url": "https://gwosc.org/eventapi/json/GWTC-1-marginal/151012.2/v1/H-H1_GWOSC_4KHZ_R1-1128666647-32.hdf5",
+          "gps_start": 1128666647,
+          "duration": 32,
+          "sample_rate_hz": 4096,
+          "sha256": "50b0d275e632ef1e5c10dca9199ea80386fa63d54a77c0b49abc8767a91e04d7",
+          "size_bytes": 1038902
+        },
+        "L1": {
+          "filename": "151012.2-v1_L1_1128666647_32s.hdf5",
+          "url": "https://gwosc.org/eventapi/json/GWTC-1-marginal/151012.2/v1/L-L1_GWOSC_4KHZ_R1-1128666647-32.hdf5",
+          "gps_start": 1128666647,
+          "duration": 32,
+          "sample_rate_hz": 4096,
+          "sha256": "890354cd301f66e3a9c9bf4ea74172d81af05725c377c6fb28ec899015ff3f23",
+          "size_bytes": 1014787
+        }
+      }
+    },
+    {
+      "role": "marginal_trigger",
+      "catalog": "GWTC-1-marginal",
+      "name": "151008",
+      "short_name": "151008-v1",
+      "run": "O1",
+      "gps": 1128348574.5,
+      "detectors": [
+        "H1",
+        "L1"
+      ],
+      "catalog_params": {
+        "network_matched_filter_snr": null,
+        "far": null,
+        "p_astro": null,
+        "chirp_mass_source": null,
+        "total_mass_source": null,
+        "mass_1_source": null,
+        "mass_2_source": null
+      },
+      "files": {
+        "H1": {
+          "filename": "151008-v1_H1_1128348559_32s.hdf5",
+          "url": "https://gwosc.org/eventapi/json/GWTC-1-marginal/151008/v1/H-H1_GWOSC_4KHZ_R1-1128348559-32.hdf5",
+          "gps_start": 1128348559,
+          "duration": 32,
+          "sample_rate_hz": 4096,
+          "sha256": "c4bf4e83d56f974b8c8ca6dd78068aa4bbe54fd1d81ae833cc3012225704bbbf",
+          "size_bytes": 1040698
+        },
+        "L1": {
+          "filename": "151008-v1_L1_1128348559_32s.hdf5",
+          "url": "https://gwosc.org/eventapi/json/GWTC-1-marginal/151008/v1/L-L1_GWOSC_4KHZ_R1-1128348559-32.hdf5",
+          "gps_start": 1128348559,
+          "duration": 32,
+          "sample_rate_hz": 4096,
+          "sha256": "840ba82e6fe80489ae7d36759ceca38a712e6d82bb3462a86e3095d00da4992b",
+          "size_bytes": 1012527
+        }
+      }
+    },
+    {
+      "role": "marginal_trigger",
+      "catalog": "GWTC-2.1-marginal",
+      "name": "GW190531_023648",
+      "short_name": "GW190531_023648-v1",
+      "run": "O3a",
+      "gps": 1243305426.3,
+      "detectors": [
+        "H1",
+        "L1",
+        "V1"
+      ],
+      "catalog_params": {},
+      "files": {
+        "H1": {
+          "filename": "GW190531_023648-v1_H1_1243305411_32s.hdf5",
+          "url": "https://gwosc.org/eventapi/json/GWTC-2.1-marginal/GW190531_023648/v1/H-H1_GWOSC_4KHZ_R1-1243305411-32.hdf5",
+          "gps_start": 1243305411,
+          "duration": 32,
+          "sample_rate_hz": 4096,
+          "sha256": "855d7d0237ba4ddbe6f9c8572f8136f91ccab8584a87e7841a005d52af8e11ee",
+          "size_bytes": 1038546
+        },
+        "L1": {
+          "filename": "GW190531_023648-v1_L1_1243305411_32s.hdf5",
+          "url": "https://gwosc.org/eventapi/json/GWTC-2.1-marginal/GW190531_023648/v1/L-L1_GWOSC_4KHZ_R1-1243305411-32.hdf5",
+          "gps_start": 1243305411,
+          "duration": 32,
+          "sample_rate_hz": 4096,
+          "sha256": "38a069515663f2b7057d3a42b236127faa87932314bc724f17ef7221149a4087",
+          "size_bytes": 1040493
+        }
+      }
+    },
+    {
+      "role": "marginal_trigger",
+      "catalog": "GWTC-2.1-marginal",
+      "name": "GW190426_152155",
+      "short_name": "GW190426_152155-v2",
+      "run": "O3a",
+      "gps": 1240327333.3,
+      "detectors": [
+        "H1",
+        "L1",
+        "V1"
+      ],
+      "catalog_params": {},
+      "files": {
+        "H1": {
+          "filename": "GW190426_152155-v2_H1_1240327318_32s.hdf5",
+          "url": "https://gwosc.org/eventapi/json/GWTC-2.1-marginal/GW190426_152155/v2/H-H1_GWOSC_4KHZ_R1-1240327318-32.hdf5",
+          "gps_start": 1240327318,
+          "duration": 32,
+          "sample_rate_hz": 4096,
+          "sha256": "fd124385248c688535a47c54b173482acdcbe2df2a10675c79e9d95f9f402232",
+          "size_bytes": 1037488
+        },
+        "L1": {
+          "filename": "GW190426_152155-v2_L1_1240327318_32s.hdf5",
+          "url": "https://gwosc.org/eventapi/json/GWTC-2.1-marginal/GW190426_152155/v2/L-L1_GWOSC_4KHZ_R1-1240327318-32.hdf5",
+          "gps_start": 1240327318,
+          "duration": 32,
+          "sample_rate_hz": 4096,
+          "sha256": "041eb4178ca8c9812f12214085ce2fa09133ddd66d299098c9a86f992e8d3a8e",
+          "size_bytes": 1040837
+        }
+      }
+    },
+    {
+      "role": "marginal_trigger",
+      "catalog": "GWTC-3-marginal",
+      "name": "GW200311_103121",
+      "short_name": "200311_103121-v1",
+      "run": "O3b",
+      "gps": 1267957899.7,
+      "detectors": [
+        "H1",
+        "L1",
+        "V1"
+      ],
+      "catalog_params": {},
+      "files": {
+        "H1": {
+          "filename": "200311_103121-v1_H1_1267957884_32s.hdf5",
+          "url": "https://gwosc.org/eventapi/json/GWTC-3-marginal/GW200311_103121/v1/H-H1_GWOSC_4KHZ_R1-1267957884-32.hdf5",
+          "gps_start": 1267957884,
+          "duration": 32,
+          "sample_rate_hz": 4096,
+          "sha256": "1f579eb693ac6eb8360d76e090537dfbca7e824f4f0139f368d1321f5bb99aa5",
+          "size_bytes": 1031212
+        },
+        "L1": {
+          "filename": "200311_103121-v1_L1_1267957884_32s.hdf5",
+          "url": "https://gwosc.org/eventapi/json/GWTC-3-marginal/GW200311_103121/v1/L-L1_GWOSC_4KHZ_R1-1267957884-32.hdf5",
+          "gps_start": 1267957884,
+          "duration": 32,
+          "sample_rate_hz": 4096,
+          "sha256": "b474eea477d6d34ba2b7ff94a84bc7d2b779addc515e7f17cdad501cb6e01e6e",
+          "size_bytes": 1032333
+        }
+      }
+    },
+    {
+      "role": "marginal_trigger",
+      "catalog": "GWTC-3-marginal",
+      "name": "200219_201407",
+      "short_name": "200219_201407-v1",
+      "run": "O3b",
+      "gps": 1266178465.9,
+      "detectors": [
+        "H1",
+        "L1",
+        "V1"
+      ],
+      "catalog_params": {},
+      "files": {
+        "H1": {
+          "filename": "200219_201407-v1_H1_1266178450_32s.hdf5",
+          "url": "https://gwosc.org/eventapi/json/GWTC-3-marginal/200219_201407/v1/H-H1_GWOSC_4KHZ_R1-1266178450-32.hdf5",
+          "gps_start": 1266178450,
+          "duration": 32,
+          "sample_rate_hz": 4096,
+          "sha256": "7ab8f92706ccb8cab9113a2d551f2f389e2fb6739c06a58dfa2c2d9d87eb7e4e",
+          "size_bytes": 1031778
+        },
+        "L1": {
+          "filename": "200219_201407-v1_L1_1266178450_32s.hdf5",
+          "url": "https://gwosc.org/eventapi/json/GWTC-3-marginal/200219_201407/v1/L-L1_GWOSC_4KHZ_R1-1266178450-32.hdf5",
+          "gps_start": 1266178450,
+          "duration": 32,
+          "sample_rate_hz": 4096,
+          "sha256": "720f96b8927371881d5bb008a78b7c6fe55f7bf157552215d7b9081d820ac6f4",
+          "size_bytes": 1035841
+        }
+      }
+    },
+    {
+      "role": "marginal_trigger",
+      "catalog": "GWTC-3-marginal",
+      "name": "200214_224526",
+      "short_name": "200214_224526-v2",
+      "run": "O3b",
+      "gps": 1265755544.5,
+      "detectors": [
+        "H1",
+        "L1",
+        "V1"
+      ],
+      "catalog_params": {},
+      "files": {
+        "H1": {
+          "filename": "200214_224526-v2_H1_1265755529_32s.hdf5",
+          "url": "https://gwosc.org/eventapi/json/GWTC-3-marginal/200214_224526/v2/H-H1_GWOSC_4KHZ_R1-1265755529-32.hdf5",
+          "gps_start": 1265755529,
+          "duration": 32,
+          "sample_rate_hz": 4096,
+          "sha256": "18c9979cf059ffc8bf0f41d880a1c843e155acf39b1d247b643f0329e0c21845",
+          "size_bytes": 1033138
+        },
+        "L1": {
+          "filename": "200214_224526-v2_L1_1265755529_32s.hdf5",
+          "url": "https://gwosc.org/eventapi/json/GWTC-3-marginal/200214_224526/v2/L-L1_GWOSC_4KHZ_R1-1265755529-32.hdf5",
+          "gps_start": 1265755529,
+          "duration": 32,
+          "sample_rate_hz": 4096,
+          "sha256": "f658a5a0c7c15a4c5830c951d561164bf7121c6e7aab70d0b8f48a36791202ff",
+          "size_bytes": 1031761
+        }
+      }
+    },
+    {
+      "role": "marginal_trigger",
+      "catalog": "GWTC-3-marginal",
+      "name": "GW200201_203549",
+      "short_name": "200201_203549-v1",
+      "run": "O3b",
+      "gps": 1264624567.0,
+      "detectors": [
+        "H1",
+        "L1",
+        "V1"
+      ],
+      "catalog_params": {},
+      "files": {
+        "H1": {
+          "filename": "200201_203549-v1_H1_1264624551_32s.hdf5",
+          "url": "https://gwosc.org/eventapi/json/GWTC-3-marginal/GW200201_203549/v1/H-H1_GWOSC_4KHZ_R1-1264624551-32.hdf5",
+          "gps_start": 1264624551,
+          "duration": 32,
+          "sample_rate_hz": 4096,
+          "sha256": "328e64f5564658aa3aa1a5bf782e873b3937364316115056e0711653de06136f",
+          "size_bytes": 1031295
+        },
+        "L1": {
+          "filename": "200201_203549-v1_L1_1264624551_32s.hdf5",
+          "url": "https://gwosc.org/eventapi/json/GWTC-3-marginal/GW200201_203549/v1/L-L1_GWOSC_4KHZ_R1-1264624551-32.hdf5",
+          "gps_start": 1264624551,
+          "duration": 32,
+          "sample_rate_hz": 4096,
+          "sha256": "8f076fa11ae9fedbbe5dcc67f9ddcb94141ae94722c1fdbc61043f383445a1a0",
+          "size_bytes": 1034381
+        }
+      }
+    },
+    {
+      "role": "marginal_trigger",
+      "catalog": "O3_IMBH_marginal",
+      "name": "200114_020818",
+      "short_name": "200114_020818-v1",
+      "run": "O3b",
+      "gps": 1263002916.2,
+      "detectors": [
+        "H1",
+        "L1",
+        "V1"
+      ],
+      "catalog_params": {},
+      "files": {
+        "H1": {
+          "filename": "200114_020818-v1_H1_1263002901_32s.hdf5",
+          "url": "https://gwosc.org/eventapi/json/O3_IMBH_marginal/200114_020818/v1/H-H1_GWOSC_4KHZ_R1-1263002901-32.hdf5",
+          "gps_start": 1263002901,
+          "duration": 32,
+          "sample_rate_hz": 4096,
+          "sha256": "218d8df38940b7e52806e4c3b714f138c1596acef78c7a0c6547bc67e9a1e840",
+          "size_bytes": 1037510
+        },
+        "L1": {
+          "filename": "200114_020818-v1_L1_1263002901_32s.hdf5",
+          "url": "https://gwosc.org/eventapi/json/O3_IMBH_marginal/200114_020818/v1/L-L1_GWOSC_4KHZ_R1-1263002901-32.hdf5",
+          "gps_start": 1263002901,
+          "duration": 32,
+          "sample_rate_hz": 4096,
+          "sha256": "479b90f8f70d13fb090777d91a7e72b70d7e2307ac318391ace0f9c6175dd552",
+          "size_bytes": 1039010
+        }
+      }
+    },
+    {
+      "role": "marginal_trigger",
+      "catalog": "O3_IMBH_marginal",
+      "name": "191223_014159",
+      "short_name": "191223_014159-v1",
+      "run": "O3b",
+      "gps": 1261100537.6,
+      "detectors": [
+        "H1",
+        "L1",
+        "V1"
+      ],
+      "catalog_params": {},
+      "files": {
+        "H1": {
+          "filename": "191223_014159-v1_H1_1261100522_32s.hdf5",
+          "url": "https://gwosc.org/eventapi/json/O3_IMBH_marginal/191223_014159/v1/H-H1_GWOSC_4KHZ_R1-1261100522-32.hdf5",
+          "gps_start": 1261100522,
+          "duration": 32,
+          "sample_rate_hz": 4096,
+          "sha256": "3b0f1a33b146599c260c7e99845ab3edff647b21c7d3d36e5f16b9ddfaa5b9cd",
+          "size_bytes": 1036660
+        },
+        "L1": {
+          "filename": "191223_014159-v1_L1_1261100522_32s.hdf5",
+          "url": "https://gwosc.org/eventapi/json/O3_IMBH_marginal/191223_014159/v1/L-L1_GWOSC_4KHZ_R1-1261100522-32.hdf5",
+          "gps_start": 1261100522,
+          "duration": 32,
+          "sample_rate_hz": 4096,
+          "sha256": "5c17bb4586fb72e4a4a9339883afdcd653ed6a0631c7759f343fc5275064ad41",
+          "size_bytes": 1040448
+        }
+      }
+    }
+  ],
+  "excluded_events": [
+    {
+      "catalog": "GWTC-3-marginal",
+      "name": "200121_031748",
+      "short_name": "200121_031748-v1",
+      "run": "O3b",
+      "gps": 1263611886.9,
+      "detectors": [
+        "H1",
+        "V1"
+      ],
+      "reason": "missing_H1_or_L1_32s_4kHz_hdf5"
+    },
+    {
+      "catalog": "GWTC-3-marginal",
+      "name": "GW200105_162426",
+      "short_name": "GW200105_162426-v2",
+      "run": "O3b",
+      "gps": 1262276684.0,
+      "detectors": [
+        "L1",
+        "V1"
+      ],
+      "reason": "missing_H1_or_L1_32s_4kHz_hdf5"
+    },
+    {
+      "catalog": "GWTC-3-marginal",
+      "name": "GW191118_212859",
+      "short_name": "191118_212859-v1",
+      "run": "O3b",
+      "gps": 1258147757.4,
+      "detectors": [
+        "L1",
+        "V1"
+      ],
+      "reason": "missing_H1_or_L1_32s_4kHz_hdf5"
+    },
+    {
+      "catalog": "O3_IMBH_marginal",
+      "name": "191225_215715",
+      "short_name": "191225_215715-v1",
+      "run": "O3b",
+      "gps": 1261346253.9,
+      "detectors": [
+        "L1",
+        "V1"
+      ],
+      "reason": "missing_H1_or_L1_32s_4kHz_hdf5"
+    },
+    {
+      "catalog": "O3_IMBH_marginal",
+      "name": "190924_232654",
+      "short_name": "190924_232654-v1",
+      "run": "O3a",
+      "gps": 1253402833.0,
+      "detectors": [
+        "L1",
+        "V1"
+      ],
+      "reason": "missing_H1_or_L1_32s_4kHz_hdf5"
+    }
+  ]
+}
