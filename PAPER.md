@@ -22,7 +22,7 @@ This file puts the record of every result in one place, for readers and reviewer
 
 ---
 
-# João Penedones — de Sitter bootstrap bound
+# João Penedones - de Sitter bootstrap bound
 
 Folder: [friends/penedones-de-sitter-bootstrap](friends/penedones-de-sitter-bootstrap)
 
@@ -137,7 +137,7 @@ NEXT BAR: recover those eight pairs and coefficients and reproduce 5.67049 with 
 
 _Source: [friends/penedones-de-sitter-bootstrap/PRIOR_ART.md](friends/penedones-de-sitter-bootstrap/PRIOR_ART.md)_
 
-## Prior-art audit — 2026-11-03
+## Prior-art audit - 2026-11-03
 
 This is an independent referee audit, not a search for a new bound. Claimed baseline: arXiv:2107.13871, equation (5.53), 5.67049; claimed replacement 5.45808. These values and their comparability remain unverified.
 
@@ -212,7 +212,7 @@ Independent code written directly from primary gamma/hypergeometric definitions,
 
 ---
 
-# Pedro Vieira — a closed single-light-cone seed
+# Pedro Vieira - a closed single-light-cone seed
 
 Folder: [friends/vieira-stampedes-seed/x004](friends/vieira-stampedes-seed/x004)
 
@@ -220,7 +220,7 @@ Folder: [friends/vieira-stampedes-seed/x004](friends/vieira-stampedes-seed/x004)
 
 _Source: [friends/vieira-stampedes-seed/x004/CLAIM.md](friends/vieira-stampedes-seed/x004/CLAIM.md)_
 
-## vieira_X004 — proposed closed single-light-cone Toda seed
+## vieira_X004 - proposed closed single-light-cone Toda seed
 
 Submitted 2026-11-03 for independent mechanical referee and separate taste review. Neither review has been performed by this worker. Only queue row X004 is owned by this worker.
 
@@ -398,7 +398,7 @@ NEXT BAR: give a finite-B Fredholm comparison with an explicit bound on the omit
 
 _Source: [friends/vieira-stampedes-seed/x004/PRIOR_ART.md](friends/vieira-stampedes-seed/x004/PRIOR_ART.md)_
 
-## Independent referee prior-art record — 2026-11-03
+## Independent referee prior-art record - 2026-11-03
 
 Written before referee code. Scope is correctness of the submitted formal light-cone seed, not novelty or priority.
 
@@ -426,7 +426,7 @@ Final source/repository pass completed 2026-11-03 around 22:51 UTC. The factual 
 
 ---
 
-# Pedro Vieira — what the seed's ODE is (Coulomb follow-up)
+# Pedro Vieira - what the seed's ODE is (Coulomb follow-up)
 
 Folder: [friends/vieira-stampedes-seed/coulomb-follow-up](friends/vieira-stampedes-seed/coulomb-follow-up)
 
@@ -712,7 +712,7 @@ INSPIRE author identities P.Vieira.1 and E.Olivucci.1 were queried for 2021–20
 | Paper | Full-text finding |
 |---|---|
 | [Light-Cone Bootstrap of Higher Point Functions and Wilson Loop Duality, 2008.10407](https://arxiv.org/abs/2008.10407), published 2021, 9 PDF pages | Light-cone multipoint OPE and Wilson-loop recoil, Eqs.(12), (17), (21)–(23). Kummer 1F1 occurs in Eq.(3)/Appendix A as a descendant operator with parameters conformal spin; it is not the two-log bridge-ratio seed. |
-| [The Wilson Loop—Large Spin OPE Dictionary, 2110.04364](https://arxiv.org/abs/2110.04364), 35 pages | Eq.(23) is the normalized structure-constant/Wilson-loop map; Appendix E contains Casimir differential equations and Appendix F harmonic-number/binomial sums. No closed bridge-ratio seed or equivalent scalar equation. |
+| [The Wilson Loop - Large Spin OPE Dictionary, 2110.04364](https://arxiv.org/abs/2110.04364), 35 pages | Eq.(23) is the normalized structure-constant/Wilson-loop map; Appendix E contains Casimir differential equations and Appendix F harmonic-number/binomial sums. No closed bridge-ratio seed or equivalent scalar equation. |
 | [Spinning Hexagons, 2207.08931](https://arxiv.org/abs/2207.08931), 41 pages | Eq.(42) has Pfaffians for three-spinning structure constants. Eqs.(56)–(57), PDF p32, concern a further large-spin Wilson-loop limit. Neither the same determinant nor the same seed. |
 | [Structure constants in N=4 SYM and separation of variables, 2210.04923](https://arxiv.org/abs/2210.04923), 14 pages | Baxter/SoV overlaps, Eqs.(2)–(6), and Hahn 3F2 in Appendix B; octagon reformulation through SoV is future work on PDF p7. No two-log Kummer seed. |
 | [Complex Spin / Multitwist Trajectories and Decoupling Zeros, 2211.13754](https://arxiv.org/abs/2211.13754), 14 pages | **A Coulomb/hydrogen analogy is already in Vieira's work:** Appendix F, PDF p13, Eq.(F1). Its Gamma-ratio partial-wave amplitude and residue zeros concern orbital spin and missing bound states in 3D. They are not this 2D radial wave or its zeros versus L. No first-Coulomb-analogy claim is justified. |
@@ -757,7 +757,7 @@ The existing X004 seed still appears to answer the explicit resummation request 
 
 ---
 
-# Artur Alho — Signorini balls
+# Artur Alho - Signorini balls
 
 Folder: [friends/alho-signorini-and-pade/o004-signorini-balls](friends/alho-signorini-and-pade/o004-signorini-balls)
 
@@ -765,7 +765,7 @@ Folder: [friends/alho-signorini-and-pade/o004-signorini-balls](friends/alho-sign
 
 _Source: [friends/alho-signorini-and-pade/o004-signorini-balls/CLAIM.md](friends/alho-signorini-and-pade/o004-signorini-balls/CLAIM.md)_
 
-## alho O004 — proposed full above-natural-density Signorini existence theorem
+## alho O004 - proposed full above-natural-density Signorini existence theorem
 
 **Status: claimed for external referee and taste; no self-adjudication of novelty.**
 
@@ -1108,7 +1108,7 @@ adjudicated by this audit; access gaps and the 2019 talk must remain visible.
 
 ---
 
-# Artur Alho — certified Padé approximation, inflation
+# Artur Alho - certified Padé approximation, inflation
 
 Folder: [friends/alho-signorini-and-pade/o010-inflation-pade](friends/alho-signorini-and-pade/o010-inflation-pade)
 
@@ -1116,7 +1116,7 @@ Folder: [friends/alho-signorini-and-pade/o010-inflation-pade](friends/alho-signo
 
 _Source: [friends/alho-signorini-and-pade/o010-inflation-pade/CLAIM.md](friends/alho-signorini-and-pade/o010-inflation-pade/CLAIM.md)_
 
-## alho O010 — certified extension of the monomial inflation endpoint table
+## alho O010 - certified extension of the monomial inflation endpoint table
 
 Claim status: ready for independent referee. The worker does not supply a novelty or taste verdict.
 
@@ -1200,7 +1200,7 @@ both source Hubble prescriptions, including equation (81) with [4/4], on all six
 
 _Source: [friends/alho-signorini-and-pade/o010-inflation-pade/PRIOR_ART.md](friends/alho-signorini-and-pade/o010-inflation-pade/PRIOR_ART.md)_
 
-## Prior-art audit — independent referee, 2026-11-03
+## Prior-art audit - independent referee, 2026-11-03
 
 Scope: verify an existing finite-n endpoint certificate, not construct a new record.
 Primary target: Alho, Hell and Uggla, arXiv:1503.06994v2, Table 1 and equations 66–79.
@@ -1255,7 +1255,7 @@ an absence-of-search-results claim.
 
 ---
 
-# Artur Alho — certified Padé approximation, quintessence
+# Artur Alho - certified Padé approximation, quintessence
 
 Folder: [friends/alho-signorini-and-pade/o011-quintessence-pade](friends/alho-signorini-and-pade/o011-quintessence-pade)
 
@@ -1491,7 +1491,7 @@ remain unchanged.
 
 ---
 
-# Tiago Fonseca (with Paul Zinn-Justin) — a fused-link obstruction
+# Tiago Fonseca (with Paul Zinn-Justin) - a fused-link obstruction
 
 Folder: [friends/fonseca-dinis-qkz-fused-link](friends/fonseca-dinis-qkz-fused-link)
 
@@ -1499,7 +1499,7 @@ Folder: [friends/fonseca-dinis-qkz-fused-link](friends/fonseca-dinis-qkz-fused-l
 
 _Source: [friends/fonseca-dinis-qkz-fused-link/CLAIM.md](friends/fonseca-dinis-qkz-fused-link/CLAIM.md)_
 
-## dinis W011 — exact ordinary-invariant obstruction, pending referee and taste
+## dinis W011 - exact ordinary-invariant obstruction, pending referee and taste
 
 Submitted 2026-11-03 America/New_York (2026-11-04 UTC). Scope is arXiv:1212.4672 Appendix C.2, with the algebra form stated explicitly. This worker makes no novelty or author-interest judgment.
 
@@ -1719,7 +1719,7 @@ local identity audit; unrelated Tiago Fonseca publications were not used.
 
 ---
 
-# Aires Ferreira — KITE
+# Aires Ferreira - KITE
 
 Folder: [friends/ferreira-kite](friends/ferreira-kite)
 
@@ -1752,7 +1752,7 @@ CFG-002 is excluded from this correctness-bug ranking. Nothing has been sent to 
 
 ### Executed inputs and independent answers
 
-#### CFG-001 — diagonal onsite matrix acquires coupling
+#### CFG-001 - diagonal onsite matrix acquires coupling
 
 The cited kite.py:1261 subtracts a scalar from the entire onsite matrix. For my input `H = diag(1,3)` eV and bounds `[-1,5]`, the scale is 3 and shift is 2. The correct scaled matrix is `diag(-1/3,1/3)`; its off-diagonal entries stay zero.
 
@@ -1760,13 +1760,13 @@ Decoding the actual exported HDF5 hopping datasets and undoing rescaling instead
 
 User reachability: settings.md, Spectrum Range encourages manual energy bounds; tb_model.md, Adding lattice sites routes lattice input through pybinding. Its independently downloaded 0.9.5 matrix overload accepts onsite matrices and stores their Hermitian form; Python binding exposes `energy` as the onsite matrix. Both my diagonal matrix and the CFG-002 Hermitian matrix satisfy that representation.
 
-#### CFG-002 — observed loss, but documented real mode
+#### CFG-002 - observed loss, but documented real mode
 
 The claimed detection loop kite.py:1187 inspects hopping families only. My Hermitian onsite matrix is `[[0.4,0.6i],[-0.6i,-0.4]]` eV with symmetric bounds `[-2,2]`, avoiding the shift bug. Default real mode exports `diag(0.4,-0.4)` and eigenvalues `[-0.4,0.4]`, whereas the supplied matrix has eigenvalues `±sqrt(0.52)` = `±0.7211102551`. With `is_complex=True`, the same unmodified exporter preserves the entire matrix and its eigenvalues.
 
 However, settings.md:85–88 reserves complex storage for `is_complex=True` and says `is_complex=False` should be used for real symmetric Hamiltonians. The Configuration docstring also describes the flag as reflecting the Hamiltonian's type. Thus the triggering combination supplies a complex Hamiltonian to documented real mode. The automatic promotion for complex intersite hoppings is an inconsistent convenience; I found no documented promise of comprehensive automatic detection. I would describe this as possible input checking/hardening, not send it as a correctness bug in supported complex-mode use. No hardening change was made.
 
-#### TOOLS-001 — temperature supplied by file never updates beta
+#### TOOLS-001 - temperature supplied by file never updates beta
 
 The temperature read at line 180 leaves beta at its default, while the CLI override updates it. Both `calculate` and `calculateBlocks` consume beta.
 
@@ -1787,7 +1787,7 @@ User reachability: default usage says the file alone suffices; calculation.md:66
 
 The first NumPy reference contraction emitted BLAS floating-point warnings despite finite numbers. I replaced that contraction with ordinary scalar math, recomputed it, and reran the optical fixture without warnings. The initial log is retained as console-initial.txt.
 
-#### TOOLS-002 — Green LDOS normalization
+#### TOOLS-002 - Green LDOS normalization
 
 The cited ldos.cpp:277 accumulates minus the imaginary Green coefficient without division by pi. My exact input is a single local level at 0.25 eV, 256 moments, one thread and broadening eta = 0.15 eV. The independently correct density is the normalized Lorentzian `eta / (pi * ((E-0.25)^2 + eta^2))`.
 
@@ -1799,7 +1799,7 @@ The cited ldos.cpp:277 accumulates minus the imaginary Green coefficient without
 
 The discrepancy is pi to saved-text precision, and not a finite-expansion effect. One thread isolates this claim from the excluded suspected Green indexing issue. User reachability: both tools help and API documentation explicitly offer `--LDOS -K green eta`; LDOS denotes a spectral density, and the default Jackson expression already includes its pi normalization.
 
-#### TOOLS-003 — a supported override loses a nonzero last moment
+#### TOOLS-003 - a supported override loses a nonzero last moment
 
 At ldos.cpp:245, each thread takes `floor(M/P)` terms with no remainder assignment. My stored input contains 32 exact moments for a zero-energy local level, `mu_n = cos(n*pi/2)`. Both lattice sizes and decomposition obey the documented TILE=8 constraint. I request seven moments with the documented `--LDOS -M 7` override.
 
@@ -1843,7 +1843,7 @@ These five reports were not found in the reviewed public issue/PR history. This 
 
 Each section links a runnable repro with pinned output, independently computed correct output, repaired output, a minimal root-relative git patch, and a normal-input regression comparison. Independent numerical checks are separately written Python/NumPy implementations, not a second person or an external referee. Nothing was sent or published.
 
-### KITE-CFG-001 — energy shift changes off-diagonal onsite terms
+### KITE-CFG-001 - energy shift changes off-diagonal onsite terms
 
 - **Location:** `kite.py:1261`.
 - **Wrong:** subtracting the scalar energy shift broadcasts it to every element of a multi-orbital onsite matrix. Rescaling requires subtraction of shift × identity.
@@ -1854,7 +1854,7 @@ Each section links a runnable repro with pinned output, independently computed c
 - **Confidence:** high for the exporter with explicit bounds. Pybinding itself was not installed; its import is stubbed, no API calls are made, and the fixture uses upstream `lattice.py` with the same matrix representation as pybinding's retained source.
 - **Reason:** [KITE Eq. (2.14)](https://arxiv.org/abs/1910.05194); [Weiße et al. (2006), Eq. (24)](https://arxiv.org/abs/cond-mat/0504627).
 
-### KITE-CFG-002 — imaginary onsite couplings disappear with default real configuration
+### KITE-CFG-002 - imaginary onsite couplings disappear with default real configuration
 
 - **Location:** `kite.py:1187–1192`, with loss during real hopping export at lines 1309 and 1435.
 - **Wrong:** automatic complex detection checks intersite hoppings but ignores onsite matrices. Default `is_complex=False` silently drops imaginary onsite entries.
@@ -1865,7 +1865,7 @@ Each section links a runnable repro with pinned output, independently computed c
 - **Confidence:** high for the explicit-bounds exporter; same import-only pybinding limitation as CFG-001.
 - **Reason:** Hermitian-matrix spectral decomposition; [KITE Sec. 2(a)](https://arxiv.org/abs/1910.05194).
 
-### KITE-TOOLS-001 — optical conductivity uses stale inverse temperature
+### KITE-TOOLS-001 - optical conductivity uses stale inverse temperature
 
 - **Location:** `tools/Src/OptCond_1order/conductivity_optical.cpp:180`; beta consumed at lines 391 and 623.
 - **Wrong:** reading the HDF5 temperature does not refresh beta=1/temperature. Without CLI `-T`, both optical calculation branches use the default k_B*T=0.001 eV, regardless of the stored value.
@@ -1876,7 +1876,7 @@ Each section links a runnable repro with pinned output, independently computed c
 - **Confidence:** high. Real compiled post-processor, no mocks. The independent calculation agrees at all three frequencies within the precision of saved text.
 - **Reason:** Fermi occupation definition and [KITE Eq. (2.23)](https://arxiv.org/abs/1910.05194).
 
-### KITE-TOOLS-002 — Green-function LDOS omits 1/pi
+### KITE-TOOLS-002 - Green-function LDOS omits 1/pi
 
 - **Location:** `tools/Src/Spectral/ldos.cpp:277`.
 - **Wrong:** Green LDOS uses −Im(G), rather than −Im(G)/pi; total DOS already contains the factor.
@@ -1887,7 +1887,7 @@ Each section links a runnable repro with pinned output, independently computed c
 - **Confidence:** high; actual compiled post-processor, agreement at all three energies.
 - **Reason:** spectral-density definition; [KITE Eqs. (2.19)–(2.20), Fig. 1(a)](https://arxiv.org/abs/1910.05194).
 
-### KITE-TOOLS-003 — threaded LDOS silently loses remainder moments
+### KITE-TOOLS-003 - threaded LDOS silently loses remainder moments
 
 - **Location:** `tools/Src/Spectral/ldos.cpp:245–265`.
 - **Wrong:** P threads each receive floor(M/P) moments; remaining moments are discarded. No divisibility restriction is enforced for the supported `-M` override.
@@ -1898,7 +1898,7 @@ Each section links a runnable repro with pinned output, independently computed c
 - **Confidence:** high for Jackson LDOS, actual compiled post-processor. Separate Green indexing concern below remains outside this fix.
 - **Reason:** finite Chebyshev/Jackson expansion, [Weiße et al., Eqs. (71)–(72)](https://arxiv.org/abs/cond-mat/0504627).
 
-### Suspected — not confirmed and not included as fixes
+### Suspected - not confirmed and not included as fixes
 
 1. **Green LDOS moment index across threads:** `tools/Src/Spectral/ldos.cpp:277` passes local `m` to `green`, while the Jackson path uses the global index. Not independently isolated here. TOOLS-003 fixes partition sizes/offsets but does not claim to resolve this separate issue.
 2. **Odd requested core moment counts:** `Src/Simulation/SimulationLMU.cpp:98–110` and `Src/Tools/Gamma1D.cpp:67–77` process pairs and write the n+1 entry without an obvious odd-tail guard. No runnable KITEx binary, so no memory-error or incorrect-output claim.
@@ -1925,7 +1925,7 @@ KITEx failed two honest attempts: missing Eigen/OpenMP headers first; then Apple
 
 ---
 
-# Carlos Guedes — cubic identities
+# Carlos Guedes - cubic identities
 
 Folder: [friends/guedes-flm-identities/cg004-cubic-identities](friends/guedes-flm-identities/cg004-cubic-identities)
 
@@ -2077,7 +2077,7 @@ search/verifier code is used. No claim of novelty will be made.
 
 ---
 
-# Carlos Guedes — coordinate word table
+# Carlos Guedes - coordinate word table
 
 Folder: [friends/guedes-flm-identities/cg456-coordinate-word-table](friends/guedes-flm-identities/cg456-coordinate-word-table)
 
@@ -2168,4 +2168,4 @@ Everything here builds on other people's papers and code.
 - Fonseca and Zinn-Justin, [arXiv:1212.4672](https://arxiv.org/abs/1212.4672), *Comm. Math. Phys.* 328 (2014) 1079–1115.
 - João, Anđelković, Covaci, Rappoport, Lopes and Ferreira, KITE, [*Royal Society Open Science* 7:191809 (2020)](https://doi.org/10.1098/rsos.191809).
 - Arb/FLINT for the interval arithmetic behind the certificates.
-- Anthropic Economics, [AI for scientific discovery: how researchers use Claude](https://www.anthropic.com/research/how-researchers-use-claude), November 5, 2026 — physics and astronomy at 40% of researcher time, against 32% for biology.
+- Anthropic Economics, [AI for scientific discovery: how researchers use Claude](https://www.anthropic.com/research/how-researchers-use-claude), November 5, 2026 - physics and astronomy at 40% of researcher time, against 32% for biology.

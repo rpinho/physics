@@ -2,19 +2,7 @@ diff --git a/kite.py b/kite.py
 index 66e0991..ddab9d8 100644
 --- a/kite.py
 +++ b/kite.py
-@@ -1186,8 +1186,10 @@ def config_system(lattice, config, calculation, modification=None, **kwargs):
-     # loop through all hoppings
-     for name, hop in lattice.hoppings.items():
-         imag_part += np.linalg.norm(np.asarray(hop.energy).imag)
-+    for sub in lattice.sublattices.values():
-+        imag_part += np.linalg.norm(np.asarray(sub.energy).imag)
-     if imag_part > 0 and complx == 0:
--        print('Complex hoppings are added but is_complex identifier is 0. Automatically turning is_complex to 1!')
-+        print('Complex Hamiltonian terms are added but is_complex identifier is 0. Automatically turning is_complex to 1!')
-         config._is_complex = 1
-         config.set_type()
- 
-@@ -1258,7 +1260,8 @@ def config_system(lattice, config, calculation, modification=None, **kwargs):
+@@ -1258,7 +1258,8 @@ def config_system(lattice, config, calculation, modification=None, **kwargs):
          # energy shift is substracted from onsite potential, this is later added to the hopping dictionary,
          # hopping terms shouldn't be substracted
          hopping = {'relative_index': np.zeros(space_size, dtype=np.int32), 'from_id': sub.alias_id,

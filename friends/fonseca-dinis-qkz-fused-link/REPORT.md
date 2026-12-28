@@ -6,7 +6,7 @@ submitted witness JSON was read as data and compared coefficient by coefficient.
 
 | ell,L,q | fused image | strict-zero ordinary invariants | all K=1 ordinary invariants | strict zero with divided E and F |
 |---|---:|---:|---:|---:|
-| 3,6,2 | 34 | 34 | 34 | — |
+| 3,6,2 | 34 | 34 | 34 | - |
 | 3,6,primitive fifth root | 34 | 35 | 37 | 34 |
 | 1,10,primitive third root | 42 | 43 | 45 | 42 |
 

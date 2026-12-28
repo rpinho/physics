@@ -48,7 +48,7 @@ Brian Armstrong's November 7 [post](https://x.com/brian_armstrong/status/2119150
 - **Papers:** Alho and Calogero, [arXiv:1907.09970](https://arxiv.org/abs/1907.09970) §6.4; Alho, Hell and Uggla, [arXiv:1503.06994](https://arxiv.org/abs/1503.06994), Table 1; Alho and Uggla, *New simple and accurate quintessence approximations*, [arXiv:2407.14378](https://arxiv.org/abs/2407.14378).
 - **Found:**
   - **O004 (HOLDS):** an existence theorem where the published work left numerical evidence: for every −1 < ν < 1/2 and every prescribed δ_c > 1, a strongly regular static quasi-linear Signorini ball with finite radius, positive density and positive interior principal pressures.
-  - **O010 (HOLDS WITH CAVEATS):** the n = 20 [4/4] Padé approximant gives a certified relative Hubble error below 0.000067% at the same endpoint where the paper's best printed row has 31%, with n = 30, 50 and 100 rows added. Exact rational certificates, no fitting.
+  - **O010 (HOLDS WITH CAVEATS):** the n = 20 [4/4] Padé approximant gives a certified relative Hubble error below 0.000067% at the same endpoint where the paper's best printed row has 31%, with n = 30, 50 and 100 rows added. Exact rational certificates, no fitting. Caveat: the referee's trivial control using the paper's own equation (81) with an ordinary [4/4] Hubble Padé achieves < 0.00000479% (about 14x better at the same degree), so the certificate holds without establishing an advantage over higher-order source controls.
   - **O011 (HOLDS):** certified uniform error bounds for the tracking approximation over the full interval 0 ≤ z ≤ 6: Ω_m below 0.0014% and E below 0.0007% for both p = 1 and p = 1/10. The normalization change from the source is disclosed and controlled separately.
 - [Claims, proofs, certificates and verdicts](friends/alho-signorini-and-pade/).
 
@@ -60,7 +60,7 @@ Brian Armstrong's November 7 [post](https://x.com/brian_armstrong/status/2119150
 
 ### Aires Ferreira: KITE
 
-- **Who and what:** [Aires Ferreira](https://www.york.ac.uk/physics/people/ferreira/), University of York; [KITE](https://github.com/quantum-kite/kite) is the open quantum-transport code he co-develops ([Comput. Phys. Commun. 2020](https://doi.org/10.1016/j.cpc.2020.107676)).
+- **Who and what:** [Aires Ferreira](https://www.york.ac.uk/physics/people/ferreira/), University of York; [KITE](https://github.com/quantum-kite/kite) is the open quantum-transport code he co-develops ([*Royal Society Open Science* 7:191809 (2020)](https://doi.org/10.1098/rsos.191809)).
 - **Found:** 4 confirmed bugs on a fresh clone. The top one: KITE-tools prints the temperature read from the file and then ignores it in both optical-conductivity branches, so finite-temperature optical results are computed at the wrong temperature. Also: a nonzero onsite energy shift invents interorbital couplings even for diagonal matrices; the documented Green LDOS kernel is too large by a factor of π; a non-divisible moment count silently loses its remainder across threads. One further candidate was judged intended behaviour and dropped.
 - **Checked:** a separate referee reproduced each on its own clone, reading only the claim document: [verdicts and ranking](friends/ferreira-kite/VERDICTS.md), [patch](friends/ferreira-kite/combined.patch).
 
