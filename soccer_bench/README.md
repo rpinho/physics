@@ -1,11 +1,12 @@
 # SOCCER-BENCH v1: 3D Rigid-Body Physics AI Soccer Arena (5v5 & 1v1)
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
-[![DOI](https://img.shields.io/badge/DOI-pending-lightgrey.svg)](#)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25855450.svg)](https://doi.org/10.5281/zenodo.25855450)
 
 **Author:** Ricardo Pinho, PhD (ORCID: [0009-0006-2744-2599](https://orcid.org/0009-0006-2744-2599))  
 **Date:** December 31, 2026  
-**Repository:** [`rpinho/physics/soccer_bench`](https://github.com/rpinho/physics/tree/main/soccer_bench)
+**Repository:** [`rpinho/physics/soccer_bench`](https://github.com/rpinho/physics/tree/main/soccer_bench)  
+**Zenodo DOI:** [`10.5281/zenodo.25855450`](https://doi.org/10.5281/zenodo.25855450) (Concept DOI: [`10.5281/zenodo.25855449`](https://doi.org/10.5281/zenodo.25855449))
 
 ![SOCCER-BENCH v1 Frontier AI Standings](cards/card1_soccer_bench_v1_pal256.png)
 
