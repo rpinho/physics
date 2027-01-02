@@ -1,0 +1,736 @@
+{
+  "test": "Test 3: Statistical Randomness & Lossless Compressibility Audit of NIST Randomness Beacon v2.0",
+  "dataset": "NIST Randomness Beacon v2.0 Chain 2",
+  "pulse_range": [
+    2088819,
+    2089842
+  ],
+  "time_range": [
+    "2027-01-01T08:17:00.000Z",
+    "2027-01-02T01:20:00.000Z"
+  ],
+  "n_pulses": 1024,
+  "n_bits_per_stream": 524288,
+  "csprng_null_n": 500,
+  "csprng_null_min_emp_p": 0.001996,
+  "csprng_null_compressibility": {
+    "zlib_ratio": {
+      "mean": 1.000396728515625,
+      "std": 0.0,
+      "min": 1.000396728515625,
+      "q05": 1.000396728515625
+    },
+    "bz2_bwt_ratio": {
+      "mean": 1.0097828063964844,
+      "std": 0.00016405953581529668,
+      "min": 1.0092620849609375,
+      "q05": 1.0095054626464843
+    },
+    "lzma_ratio": {
+      "mean": 1.0009765625,
+      "std": 0.0,
+      "min": 1.0009765625,
+      "q05": 1.0009765625
+    },
+    "zstd_ratio": {
+      "mean": 1.000152587890625,
+      "std": 0.0,
+      "min": 1.000152587890625,
+      "q05": 1.000152587890625
+    },
+    "lz76_norm_32kbits": {
+      "mean": 1.0214877319335938,
+      "std": 0.002613285562780858,
+      "min": 1.01348876953125,
+      "q05": 1.01715087890625
+    }
+  },
+  "streams": {
+    "nist_localRandomValue_conditioned": {
+      "nist_sp800_22_subset": {
+        "n_bits": 524288,
+        "n_ones": 262333,
+        "ones_fraction": 0.5003604888916016,
+        "clopper_pearson_95_ci": [
+          0.4990061150034183,
+          0.5017148587959614
+        ],
+        "clopper_pearson_95_abs_bias_bound": 0.0017148587959614492,
+        "monobit": {
+          "stat": 0.5220436782978808,
+          "p": 0.6016399195170348
+        },
+        "block_frequency_M8192": {
+          "chi2": 57.31591796875,
+          "p": 0.7099424231932556
+        },
+        "runs": {
+          "v_obs": 261930,
+          "prereq_passed": true,
+          "p": 0.5547073748681013
+        },
+        "longest_run_M10000": {
+          "chi2": 4.112885698513067,
+          "p": 0.6614029968755781
+        },
+        "spectral_dft": {
+          "d": 1.0037450432467407,
+          "p": 0.3155015199232881
+        },
+        "serial_m4_1": {
+          "delta_psi2": 4.585601806640625,
+          "p": 0.8008090773310272
+        },
+        "serial_m4_2": {
+          "delta2_psi2": 1.7952117919921875,
+          "p": 0.773358269010904
+        },
+        "approx_entropy_m3": {
+          "apen": 0.6931428066086078,
+          "chi2": 4.586420397623442,
+          "p": 0.8007260422967305
+        },
+        "cusum_forward": {
+          "z_max": 517.0,
+          "p": 0.8867708963416809
+        },
+        "cusum_reverse": {
+          "z_max": 788.0,
+          "p": 0.5507513058866422
+        },
+        "byte_uniformity_255dof": {
+          "chi2": 220.703125,
+          "p": 0.9409507857743227
+        },
+        "autocorr_lags_1_64": {
+          "max_abs_r": 0.003202664372600148,
+          "best_lag": 37,
+          "max_z": 2.318894883688273,
+          "p_raw": 0.020400736620198822,
+          "p_bonf_64": 1.0
+        },
+        "interpulse_xor": {
+          "z": -0.09395850876064366,
+          "p": 0.9251421160846993
+        }
+      },
+      "compressibility": {
+        "zlib_ratio": {
+          "value": 1.000396728515625,
+          "n_null_le": 500,
+          "z_vs_csprng": null,
+          "p_lower_emp": 1.0
+        },
+        "bz2_bwt_ratio": {
+          "value": 1.0098876953125,
+          "n_null_le": 368,
+          "z_vs_csprng": 0.639334467785241,
+          "p_lower_emp": 0.7365269461077845
+        },
+        "lzma_ratio": {
+          "value": 1.0009765625,
+          "n_null_le": 500,
+          "z_vs_csprng": null,
+          "p_lower_emp": 1.0
+        },
+        "zstd_ratio": {
+          "value": 1.000152587890625,
+          "n_null_le": 500,
+          "z_vs_csprng": null,
+          "p_lower_emp": 1.0
+        },
+        "lz76_norm_32kbits": {
+          "value": 1.018524169921875,
+          "n_null_le": 70,
+          "z_vs_csprng": -1.1340368055931755,
+          "p_lower_emp": 0.14171656686626746
+        }
+      },
+      "raw_compressed_sizes": {
+        "zlib_bytes": 65562,
+        "bz2_bwt_bytes": 66184,
+        "lzma_bytes": 65600,
+        "zstd_bytes": 65546,
+        "lz76_phrases_32kbits": 2225
+      },
+      "n_tests_per_stream": 18,
+      "min_p_test": "lz76_emp",
+      "min_p_raw": 0.14171656686626746,
+      "min_p_bonferroni_per_stream": 1.0,
+      "no_rejection_bonf_0p05": true
+    },
+    "nist_outputValue_chained": {
+      "nist_sp800_22_subset": {
+        "n_bits": 524288,
+        "n_ones": 262386,
+        "ones_fraction": 0.5004615783691406,
+        "clopper_pearson_95_ci": [
+          0.49910720414731397,
+          0.5018159474899746
+        ],
+        "clopper_pearson_95_abs_bias_bound": 0.0018159474899746009,
+        "monobit": {
+          "stat": 0.6684368790904082,
+          "p": 0.5038547611245874
+        },
+        "block_frequency_M8192": {
+          "chi2": 59.33203125,
+          "p": 0.6419740671551734
+        },
+        "runs": {
+          "v_obs": 262289,
+          "prereq_passed": true,
+          "p": 0.6883265391013164
+        },
+        "longest_run_M10000": {
+          "chi2": 3.8270537121103754,
+          "p": 0.7000672509982624
+        },
+        "spectral_dft": {
+          "d": -1.2521465943529257,
+          "p": 0.21051645203230096
+        },
+        "serial_m4_1": {
+          "delta_psi2": 5.3046875,
+          "p": 0.7245694261865074
+        },
+        "serial_m4_2": {
+          "delta2_psi2": 2.22149658203125,
+          "p": 0.6950956853676844
+        },
+        "approx_entropy_m3": {
+          "apen": 0.693142122229486,
+          "chi2": 5.304043919662945,
+          "p": 0.724639961001385
+        },
+        "cusum_forward": {
+          "z_max": 1058.0,
+          "p": 0.2879143012791685
+        },
+        "cusum_reverse": {
+          "z_max": 607.0,
+          "p": 0.7799590672120451
+        },
+        "byte_uniformity_255dof": {
+          "chi2": 230.328125,
+          "p": 0.8643523004960885
+        },
+        "autocorr_lags_1_64": {
+          "max_abs_r": 0.00482396992314838,
+          "best_lag": 31,
+          "max_z": 3.4928240630816565,
+          "p_raw": 0.0004779412884907464,
+          "p_bonf_64": 0.03058824246340777
+        },
+        "interpulse_xor": {
+          "z": -1.0307801108152965,
+          "p": 0.3026439472086261
+        }
+      },
+      "compressibility": {
+        "zlib_ratio": {
+          "value": 1.000396728515625,
+          "n_null_le": 500,
+          "z_vs_csprng": null,
+          "p_lower_emp": 1.0
+        },
+        "bz2_bwt_ratio": {
+          "value": 1.009674072265625,
+          "n_null_le": 127,
+          "z_vs_csprng": -0.662772391248564,
+          "p_lower_emp": 0.2554890219560878
+        },
+        "lzma_ratio": {
+          "value": 1.0009765625,
+          "n_null_le": 500,
+          "z_vs_csprng": null,
+          "p_lower_emp": 1.0
+        },
+        "zstd_ratio": {
+          "value": 1.000152587890625,
+          "n_null_le": 500,
+          "z_vs_csprng": null,
+          "p_lower_emp": 1.0
+        },
+        "lz76_norm_32kbits": {
+          "value": 1.020355224609375,
+          "n_null_le": 188,
+          "z_vs_csprng": -0.43336531619362734,
+          "p_lower_emp": 0.3772455089820359
+        }
+      },
+      "raw_compressed_sizes": {
+        "zlib_bytes": 65562,
+        "bz2_bwt_bytes": 66170,
+        "lzma_bytes": 65600,
+        "zstd_bytes": 65546,
+        "lz76_phrases_32kbits": 2229
+      },
+      "n_tests_per_stream": 18,
+      "min_p_test": "autocorr_bonf64",
+      "min_p_raw": 0.03058824246340777,
+      "min_p_bonferroni_per_stream": 0.5505883643413398,
+      "no_rejection_bonf_0p05": true
+    },
+    "csprng_os_urandom_control": {
+      "nist_sp800_22_subset": {
+        "n_bits": 524288,
+        "n_ones": 262035,
+        "ones_fraction": 0.49979209899902344,
+        "clopper_pearson_95_ci": [
+          0.49843772801676606,
+          0.501146472278833
+        ],
+        "clopper_pearson_95_abs_bias_bound": 0.0015622719832339427,
+        "monobit": {
+          "stat": 0.3010728091770847,
+          "p": 0.7633589747519964
+        },
+        "block_frequency_M8192": {
+          "chi2": 46.61962890625,
+          "p": 0.94972038853764
+        },
+        "runs": {
+          "v_obs": 262098,
+          "prereq_passed": true,
+          "p": 0.8989933603738293
+        },
+        "longest_run_M10000": {
+          "chi2": 6.549781917953436,
+          "p": 0.3644940094792656
+        },
+        "spectral_dft": {
+          "d": 1.498013435754533,
+          "p": 0.13412975970967186
+        },
+        "serial_m4_1": {
+          "delta_psi2": 6.85784912109375,
+          "p": 0.5520446237936134
+        },
+        "serial_m4_2": {
+          "delta2_psi2": 5.8632659912109375,
+          "p": 0.2095950096964673
+        },
+        "approx_entropy_m3": {
+          "apen": 0.6931406449773889,
+          "chi2": 6.85305501462426,
+          "p": 0.5525669023690167
+        },
+        "cusum_forward": {
+          "z_max": 657.0,
+          "p": 0.7154683116632683
+        },
+        "cusum_reverse": {
+          "z_max": 875.0,
+          "p": 0.4531831560100863
+        },
+        "byte_uniformity_255dof": {
+          "chi2": 293.0625,
+          "p": 0.05077628136193725
+        },
+        "autocorr_lags_1_64": {
+          "max_abs_r": 0.002939487754677715,
+          "best_lag": 47,
+          "max_z": 2.1283210824399497,
+          "p_raw": 0.03331047129558931,
+          "p_bonf_64": 1.0
+        },
+        "interpulse_xor": {
+          "z": -1.2076431861294492,
+          "p": 0.22718454012143485
+        }
+      },
+      "compressibility": {
+        "zlib_ratio": {
+          "value": 1.000396728515625,
+          "n_null_le": 500,
+          "z_vs_csprng": null,
+          "p_lower_emp": 1.0
+        },
+        "bz2_bwt_ratio": {
+          "value": 1.0098419189453125,
+          "n_null_le": 319,
+          "z_vs_csprng": 0.3603115694208542,
+          "p_lower_emp": 0.6387225548902196
+        },
+        "lzma_ratio": {
+          "value": 1.0009765625,
+          "n_null_le": 500,
+          "z_vs_csprng": null,
+          "p_lower_emp": 1.0
+        },
+        "zstd_ratio": {
+          "value": 1.000152587890625,
+          "n_null_le": 500,
+          "z_vs_csprng": null,
+          "p_lower_emp": 1.0
+        },
+        "lz76_norm_32kbits": {
+          "value": 1.021728515625,
+          "n_null_le": 287,
+          "z_vs_csprng": 0.09213830085603378,
+          "p_lower_emp": 0.5748502994011976
+        }
+      },
+      "raw_compressed_sizes": {
+        "zlib_bytes": 65562,
+        "bz2_bwt_bytes": 66181,
+        "lzma_bytes": 65600,
+        "zstd_bytes": 65546,
+        "lz76_phrases_32kbits": 2232
+      },
+      "n_tests_per_stream": 18,
+      "min_p_test": "byte_chi2",
+      "min_p_raw": 0.05077628136193725,
+      "min_p_bonferroni_per_stream": 0.9139730645148705,
+      "no_rejection_bonf_0p05": true
+    },
+    "pos_ctrl_weak_lcg_lowbyte": {
+      "nist_sp800_22_subset": {
+        "n_bits": 524288,
+        "n_ones": 262144,
+        "ones_fraction": 0.5,
+        "clopper_pearson_95_ci": [
+          0.49864562775197036,
+          0.5013543722480296
+        ],
+        "clopper_pearson_95_abs_bias_bound": 0.001354372248029645,
+        "monobit": {
+          "stat": 0.0,
+          "p": 1.0
+        },
+        "block_frequency_M8192": {
+          "chi2": 0.0,
+          "p": 1.0
+        },
+        "runs": {
+          "v_obs": 262144,
+          "prereq_passed": true,
+          "p": 1.0
+        },
+        "longest_run_M10000": {
+          "chi2": 537.5691609977324,
+          "p": 6.750719887702981e-113
+        },
+        "spectral_dft": {
+          "d": 153.18771574154334,
+          "p": 0.0
+        },
+        "serial_m4_1": {
+          "delta_psi2": 0.0,
+          "p": 1.0
+        },
+        "serial_m4_2": {
+          "delta2_psi2": 0.0,
+          "p": 1.0
+        },
+        "approx_entropy_m3": {
+          "apen": 0.6931471805599454,
+          "chi2": -1.1641532182693481e-10,
+          "p": 1.0
+        },
+        "cusum_forward": {
+          "z_max": 35.0,
+          "p": 0.9999999999999989
+        },
+        "cusum_reverse": {
+          "z_max": 35.0,
+          "p": 0.9999999999999989
+        },
+        "byte_uniformity_255dof": {
+          "chi2": 0.0,
+          "p": 1.0
+        },
+        "autocorr_lags_1_64": {
+          "max_abs_r": 0.26366868600552396,
+          "best_lag": 24,
+          "max_z": 190.91215205930604,
+          "p_raw": 0.0,
+          "p_bonf_64": 0.0
+        },
+        "interpulse_xor": {
+          "z": -452.33284208704924,
+          "p": 0.0
+        }
+      },
+      "compressibility": {
+        "zlib_ratio": {
+          "value": 0.0089263916015625,
+          "n_null_le": 0,
+          "z_vs_csprng": null,
+          "p_lower_emp": 0.001996007984031936
+        },
+        "bz2_bwt_ratio": {
+          "value": 0.012298583984375,
+          "n_null_le": 0,
+          "z_vs_csprng": -6080.013681954508,
+          "p_lower_emp": 0.001996007984031936
+        },
+        "lzma_ratio": {
+          "value": 0.00634765625,
+          "n_null_le": 0,
+          "z_vs_csprng": null,
+          "p_lower_emp": 0.001996007984031936
+        },
+        "zstd_ratio": {
+          "value": 0.0042266845703125,
+          "n_null_le": 0,
+          "z_vs_csprng": null,
+          "p_lower_emp": 0.001996007984031936
+        },
+        "lz76_norm_32kbits": {
+          "value": 0.092926025390625,
+          "n_null_le": 0,
+          "z_vs_csprng": -355.32347469706474,
+          "p_lower_emp": 0.001996007984031936
+        }
+      },
+      "raw_compressed_sizes": {
+        "zlib_bytes": 585,
+        "bz2_bwt_bytes": 806,
+        "lzma_bytes": 416,
+        "zstd_bytes": 277,
+        "lz76_phrases_32kbits": 203
+      },
+      "n_tests_per_stream": 18,
+      "min_p_test": "spectral_dft",
+      "min_p_raw": 0.0,
+      "min_p_bonferroni_per_stream": 0.0,
+      "no_rejection_bonf_0p05": false
+    },
+    "pos_ctrl_subtle_markov_0p51": {
+      "nist_sp800_22_subset": {
+        "n_bits": 524288,
+        "n_ones": 262037,
+        "ones_fraction": 0.49979591369628906,
+        "clopper_pearson_95_ci": [
+          0.4984415426886961,
+          0.5011502869592716
+        ],
+        "clopper_pearson_95_abs_bias_bound": 0.0015584573113038847,
+        "monobit": {
+          "stat": 0.2955485374490648,
+          "p": 0.7675748797816919
+        },
+        "block_frequency_M8192": {
+          "chi2": 55.16259765625,
+          "p": 0.7765544392434022
+        },
+        "runs": {
+          "v_obs": 256720,
+          "prereq_passed": true,
+          "p": 9.670138269962661e-51
+        },
+        "longest_run_M10000": {
+          "chi2": 10.23159224806328,
+          "p": 0.11523189455902702
+        },
+        "spectral_dft": {
+          "d": -0.3903452945957498,
+          "p": 0.6962812341818809
+        },
+        "serial_m4_1": {
+          "delta_psi2": 228.39569091796875,
+          "p": 6.468244483636872e-45
+        },
+        "serial_m4_2": {
+          "delta2_psi2": 3.7461090087890625,
+          "p": 0.44145519250002574
+        },
+        "approx_entropy_m3": {
+          "apen": 0.6929299475975457,
+          "chi2": 227.78527078113984,
+          "p": 8.707259872087792e-45
+        },
+        "cusum_forward": {
+          "z_max": 489.0,
+          "p": 0.9148552424768548
+        },
+        "cusum_reverse": {
+          "z_max": 703.0,
+          "p": 0.6560407683487393
+        },
+        "byte_uniformity_255dof": {
+          "chi2": 460.515625,
+          "p": 5.4339969419488264e-14
+        },
+        "autocorr_lags_1_64": {
+          "max_abs_r": 0.02069286478589017,
+          "best_lag": 1,
+          "max_z": 14.983220283441154,
+          "p_raw": 9.45238012381813e-51,
+          "p_bonf_64": 6.049523279243603e-49
+        },
+        "interpulse_xor": {
+          "z": 0.41175934721576185,
+          "p": 0.6805158209780768
+        }
+      },
+      "compressibility": {
+        "zlib_ratio": {
+          "value": 1.000396728515625,
+          "n_null_le": 500,
+          "z_vs_csprng": null,
+          "p_lower_emp": 1.0
+        },
+        "bz2_bwt_ratio": {
+          "value": 1.0100555419921875,
+          "n_null_le": 484,
+          "z_vs_csprng": 1.6624184284546593,
+          "p_lower_emp": 0.9680638722554891
+        },
+        "lzma_ratio": {
+          "value": 1.0009765625,
+          "n_null_le": 500,
+          "z_vs_csprng": null,
+          "p_lower_emp": 1.0
+        },
+        "zstd_ratio": {
+          "value": 1.000152587890625,
+          "n_null_le": 500,
+          "z_vs_csprng": null,
+          "p_lower_emp": 1.0
+        },
+        "lz76_norm_32kbits": {
+          "value": 1.024017333984375,
+          "n_null_le": 434,
+          "z_vs_csprng": 0.9679776626054689,
+          "p_lower_emp": 0.8682634730538922
+        }
+      },
+      "raw_compressed_sizes": {
+        "zlib_bytes": 65562,
+        "bz2_bwt_bytes": 66195,
+        "lzma_bytes": 65600,
+        "zstd_bytes": 65546,
+        "lz76_phrases_32kbits": 2237
+      },
+      "n_tests_per_stream": 18,
+      "min_p_test": "runs",
+      "min_p_raw": 9.670138269962661e-51,
+      "min_p_bonferroni_per_stream": 1.740624888593279e-49,
+      "no_rejection_bonf_0p05": false
+    },
+    "pos_ctrl_subtle_bias_0p505": {
+      "nist_sp800_22_subset": {
+        "n_bits": 524288,
+        "n_ones": 264911,
+        "ones_fraction": 0.5052776336669922,
+        "clopper_pearson_95_ci": [
+          0.5039233076534666,
+          0.5066319013563726
+        ],
+        "clopper_pearson_95_abs_bias_bound": 0.006631901356372594,
+        "monobit": {
+          "stat": 7.642829935715534,
+          "p": 2.1249858725217922e-14
+        },
+        "block_frequency_M8192": {
+          "chi2": 120.14208984375,
+          "p": 2.7313165915677824e-05
+        },
+        "runs": {
+          "v_obs": 262541,
+          "prereq_passed": false,
+          "p": 0.0
+        },
+        "longest_run_M10000": {
+          "chi2": 3.704364413279798,
+          "p": 0.7166108022463361
+        },
+        "spectral_dft": {
+          "d": 1.1051334314534673,
+          "p": 0.269101776322504
+        },
+        "serial_m4_1": {
+          "delta_psi2": 62.39239501953125,
+          "p": 1.57836370455544e-10
+        },
+        "serial_m4_2": {
+          "delta2_psi2": 0.4482574462890625,
+          "p": 0.9783386718896967
+        },
+        "approx_entropy_m3": {
+          "apen": 0.6930877520716021,
+          "chi2": 62.315286592929624,
+          "p": 1.6345302394078943e-10
+        },
+        "cusum_forward": {
+          "z_max": 5549.0,
+          "p": 3.6021844998853466e-14
+        },
+        "cusum_reverse": {
+          "z_max": 5584.0,
+          "p": 2.4850468901110824e-14
+        },
+        "byte_uniformity_255dof": {
+          "chi2": 279.625,
+          "p": 0.1386372181940696
+        },
+        "autocorr_lags_1_64": {
+          "max_abs_r": 0.0036889389055257786,
+          "best_lag": 18,
+          "max_z": 2.6710312321810945,
+          "p_raw": 0.00756186105250863,
+          "p_bonf_64": 0.4839591073605523
+        },
+        "interpulse_xor": {
+          "z": 0.7544315556369329,
+          "p": 0.4505901294455855
+        }
+      },
+      "compressibility": {
+        "zlib_ratio": {
+          "value": 1.000396728515625,
+          "n_null_le": 500,
+          "z_vs_csprng": null,
+          "p_lower_emp": 1.0
+        },
+        "bz2_bwt_ratio": {
+          "value": 1.0097808837890625,
+          "n_null_le": 240,
+          "z_vs_csprng": -0.011718961731661552,
+          "p_lower_emp": 0.4810379241516966
+        },
+        "lzma_ratio": {
+          "value": 1.0009765625,
+          "n_null_le": 500,
+          "z_vs_csprng": null,
+          "p_lower_emp": 1.0
+        },
+        "zstd_ratio": {
+          "value": 1.000152587890625,
+          "n_null_le": 500,
+          "z_vs_csprng": null,
+          "p_lower_emp": 1.0
+        },
+        "lz76_norm_32kbits": {
+          "value": 1.01806640625,
+          "n_null_le": 51,
+          "z_vs_csprng": -1.3092046779430624,
+          "p_lower_emp": 0.10379241516966067
+        }
+      },
+      "raw_compressed_sizes": {
+        "zlib_bytes": 65562,
+        "bz2_bwt_bytes": 66177,
+        "lzma_bytes": 65600,
+        "zstd_bytes": 65546,
+        "lz76_phrases_32kbits": 2224
+      },
+      "n_tests_per_stream": 18,
+      "min_p_test": "runs",
+      "min_p_raw": 0.0,
+      "min_p_bonferroni_per_stream": 0.0,
+      "no_rejection_bonf_0p05": false
+    }
+  },
+  "bernoulli_bit_bias_95_ci_local": {
+    "clopper_pearson_95_ci": [
+      0.4990061150034183,
+      0.5017148587959614
+    ],
+    "abs_bias_95_bound_iid_bernoulli": 0.0017148587959614492
+  },
+  "runtime_sec": 227.89
+}

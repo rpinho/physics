@@ -1,0 +1,314 @@
+{
+  "test": "Test 1: Phenomenological l=4 Cubic-Lattice Anisotropy in UHECRs",
+  "dataset": "Pierre Auger Observatory Open Data Release 3 (Zenodo 10.5281/zenodo.10488964)",
+  "deduplication": {
+    "sd1500_valid_rows": 22751,
+    "sd1500_unique_showers": 22731,
+    "sd1500_multi_eye_dupes_removed": 20,
+    "inclined_unique_showers": 2355,
+    "cross_catalog_overlap": 0
+  },
+  "n_so3_bank_orientations": 1000,
+  "exposure_validation_ks_E4EeV": {
+    "D": 0.007032348255716664,
+    "p": 0.8024234665079207,
+    "n_unique_events": 8319
+  },
+  "bands": {
+    "SD1500_vertical_E10EeV_primary": {
+      "n_events": 1661,
+      "Q4_obs": 3.5693549407511704,
+      "p_Q4_chi2": 0.9374078366706953,
+      "p_Q4_mc_iso": 0.9367063293670633,
+      "p_Q4_mc_dipole": 0.9440279860069966,
+      "T_max_obs": 1.5254285669639054,
+      "F0_Tobs_lower_tail": 0.0577,
+      "eps_hat_at_Tmax": 0.2169308269294966,
+      "p_Tmax_mc_iso_lee": 0.9423057694230577,
+      "p_Tmax_mc_dipole_lee": 0.9525237381309345,
+      "Tmax_null_median": 2.4107502729890182,
+      "Tmax_null_95_crit": 3.5219328727188466,
+      "Q4_null_95_crit": 16.89297080829457,
+      "equatorial_frame": {
+        "z": -0.25698414856680024,
+        "eps_hat": -0.035553368788696554,
+        "p_local": 0.7971910098514075
+      },
+      "galactic_frame": {
+        "z": 1.3238809467022077,
+        "eps_hat": 0.18807061843928308,
+        "p_local": 0.18554258700353177
+      },
+      "energy_cut_EeV": 10.0
+    },
+    "SD1500_vertical_E8EeV": {
+      "n_events": 2454,
+      "Q4_obs": 8.639368632860489,
+      "p_Q4_chi2": 0.4712069282802943,
+      "p_Q4_mc_iso": 0.4797040591881624,
+      "p_Q4_mc_dipole": 0.4877561219390305,
+      "T_max_obs": 2.2198207603197075,
+      "F0_Tobs_lower_tail": 0.3674,
+      "eps_hat_at_Tmax": 0.2579907483290162,
+      "p_Tmax_mc_iso_lee": 0.6326734653069386,
+      "p_Tmax_mc_dipole_lee": 0.6306846576711644,
+      "Tmax_null_median": 2.422866624931034,
+      "Tmax_null_95_crit": 3.4912863760518715,
+      "Q4_null_95_crit": 16.94159201378293,
+      "equatorial_frame": {
+        "z": -0.16138984211720617,
+        "eps_hat": -0.01836953469758365,
+        "p_local": 0.8717863666166715
+      },
+      "galactic_frame": {
+        "z": 1.067715120457113,
+        "eps_hat": 0.12478861105695906,
+        "p_local": 0.2856490357368434
+      },
+      "energy_cut_EeV": 8.0
+    },
+    "SD1500_vertical_E20EeV": {
+      "n_events": 366,
+      "Q4_obs": 4.758940780405742,
+      "p_Q4_chi2": 0.8547953596148934,
+      "p_Q4_mc_iso": 0.8542291541691661,
+      "p_Q4_mc_dipole": 0.8495752123938031,
+      "T_max_obs": 1.6371124385756004,
+      "F0_Tobs_lower_tail": 0.0844,
+      "eps_hat_at_Tmax": 0.49125808422408707,
+      "p_Tmax_mc_iso_lee": 0.9156168766246751,
+      "p_Tmax_mc_dipole_lee": 0.9060469765117442,
+      "Tmax_null_median": 2.4227024376648316,
+      "Tmax_null_95_crit": 3.494525302898058,
+      "Q4_null_95_crit": 17.0970398822707,
+      "equatorial_frame": {
+        "z": -0.2799673648895973,
+        "eps_hat": -0.08251370823817246,
+        "p_local": 0.7795025430701895
+      },
+      "galactic_frame": {
+        "z": -0.6726073444066358,
+        "eps_hat": -0.2035531837668712,
+        "p_local": 0.5011971280275804
+      },
+      "energy_cut_EeV": 20.0
+    },
+    "SD1500_plus_Inclined_E10EeV": {
+      "n_events": 2108,
+      "Q4_obs": 4.950337477258846,
+      "p_Q4_chi2": 0.8386157897736061,
+      "p_Q4_mc_iso": 0.8364163583641636,
+      "p_Q4_mc_dipole": 0.8415792103948025,
+      "T_max_obs": 1.862052370507887,
+      "F0_Tobs_lower_tail": 0.1696,
+      "eps_hat_at_Tmax": 0.2337007433674085,
+      "p_Tmax_mc_iso_lee": 0.8304169583041696,
+      "p_Tmax_mc_dipole_lee": 0.8365817091454273,
+      "Tmax_null_median": 2.4031710810324,
+      "Tmax_null_95_crit": 3.485199350058797,
+      "Q4_null_95_crit": 16.79901693026544,
+      "equatorial_frame": {
+        "z": -0.38774941336950797,
+        "eps_hat": -0.04776423589575901,
+        "p_local": 0.6982014844632984
+      },
+      "galactic_frame": {
+        "z": 1.4644590481074193,
+        "eps_hat": 0.18348065840796188,
+        "p_local": 0.14306856452322061
+      },
+      "energy_cut_EeV": 10.0,
+      "vert_exp_km2_sr_yr": 6040.84,
+      "inc_exp_km2_sr_yr": 1769.12
+    }
+  },
+  "injection_recovery_vertical_E10": {
+    "n_events": 1661,
+    "n_trials_per_eps": 1200,
+    "orientation_model": "independent Haar SO(3) + symmetric +/-eps sign",
+    "eps_95_CLs_upper_bound": 0.43076,
+    "peak_to_valley_95_CLs": 0.2871733333333333,
+    "eps_95_expected_median_limit": 0.4703703703703704,
+    "peak_to_valley_95_expected_median": 0.3135802469135802,
+    "eps_90_discovery_power": 0.6386776859504133,
+    "peak_to_valley_90_discovery_power": 0.4257851239669422,
+    "curve": [
+      {
+        "eps_true": 0.0,
+        "peak_to_valley_contrast": 0.0,
+        "F_eps_Tobs": 0.0425,
+        "CLs": 0.7365684575389948,
+        "F_eps_Tmed_expected": 0.5041666666666667,
+        "power_at_alpha05": 0.04,
+        "median_Tmax": 2.408929289080424
+      },
+      {
+        "eps_true": 0.15,
+        "peak_to_valley_contrast": 0.1,
+        "F_eps_Tobs": 0.03833333333333333,
+        "CLs": 0.6643558636626227,
+        "F_eps_Tmed_expected": 0.42333333333333334,
+        "power_at_alpha05": 0.07583333333333334,
+        "median_Tmax": 2.5453735030390585
+      },
+      {
+        "eps_true": 0.25,
+        "peak_to_valley_contrast": 0.1667,
+        "F_eps_Tobs": 0.0125,
+        "CLs": 0.21663778162911612,
+        "F_eps_Tmed_expected": 0.27,
+        "power_at_alpha05": 0.15916666666666668,
+        "median_Tmax": 2.8234038568097093
+      },
+      {
+        "eps_true": 0.35,
+        "peak_to_valley_contrast": 0.2333,
+        "F_eps_Tobs": 0.0075,
+        "CLs": 0.12998266897746966,
+        "F_eps_Tmed_expected": 0.1475,
+        "power_at_alpha05": 0.3475,
+        "median_Tmax": 3.2058347946762087
+      },
+      {
+        "eps_true": 0.42,
+        "peak_to_valley_contrast": 0.28,
+        "F_eps_Tobs": 0.0033333333333333335,
+        "CLs": 0.057770075101097634,
+        "F_eps_Tmed_expected": 0.07833333333333334,
+        "power_at_alpha05": 0.4975,
+        "median_Tmax": 3.5170439463565657
+      },
+      {
+        "eps_true": 0.5,
+        "peak_to_valley_contrast": 0.3333,
+        "F_eps_Tobs": 0.0,
+        "CLs": 0.0,
+        "F_eps_Tmed_expected": 0.03333333333333333,
+        "power_at_alpha05": 0.7041666666666667,
+        "median_Tmax": 3.9507384305167648
+      },
+      {
+        "eps_true": 0.58,
+        "peak_to_valley_contrast": 0.3867,
+        "F_eps_Tobs": 0.0,
+        "CLs": 0.0,
+        "F_eps_Tmed_expected": 0.0033333333333333335,
+        "power_at_alpha05": 0.8408333333333333,
+        "median_Tmax": 4.41879979545869
+      },
+      {
+        "eps_true": 0.68,
+        "peak_to_valley_contrast": 0.4533,
+        "F_eps_Tobs": 0.0,
+        "CLs": 0.0,
+        "F_eps_Tmed_expected": 0.0016666666666666668,
+        "power_at_alpha05": 0.9416666666666667,
+        "median_Tmax": 4.996157095224927
+      },
+      {
+        "eps_true": 0.8,
+        "peak_to_valley_contrast": 0.5333,
+        "F_eps_Tobs": 0.0,
+        "CLs": 0.0,
+        "F_eps_Tmed_expected": 0.0,
+        "power_at_alpha05": 0.995,
+        "median_Tmax": 5.778147194072592
+      }
+    ]
+  },
+  "injection_recovery_combined_E10": {
+    "n_events": 2108,
+    "n_trials_per_eps": 1200,
+    "orientation_model": "independent Haar SO(3) + symmetric +/-eps sign",
+    "eps_95_CLs_upper_bound": 0.4030755555555555,
+    "peak_to_valley_95_CLs": 0.268717037037037,
+    "eps_95_expected_median_limit": 0.40115384615384614,
+    "peak_to_valley_95_expected_median": 0.2674358974358974,
+    "eps_90_discovery_power": 0.5453333333333333,
+    "peak_to_valley_90_discovery_power": 0.3635555555555555,
+    "curve": [
+      {
+        "eps_true": 0.0,
+        "peak_to_valley_contrast": 0.0,
+        "F_eps_Tobs": 0.17833333333333334,
+        "CLs": 1.0514937106918238,
+        "F_eps_Tmed_expected": 0.5008333333333334,
+        "power_at_alpha05": 0.05333333333333334,
+        "median_Tmax": 2.3992993415314405
+      },
+      {
+        "eps_true": 0.15,
+        "peak_to_valley_contrast": 0.1,
+        "F_eps_Tobs": 0.11416666666666667,
+        "CLs": 0.6731525157232704,
+        "F_eps_Tmed_expected": 0.3675,
+        "power_at_alpha05": 0.10916666666666666,
+        "median_Tmax": 2.608290297231436
+      },
+      {
+        "eps_true": 0.25,
+        "peak_to_valley_contrast": 0.1667,
+        "F_eps_Tobs": 0.06166666666666667,
+        "CLs": 0.3636006289308176,
+        "F_eps_Tmed_expected": 0.21916666666666668,
+        "power_at_alpha05": 0.2075,
+        "median_Tmax": 2.924355839695677
+      },
+      {
+        "eps_true": 0.35,
+        "peak_to_valley_contrast": 0.2333,
+        "F_eps_Tobs": 0.014166666666666666,
+        "CLs": 0.08352987421383648,
+        "F_eps_Tmed_expected": 0.08166666666666667,
+        "power_at_alpha05": 0.47583333333333333,
+        "median_Tmax": 3.427358424421969
+      },
+      {
+        "eps_true": 0.42,
+        "peak_to_valley_contrast": 0.28,
+        "F_eps_Tobs": 0.006666666666666667,
+        "CLs": 0.039308176100628936,
+        "F_eps_Tmed_expected": 0.03833333333333333,
+        "power_at_alpha05": 0.6541666666666667,
+        "median_Tmax": 3.8329310336792384
+      },
+      {
+        "eps_true": 0.5,
+        "peak_to_valley_contrast": 0.3333,
+        "F_eps_Tobs": 0.0,
+        "CLs": 0.0,
+        "F_eps_Tmed_expected": 0.006666666666666667,
+        "power_at_alpha05": 0.8433333333333334,
+        "median_Tmax": 4.289688322623352
+      },
+      {
+        "eps_true": 0.58,
+        "peak_to_valley_contrast": 0.3867,
+        "F_eps_Tobs": 0.0,
+        "CLs": 0.0,
+        "F_eps_Tmed_expected": 0.0016666666666666668,
+        "power_at_alpha05": 0.9433333333333334,
+        "median_Tmax": 4.895249877571542
+      },
+      {
+        "eps_true": 0.68,
+        "peak_to_valley_contrast": 0.4533,
+        "F_eps_Tobs": 0.0,
+        "CLs": 0.0,
+        "F_eps_Tmed_expected": 0.0,
+        "power_at_alpha05": 0.9941666666666666,
+        "median_Tmax": 5.588955783521028
+      },
+      {
+        "eps_true": 0.8,
+        "peak_to_valley_contrast": 0.5333,
+        "F_eps_Tobs": 0.0,
+        "CLs": 0.0,
+        "F_eps_Tmed_expected": 0.0,
+        "power_at_alpha05": 0.9991666666666666,
+        "median_Tmax": 6.547427297498155
+      }
+    ]
+  },
+  "runtime_sec": 18.15
+}

@@ -1,0 +1,177 @@
+{
+  "test": "Test 2: Exploratory Search for Universal Timing-Residual Combs & Common Clock Glitches",
+  "dataset": "NANOGrav 15-Year Data Set v2.1.0 (Zenodo 10.5281/zenodo.16051178)",
+  "n_pulsars": 68,
+  "n_epoch_avg_rows": 20235,
+  "n_pulsars_with_separate_white_col": 23,
+  "n_pulsars_no_red_noise_4col": 45,
+  "subtest_2a_half_span_diff_comb": {
+    "n_trial_ticks": 907,
+    "active_wrapping_band_us": [
+      0.17441880959298114,
+      6.023920362584239
+    ],
+    "max_z2_obs": 21.18567670036415,
+    "best_dt_us": 5.481842061642102,
+    "p_lee_surrogate": 0.7661691542288557,
+    "surrogate_null_n": 200,
+    "surrogate_null_median": 32.47998954896122,
+    "surrogate_95_crit": 74.27738946579507,
+    "toy_postfit_fullscan_recovery": [
+      {
+        "dt_true_us": 0.25,
+        "full_scan_detection_fraction": 0.05,
+        "median_max_z2": 29.654974813969634
+      },
+      {
+        "dt_true_us": 0.5,
+        "full_scan_detection_fraction": 0.05,
+        "median_max_z2": 27.714586580616476
+      },
+      {
+        "dt_true_us": 0.75,
+        "full_scan_detection_fraction": 0.85,
+        "median_max_z2": 90.2381568869983
+      },
+      {
+        "dt_true_us": 1.0,
+        "full_scan_detection_fraction": 1.0,
+        "median_max_z2": 187.16983510474293
+      },
+      {
+        "dt_true_us": 2.0,
+        "full_scan_detection_fraction": 1.0,
+        "median_max_z2": 344.67048050137737
+      },
+      {
+        "dt_true_us": 3.5,
+        "full_scan_detection_fraction": 1.0,
+        "median_max_z2": 470.78500745823175
+      }
+    ]
+  },
+  "subtest_2a_direct_raw_comb": {
+    "active_wrapping_band_us": [
+      0.1196141356669204,
+      8.330175248123613
+    ],
+    "max_z2_obs": 122.32725532014939,
+    "best_dt_us": 2.0730117796046175,
+    "p_lee_surrogate": 0.03482587064676617,
+    "p_two_comb_bonferroni": 0.06965174129353234,
+    "surrogate_null_median": 46.729902503333,
+    "surrogate_95_crit": 110.34392939865378,
+    "dominant_pulsar_at_peak": "B1937+21",
+    "dominant_pulsar_w2_fraction": 0.9955,
+    "z2_without_dominant_at_peak": 13.32,
+    "z2_without_dominant_fullscan_max": 13.88
+  },
+  "subtest_2b_epoch_averaged_scatter_summary": {
+    "note": "Epoch-averaged post-fit whitened RMS only; NOT a universal clock exclusion because sub-band TOA averaging reduces independent rounding noise by ~sqrt(N_eff) (~4.015x for J1909-3744).",
+    "best_5_msps": [
+      {
+        "pulsar": "J1909-3744",
+        "n_rows": 830,
+        "has_separate_white_col": true,
+        "median_unc_us": 0.0861616962238432,
+        "min_unc_us": 0.01795580356476541,
+        "weighted_raw_rms_us": 0.3033494504795708,
+        "weighted_white_rms_us": 0.066361473137926,
+        "mjd_span": [
+          53292.01653200518,
+          58950.607962132315
+        ]
+      },
+      {
+        "pulsar": "J2234+0611",
+        "n_rows": 137,
+        "has_separate_white_col": true,
+        "median_unc_us": 0.5169127650091183,
+        "min_unc_us": 0.03549354237468008,
+        "weighted_raw_rms_us": 0.20021653726322974,
+        "weighted_white_rms_us": 0.07067015942942113,
+        "mjd_span": [
+          56668.80531899728,
+          59056.27849041413
+        ]
+      },
+      {
+        "pulsar": "J1911+1347",
+        "n_rows": 129,
+        "has_separate_white_col": false,
+        "median_unc_us": 0.210221114329488,
+        "min_unc_us": 0.03531398434736759,
+        "weighted_raw_rms_us": 0.07436938945049254,
+        "weighted_white_rms_us": 0.07436950174786325,
+        "mjd_span": [
+          56498.16005307121,
+          59051.19743726677
+        ]
+      },
+      {
+        "pulsar": "B1937+21",
+        "n_rows": 629,
+        "has_separate_white_col": true,
+        "median_unc_us": 0.11734289013648264,
+        "min_unc_us": 0.05754599555238127,
+        "weighted_raw_rms_us": 5.771443276812305,
+        "weighted_white_rms_us": 0.10456226559028323,
+        "mjd_span": [
+          53267.08600496022,
+          59065.12904886643
+        ]
+      },
+      {
+        "pulsar": "J2017+0603",
+        "n_rows": 157,
+        "has_separate_white_col": false,
+        "median_unc_us": 0.34206752658862893,
+        "min_unc_us": 0.07903597741601776,
+        "weighted_raw_rms_us": 0.10863475472156821,
+        "weighted_white_rms_us": 0.10865482020105766,
+        "mjd_span": [
+          55989.620463018306,
+          59030.30186137898
+        ]
+      }
+    ],
+    "best_msp_weighted_white_rms_ns": 66.36
+  },
+  "subtest_2c_common_clock_glitches": {
+    "window_1day_min5psr": {
+      "bin_days": 1.0,
+      "min_pulsars": 5,
+      "n_qualifying_bins": 821,
+      "max_abs_z_obs": 9.393331898630052,
+      "signed_z_obs": -9.393331898630052,
+      "best_bin_mjd": 57519.0,
+      "best_bin_n_pulsars": 9,
+      "best_bin_shift_us": -0.38586903951411144,
+      "best_bin_se_us": 0.041079038160079025,
+      "dominant_pulsar_at_peak": "J1713+0747",
+      "dominant_pulsar_weight_fraction": 0.7187,
+      "signed_z_without_dominant_pulsar": -1.25,
+      "p_global_signflip_lee": 0.12487512487512488,
+      "null_95_crit_z": 9.487343152581508,
+      "median_bin_se_us": 0.05487153261313228
+    },
+    "window_7day_min8psr": {
+      "bin_days": 7.0,
+      "min_pulsars": 8,
+      "n_qualifying_bins": 373,
+      "max_abs_z_obs": 8.986900068717768,
+      "signed_z_obs": -8.986900068717768,
+      "best_bin_mjd": 57512.0,
+      "best_bin_n_pulsars": 14,
+      "best_bin_shift_us": -0.3271529926595044,
+      "best_bin_se_us": 0.03640331929341036,
+      "dominant_pulsar_at_peak": "J1713+0747",
+      "dominant_pulsar_weight_fraction": 0.7097,
+      "signed_z_without_dominant_pulsar": -0.826,
+      "p_global_signflip_lee": 0.2647352647352647,
+      "null_95_crit_z": 9.163576075679469,
+      "median_bin_se_us": 0.032734834990588955
+    }
+  },
+  "runtime_sec": 93.11
+}
