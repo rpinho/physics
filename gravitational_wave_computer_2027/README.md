@@ -1,9 +1,11 @@
 # Collapsing Wave-Packet Supertask Computer (1+1D Spherical GR)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25900554.svg)](https://doi.org/10.5281/zenodo.25900554)
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 
 **Author:** Ricardo Pinho, PhD (ORCID: [0009-0006-2744-2599](https://orcid.org/0009-0006-2744-2599))  
 **Date:** January 2, 2027  
+**Zenodo Version DOI:** [10.5281/zenodo.25900554](https://doi.org/10.5281/zenodo.25900554) (Concept DOI: [10.5281/zenodo.25900553](https://doi.org/10.5281/zenodo.25900553))  
 **Full Technical Report:** [`REPORT.md`](REPORT.md)
 
 ---
@@ -37,3 +39,18 @@ Using an energy-conserving C numerical-relativity solver (`src/einstein_scalar.c
 - `results/gw_supertask_results.json`: Full program histories, noisy-ECC tradeoff, and 72/72 collapsed phase diagram
 - `figures/gw_supertask_paradox_v2_pal256.png`: `2400x1800` lossless 256-color chart
 - `redteam/`: Independent blind adversarial referee audits (`GPT-6.3 Astra`, `Claude Opus 5.6`, `Gemini Carbon`)
+
+## Citation
+
+```bibtex
+@dataset{pinho_2027_25900554,
+  author    = {Pinho, Ricardo},
+  title     = {Collapsing Wave-Packet Supertask Computer (1+1D Spherical GR): The Error-Correction Black-Hole Paradox},
+  month     = jan,
+  year      = 2027,
+  publisher = {Zenodo},
+  version   = {v2},
+  doi       = {10.5281/zenodo.25900554},
+  url       = {https://doi.org/10.5281/zenodo.25900554}
+}
+```
