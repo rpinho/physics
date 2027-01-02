@@ -46,6 +46,7 @@ typedef struct {
     int steps_taken;
     double peak_field_det;
     double peak_time_det;
+    int clamp_activations;
 } SimResult;
 
 /* Solve exact Einstein constraints on cell centers r_c and interpolate ratio to faces r_f */
@@ -63,7 +64,8 @@ static void solve_constraints_staggered(
     double *alpha_c,   /* alpha at r_c[i] */
     double *out_max_C,
     double *out_min_alpha,
-    double *out_adm_mass
+    double *out_adm_mass,
+    int *out_clamps
 ) {
     /* Helper: Phi interpolated to cell center r_c[i] is 0.5*(Phi_{i-1} + Phi_i), with Phi_{-1}=0 */
     double r0 = r_c[0];
@@ -75,7 +77,7 @@ static void solve_constraints_staggered(
     }
     double A = (2.0 * M_PI / 3.0) * rho0 * r0 * r0;
     if (A < 0.0) A = 0.0;
-    if (A > 4.5) A = 4.5;
+    if (A > 4.5) { A = 4.5; (*out_clamps)++; }
     A_log[0] = A;
 
     /* Heun / RK2 integration of dA/dr = (1 - exp(2A))/(2r) + 2*pi*r*S(r) */
@@ -98,14 +100,14 @@ static void solve_constraints_staggered(
         double k1 = (1.0 - e2Ai) / (2.0 * ri) + 2.0 * M_PI * ri * rho_i;
         double A_pred = Ai + dr * k1;
         if (A_pred < 0.0) A_pred = 0.0;
-        if (A_pred > 4.5) A_pred = 4.5;
+        if (A_pred > 4.5) { A_pred = 4.5; (*out_clamps)++; }
 
         double e2Ap = exp(2.0 * A_pred);
         double k2 = (1.0 - e2Ap) / (2.0 * rip1) + 2.0 * M_PI * rip1 * rho_p;
 
         double Anext = Ai + 0.5 * dr * (k1 + k2);
         if (Anext < 0.0) Anext = 0.0;
-        if (Anext > 4.5) Anext = 4.5;
+        if (Anext > 4.5) { Anext = 4.5; (*out_clamps)++; }
         A_log[i + 1] = Anext;
     }
 
@@ -193,6 +195,31 @@ static void compute_rhs_staggered(
     }
 }
 
+/* Exact discrete Minkowski energy conserved by the staggered interior operator */
+static double compute_flat_energy(
+    int N,
+    int M,
+    double dr,
+    const double *r_f,
+    const double *inv_dr3,
+    const double *Phi,
+    const double *Pi
+) {
+    double e_sum = 0.0;
+    for (int m = 0; m < M; ++m) {
+        const double *Ph = Phi + m * N;
+        const double *P  = Pi  + m * N;
+        for (int i = 0; i < N; ++i) {
+            double W_i = 1.0 / (3.0 * inv_dr3[i]);
+            e_sum += W_i * P[i] * P[i];
+            if (i < N - 1) {
+                e_sum += r_f[i] * r_f[i] * dr * Ph[i] * Ph[i];
+            }
+        }
+    }
+    return 2.0 * M_PI * e_sum;
+}
+
 void run_multichannel_wave_train(
     int N,
     int M,
@@ -225,6 +252,7 @@ void run_multichannel_wave_train(
     double *Phi     = (double *)calloc(MN, sizeof(double));
     double *Pi      = (double *)calloc(MN, sizeof(double));
     double *phi_det = (double *)calloc(M, sizeof(double));
+    double *phi_det_prev = (double *)calloc(M, sizeof(double));
 
     double *Phi_tmp = (double *)malloc(MN * sizeof(double));
     double *Pi_tmp  = (double *)malloc(MN * sizeof(double));
@@ -266,9 +294,15 @@ void run_multichannel_wave_train(
         inv_dr3[i] = 1.0 / (r_r * r_r * r_r - r_l * r_l * r_l);
     }
 
-    int det_idx = (int)(r_det / dr - 0.5);
-    if (det_idx < 1) det_idx = 1;
+    /* Locate exact r_det between cell centers r_c[det_idx] and r_c[det_idx + 1] */
+    double det_pos = r_det / dr - 0.5;
+    int det_idx = (int)floor(det_pos);
+    if (det_idx < 0) det_idx = 0;
     if (det_idx >= N - 2) det_idx = N - 2;
+    double det_w_hi = (r_det - r_c[det_idx]) / dr;
+    if (det_w_hi < 0.0) det_w_hi = 0.0;
+    if (det_w_hi > 1.0) det_w_hi = 1.0;
+    double det_w_lo = 1.0 - det_w_hi;
 
     /* Initialize purely ingoing equal-energy spherical wave packets:
      *   Pi  evaluated at cell centers r_c[i]
@@ -297,22 +331,31 @@ void run_multichannel_wave_train(
             }
             Pi[m * N + i]  = du_c / rc;
             Phi[m * N + i] = du_f / rf - u_f / (rf * rf);
-            if (i == det_idx) {
-                phi_det[m] = u_c / rc;
-            }
         }
+        /* Evaluate initial phi_det[m] at exact r_det */
+        double u_det = 0.0;
+        for (int p = 0; p < n_packets_per_ch; ++p) {
+            double amp = pkt_amp[m * n_packets_per_ch + p];
+            double r0  = pkt_r0[p];
+            double sig = pkt_sigma[p];
+            double zd = (r_det - r0) / sig;
+            u_det += amp * exp(-zd * zd);
+        }
+        phi_det[m] = u_det / r_det;
     }
 
     double max_C_now = 0.0, min_al_now = 1.0, adm_now = 0.0;
+    int clamp_count = 0;
     if (flat_space) {
         for (int i = 0; i < N; ++i) {
             A_log[i] = 0.0; B_log[i] = 0.0;
             ratio_c[i] = 1.0; ratio_f[i] = 1.0; alpha_c[i] = 1.0;
         }
+        adm_now = compute_flat_energy(N, M, dr, r_f, inv_dr3, Phi, Pi);
     } else {
         solve_constraints_staggered(N, M, dr, r_c, Phi, Pi, A_log, B_log,
                                     ratio_c, ratio_f, alpha_c,
-                                    &max_C_now, &min_al_now, &adm_now);
+                                    &max_C_now, &min_al_now, &adm_now, &clamp_count);
     }
 
     res->horizon_formed = 0;
@@ -325,6 +368,7 @@ void run_multichannel_wave_train(
     res->steps_taken = 0;
     res->peak_field_det = 0.0;
     res->peak_time_det = 0.0;
+    res->clamp_activations = clamp_count;
 
     double t = 0.0;
     for (int step = 0; step < max_steps; ++step) {
@@ -339,11 +383,11 @@ void run_multichannel_wave_train(
             res->peak_time_det = t;
         }
         for (int m = 0; m < M; ++m) {
+            phi_det_prev[m] = phi_det[m];
             double val = phi_det[m];
             for (int k = 0; k < n_readouts; ++k) {
                 if (t >= read_t_start[k] && t <= read_t_end[k]) {
                     int idx = m * n_readouts + k;
-                    out_readout[idx] += val * dt;
                     if (fabs(val) > peak_abs[idx]) {
                         peak_abs[idx] = fabs(val);
                         out_peak_t[idx] = t;
@@ -357,7 +401,8 @@ void run_multichannel_wave_train(
             compute_rhs_staggered(N, dr, ko_eps, r_c, r_f, inv_dr3,
                                   Phi + m * N, Pi + m * N, ratio_c, ratio_f,
                                   k1_Phi + m * N, k1_Pi + m * N);
-            k1_det[m] = ratio_c[det_idx] * Pi[m * N + det_idx];
+            k1_det[m] = det_w_lo * ratio_c[det_idx] * Pi[m * N + det_idx]
+                      + det_w_hi * ratio_c[det_idx + 1] * Pi[m * N + det_idx + 1];
         }
 
         /* RK4 Stage 2 */
@@ -368,13 +413,14 @@ void run_multichannel_wave_train(
         if (!flat_space) {
             solve_constraints_staggered(N, M, dr, r_c, Phi_tmp, Pi_tmp, A_log, B_log,
                                         ratio_c, ratio_f, alpha_c,
-                                        &max_C_now, &min_al_now, &adm_now);
+                                        &max_C_now, &min_al_now, &adm_now, &clamp_count);
         }
         for (int m = 0; m < M; ++m) {
             compute_rhs_staggered(N, dr, ko_eps, r_c, r_f, inv_dr3,
                                   Phi_tmp + m * N, Pi_tmp + m * N, ratio_c, ratio_f,
                                   k2_Phi + m * N, k2_Pi + m * N);
-            k2_det[m] = ratio_c[det_idx] * Pi_tmp[m * N + det_idx];
+            k2_det[m] = det_w_lo * ratio_c[det_idx] * Pi_tmp[m * N + det_idx]
+                      + det_w_hi * ratio_c[det_idx + 1] * Pi_tmp[m * N + det_idx + 1];
         }
 
         /* RK4 Stage 3 */
@@ -385,13 +431,14 @@ void run_multichannel_wave_train(
         if (!flat_space) {
             solve_constraints_staggered(N, M, dr, r_c, Phi_tmp, Pi_tmp, A_log, B_log,
                                         ratio_c, ratio_f, alpha_c,
-                                        &max_C_now, &min_al_now, &adm_now);
+                                        &max_C_now, &min_al_now, &adm_now, &clamp_count);
         }
         for (int m = 0; m < M; ++m) {
             compute_rhs_staggered(N, dr, ko_eps, r_c, r_f, inv_dr3,
                                   Phi_tmp + m * N, Pi_tmp + m * N, ratio_c, ratio_f,
                                   k3_Phi + m * N, k3_Pi + m * N);
-            k3_det[m] = ratio_c[det_idx] * Pi_tmp[m * N + det_idx];
+            k3_det[m] = det_w_lo * ratio_c[det_idx] * Pi_tmp[m * N + det_idx]
+                      + det_w_hi * ratio_c[det_idx + 1] * Pi_tmp[m * N + det_idx + 1];
         }
 
         /* RK4 Stage 4 */
@@ -402,13 +449,14 @@ void run_multichannel_wave_train(
         if (!flat_space) {
             solve_constraints_staggered(N, M, dr, r_c, Phi_tmp, Pi_tmp, A_log, B_log,
                                         ratio_c, ratio_f, alpha_c,
-                                        &max_C_now, &min_al_now, &adm_now);
+                                        &max_C_now, &min_al_now, &adm_now, &clamp_count);
         }
         for (int m = 0; m < M; ++m) {
             compute_rhs_staggered(N, dr, ko_eps, r_c, r_f, inv_dr3,
                                   Phi_tmp + m * N, Pi_tmp + m * N, ratio_c, ratio_f,
                                   k4_Phi + m * N, k4_Pi + m * N);
-            k4_det[m] = ratio_c[det_idx] * Pi_tmp[m * N + det_idx];
+            k4_det[m] = det_w_lo * ratio_c[det_idx] * Pi_tmp[m * N + det_idx]
+                      + det_w_hi * ratio_c[det_idx + 1] * Pi_tmp[m * N + det_idx + 1];
         }
 
         /* Combine RK4 */
@@ -420,13 +468,39 @@ void run_multichannel_wave_train(
             phi_det[m] += (dt / 6.0) * (k1_det[m] + 2.0 * k2_det[m] + 2.0 * k3_det[m] + k4_det[m]);
         }
 
+        double t_prev = t;
         t += dt;
         res->steps_taken = step + 1;
 
-        if (!flat_space) {
+        /* Trapezoidal window integration over [t_prev, t] clipped to [read_t_start[k], read_t_end[k]] */
+        for (int m = 0; m < M; ++m) {
+            double v0 = phi_det_prev[m];
+            double v1 = phi_det[m];
+            for (int k = 0; k < n_readouts; ++k) {
+                double a = (t_prev > read_t_start[k]) ? t_prev : read_t_start[k];
+                double b = (t < read_t_end[k]) ? t : read_t_end[k];
+                if (b > a) {
+                    double fa = (a - t_prev) / dt;
+                    double fb = (b - t_prev) / dt;
+                    double va = v0 + fa * (v1 - v0);
+                    double vb = v0 + fb * (v1 - v0);
+                    out_readout[m * n_readouts + k] += 0.5 * (va + vb) * (b - a);
+                }
+            }
+        }
+
+        if (flat_space) {
+            adm_now = compute_flat_energy(N, M, dr, r_f, inv_dr3, Phi, Pi);
+            res->final_adm_mass = adm_now;
+            if (res->initial_adm_mass > 1e-12) {
+                double rel = fabs(adm_now - res->initial_adm_mass) / res->initial_adm_mass;
+                if (rel > res->max_adm_rel_drift) res->max_adm_rel_drift = rel;
+            }
+        } else {
             solve_constraints_staggered(N, M, dr, r_c, Phi, Pi, A_log, B_log,
                                         ratio_c, ratio_f, alpha_c,
-                                        &max_C_now, &min_al_now, &adm_now);
+                                        &max_C_now, &min_al_now, &adm_now, &clamp_count);
+            res->clamp_activations = clamp_count;
             if (max_C_now > res->max_compactness) res->max_compactness = max_C_now;
             if (min_al_now < res->min_lapse) res->min_lapse = min_al_now;
             res->final_adm_mass = adm_now;
@@ -442,7 +516,7 @@ void run_multichannel_wave_train(
         }
     }
 
-    free(r_c); free(r_f); free(inv_dr3); free(Phi); free(Pi); free(phi_det);
+    free(r_c); free(r_f); free(inv_dr3); free(Phi); free(Pi); free(phi_det); free(phi_det_prev);
     free(Phi_tmp); free(Pi_tmp);
     free(k1_Phi); free(k1_Pi); free(k2_Phi); free(k2_Pi);
     free(k3_Phi); free(k3_Pi); free(k4_Phi); free(k4_Pi);

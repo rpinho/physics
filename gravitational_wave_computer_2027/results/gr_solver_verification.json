@@ -1,103 +1,188 @@
 {
   "grid_convergence": {
+    "ko_eps": 0.01,
     "runs": [
       {
         "N": 400,
         "dr": 0.045,
-        "max_compactness": 0.27612264655291796,
-        "min_lapse": 0.46873199488701406,
+        "max_compactness": 0.27623905597942333,
+        "min_lapse": 0.4685515544563756,
         "initial_adm_mass": 0.09264309636117146,
-        "final_adm_mass": 0.09257670045207167,
-        "max_adm_rel_drift": 0.002118793342767648,
-        "readout_integral": -0.024684380511448292,
-        "horizon_formed": 0
+        "final_adm_mass": 0.09260767455506014,
+        "max_adm_rel_drift": 0.0022347855481373437,
+        "readout_integral": -0.02461638365012912,
+        "horizon_formed": 0,
+        "clamp_activations": 0
       },
       {
         "N": 800,
         "dr": 0.0225,
-        "max_compactness": 0.2787810998893714,
-        "min_lapse": 0.46606531828613057,
+        "max_compactness": 0.27879533639768994,
+        "min_lapse": 0.4660428874719593,
         "initial_adm_mass": 0.0927849225099305,
-        "final_adm_mass": 0.09277370801610016,
-        "max_adm_rel_drift": 0.0005493855083368261,
-        "readout_integral": -0.024713044487517495,
-        "horizon_formed": 0
+        "final_adm_mass": 0.09277755151440428,
+        "max_adm_rel_drift": 0.0005634169587264943,
+        "readout_integral": -0.024543189168072372,
+        "horizon_formed": 0,
+        "clamp_activations": 0
       },
       {
         "N": 1600,
         "dr": 0.01125,
-        "max_compactness": 0.279349809412885,
-        "min_lapse": 0.46572337851201806,
+        "max_compactness": 0.27935155615077256,
+        "min_lapse": 0.4657205888823297,
         "initial_adm_mass": 0.09282045530036945,
-        "final_adm_mass": 0.09281827104121144,
-        "max_adm_rel_drift": 0.0001392264175260986,
-        "readout_integral": -0.024540383314011795,
-        "horizon_formed": 0
+        "final_adm_mass": 0.09281874931168184,
+        "max_adm_rel_drift": 0.00014096371451178836,
+        "readout_integral": -0.02452329155214632,
+        "horizon_formed": 0,
+        "clamp_activations": 0
       }
     ],
-    "richardson_order_max_compactness": 2.2248232744389855,
-    "richardson_order_adm_mass": 1.996900654494735
+    "richardson_order_max_compactness": 2.200319220130623,
+    "richardson_order_final_adm_mass": 2.043851082977516,
+    "richardson_order_readout_integral": 1.8791393099121478,
+    "richardson_order_initial_adm_mass": 1.996900654494735
   },
-  "choptuik_critical_collapse": {
+  "flat_space_energy_conservation": {
+    "N": 600,
+    "r_max": 18.0,
+    "t_end": 9.0,
+    "cfl": 0.2,
+    "ko_eps": 0.0,
+    "initial_discrete_energy": 0.09449780615626155,
+    "final_discrete_energy": 0.09449780595072783,
+    "max_rel_energy_drift": 2.175010441063898e-09
+  },
+  "collapsing_run_mass_drift_convergence": {
+    "cycle": 10,
+    "U_n": 0.027152900397563424,
+    "bits": [
+      1,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "runs": [
+      {
+        "label": "N600_rmax12.75",
+        "N": 600,
+        "r_max": 12.75,
+        "dr": 0.02125,
+        "horizon_formed": 1,
+        "horizon_time": 6.939187499999988,
+        "initial_adm_mass": 0.20929604785817052,
+        "final_adm_mass": 0.198445678550516,
+        "max_adm_rel_drift": 0.051842208291516645,
+        "clamp_activations": 0
+      },
+      {
+        "label": "N1200_rmax25.50_same_dr",
+        "N": 1200,
+        "r_max": 25.5,
+        "dr": 0.02125,
+        "horizon_formed": 1,
+        "horizon_time": 6.939187499999988,
+        "initial_adm_mass": 0.2092960493045182,
+        "final_adm_mass": 0.19844568409794186,
+        "max_adm_rel_drift": 0.051842188338631516,
+        "clamp_activations": 0
+      },
+      {
+        "label": "N1200_rmax12.75",
+        "N": 1200,
+        "r_max": 12.75,
+        "dr": 0.010625,
+        "horizon_formed": 1,
+        "horizon_time": 6.660281249999988,
+        "initial_adm_mass": 0.20962542205369636,
+        "final_adm_mass": 0.2069583418117705,
+        "max_adm_rel_drift": 0.012723076312961096,
+        "clamp_activations": 0
+      },
+      {
+        "label": "N2400_rmax12.75",
+        "N": 2400,
+        "r_max": 12.75,
+        "dr": 0.0053125,
+        "horizon_formed": 1,
+        "horizon_time": 6.494796875000584,
+        "initial_adm_mass": 0.20970790998641334,
+        "final_adm_mass": 0.20897374896667106,
+        "max_adm_rel_drift": 0.003500874238791658,
+        "clamp_activations": 0
+      }
+    ],
+    "rmax_doubling_drift_diff": 1.9952885128848852e-08,
+    "refinement_ratio_600_to_2400": 14.808360642343498
+  },
+  "critical_collapse_consistency": {
     "r0": 5.0,
     "sigma": 0.6,
-    "N": 600,
-    "U_star_M1": 0.06828189849853514,
-    "U_star_M3": 0.039422645568847656,
-    "U_star_M5": 0.030536537170410154,
-    "ratio_M1_to_M3": 1.7320475963310915,
+    "ko_eps": 0.01,
+    "bisection_halfwidth": 1.1444091796430911e-07,
+    "U_star_M1_N600": 0.06829792022705078,
+    "U_star_M1_N1200": 0.06800106048583987,
+    "N600_vs_N1200_rel_diff": 0.004365516347685856,
+    "U_star_M3_N600": 0.039431800842285154,
+    "U_star_M5_N600": 0.030543861389160154,
+    "ratio_M1_to_M3": 1.732051764519228,
     "expected_sqrt3": 1.7320508075688772,
-    "ratio_M1_to_M5": 2.236072090213954,
+    "ratio_M1_to_M5": 2.236060442943515,
     "expected_sqrt5": 2.23606797749979,
     "threshold_sensitivity_U_star_M1": {
-      "0.80": 0.06828121185302732,
-      "0.85": 0.06828189849853514,
-      "0.90": 0.06828189849853514,
-      "0.93": 0.06828189849853514
-    }
+      "0.80": 0.06829723358154297,
+      "0.85": 0.06829792022705078,
+      "0.90": 0.06829792022705078,
+      "0.93": 0.06829792022705078
+    },
+    "note": "M-channel sqrt(M) scaling is an algebraic consistency check of universal stress-energy summation S = sum_m (Phi_m^2 + Pi_m^2)."
   },
-  "wave_packet_gates": {
+  "linear_superposition_readout_check": {
     "U_gate": 0.005,
-    "I_ref": 0.0014827896338328384,
-    "all_gates_exact": true,
+    "I_ref": 0.0014766753490141889,
+    "all_readouts_exact": true,
+    "note": "Co-located weak-field linear spherical wave superposition plus origin sign-inversion and classical threshold readout (not a nonlinear wave collision).",
     "truth_table": [
       {
         "a": 0,
         "b": 0,
-        "not_a": 1,
-        "reflected_norm": 2.002588930506387,
-        "nand_out": 1,
-        "xor_out": 0,
-        "max_compactness": 0.009391073657877613
+        "sign_inverted_a": 1,
+        "reflected_norm": 2.0026052152487055,
+        "classical_threshold_nand": 1,
+        "classical_threshold_xor": 0,
+        "max_compactness": 0.009391935742474988
       },
       {
         "a": 0,
         "b": 1,
-        "not_a": 1,
-        "reflected_norm": 1.1496872757450908e-17,
-        "nand_out": 1,
-        "xor_out": 1,
+        "sign_inverted_a": 1,
+        "reflected_norm": 1.1645532188779367e-17,
+        "classical_threshold_nand": 1,
+        "classical_threshold_xor": 1,
         "max_compactness": 0.0
       },
       {
         "a": 1,
         "b": 0,
-        "not_a": 0,
-        "reflected_norm": -1.1496872757450908e-17,
-        "nand_out": 1,
-        "xor_out": 1,
+        "sign_inverted_a": 0,
+        "reflected_norm": -1.1645532188779367e-17,
+        "classical_threshold_nand": 1,
+        "classical_threshold_xor": 1,
         "max_compactness": 0.0
       },
       {
         "a": 1,
         "b": 1,
-        "not_a": 0,
-        "reflected_norm": -2.002588930506387,
-        "nand_out": 0,
-        "xor_out": 0,
-        "max_compactness": 0.009391073657877613
+        "sign_inverted_a": 0,
+        "reflected_norm": -2.0026052152487055,
+        "classical_threshold_nand": 0,
+        "classical_threshold_xor": 0,
+        "max_compactness": 0.009391935742474988
       }
     ]
   },
-  "runtime_sec": 20.041944980621338
+  "runtime_sec": 34.30143880844116
 }
