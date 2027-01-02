@@ -1,0 +1,11 @@
+{
+  "eligible_plasma_shots": 923,
+  "requested_shots": 240,
+  "downloaded_shots": 240,
+  "failed_shots": 0,
+  "bin_us": 50,
+  "elapsed_s": 332.19,
+  "npz_bytes": 8587417,
+  "min_shot": 54656,
+  "max_shot": 55791
+}

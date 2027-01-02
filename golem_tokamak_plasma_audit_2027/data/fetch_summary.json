@@ -1,0 +1,26 @@
+{
+  "start_shot": 54649,
+  "end_shot": 55791,
+  "total_queried": 1143,
+  "status_counts": {
+    "ok": 1130,
+    "404": 13,
+    "err": 0
+  },
+  "rows_saved": 1130,
+  "elapsed_s": 60.35,
+  "mode_counts": {
+    "real": 1130
+  },
+  "gas_counts": {
+    "H": 1027,
+    "D": 54,
+    "He": 37,
+    "n/a": 12
+  },
+  "b_plasma_counts": {
+    "1.0": 1023,
+    "0.0": 91,
+    "NaN": 16
+  }
+}

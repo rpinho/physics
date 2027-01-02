@@ -1,0 +1,276 @@
+{
+  "horizon_1ms": {
+    "horizon_ms": 1.0,
+    "waveform_qc": {
+      "total_waveforms": 240,
+      "right_censored_excluded": 97,
+      "no_valid_onset_or_peak": 0,
+      "too_short_for_horizon": 16,
+      "included_shots": 127
+    },
+    "n_shots_total": 127,
+    "n_sessions_total": 40,
+    "n_frames_total": 9957,
+    "pos_rate_total": 0.1039469719795119,
+    "chrono_split": {
+      "n_train_sessions": 28,
+      "n_test_sessions": 12,
+      "n_train_shots": 91,
+      "n_test_shots": 36,
+      "n_train_frames": 7439,
+      "n_test_frames": 2518,
+      "clock_only_auc": 0.7158359527016914,
+      "clock_only_ap": 0.23885009492083534,
+      "cap_clock_auc": 0.8227324139697588,
+      "cap_clock_ap": 0.45373201217401027,
+      "slow_magnetics_auc": 0.9532309657946755,
+      "slow_magnetics_ap": 0.7194641767891186,
+      "physics_plus_hf_auc": 0.9596933603062694,
+      "physics_plus_hf_ap": 0.7318312197979576,
+      "physics_logreg_auc": 0.9525736162096853,
+      "bootstrap_phys_vs_clock": {
+        "n_sessions_resampled": 12,
+        "auc_a_point": 0.7158359527016914,
+        "auc_a_ci95": [
+          0.6250087753620491,
+          0.8775044800458359
+        ],
+        "auc_b_point": 0.9596933603062694,
+        "auc_b_ci95": [
+          0.9263708149279978,
+          0.9796631474459
+        ],
+        "delta_point": 0.24385740760457797,
+        "delta_ci95": [
+          0.08159083857415592,
+          0.34200032515175727
+        ],
+        "p_value_two_sided": 0.0004997501249375312
+      },
+      "bootstrap_phys_vs_cap_clock": {
+        "n_sessions_resampled": 12,
+        "auc_a_point": 0.8227324139697588,
+        "auc_a_ci95": [
+          0.7362496329446814,
+          0.9290340811571262
+        ],
+        "auc_b_point": 0.9596933603062694,
+        "auc_b_ci95": [
+          0.9263708149279978,
+          0.9796631474459
+        ],
+        "delta_point": 0.13696094633651057,
+        "delta_ci95": [
+          0.030282500104909935,
+          0.22426457365899066
+        ],
+        "p_value_two_sided": 0.0024987506246876563
+      },
+      "bootstrap_hf_vs_slow": {
+        "n_sessions_resampled": 12,
+        "auc_a_point": 0.9532309657946755,
+        "auc_a_ci95": [
+          0.9302415786101812,
+          0.9732894041092459
+        ],
+        "auc_b_point": 0.9596933603062694,
+        "auc_b_ci95": [
+          0.9263708149279978,
+          0.9796631474459
+        ],
+        "delta_point": 0.006462394511593916,
+        "delta_ci95": [
+          -0.004754611593022253,
+          0.01782550543877327
+        ],
+        "p_value_two_sided": 0.5302348825587206
+      }
+    },
+    "group_cv_5fold": {
+      "clock_only_auc": 0.7371530721973691,
+      "cap_clock_auc": 0.8303849681674892,
+      "slow_magnetics_auc": 0.9591469601820176,
+      "physics_plus_hf_auc": 0.9688170261428354,
+      "physics_plus_hf_ap": 0.795822329164334,
+      "bootstrap_phys_vs_cap_clock": {
+        "n_sessions_resampled": 40,
+        "auc_a_point": 0.8303849681674892,
+        "auc_a_ci95": [
+          0.7799240467752511,
+          0.8770704851020072
+        ],
+        "auc_b_point": 0.9688170261428354,
+        "auc_b_ci95": [
+          0.9567269107647604,
+          0.97892791392016
+        ],
+        "delta_point": 0.1384320579753462,
+        "delta_ci95": [
+          0.09418599377162544,
+          0.18683775076622408
+        ],
+        "p_value_two_sided": 0.0004997501249375312
+      }
+    },
+    "strict_shot_alarm_5pct_far": {
+      "actionable_window_ms": [
+        1.0,
+        3.0
+      ],
+      "threshold_train_calibrated": 0.39919097524885233,
+      "target_train_frame_far": 0.05,
+      "achieved_test_frame_far": 0.02020655590480467,
+      "n_test_shots": 36,
+      "timely_shots": 27,
+      "timely_rate": 0.75,
+      "premature_shots": 3,
+      "premature_rate": 0.08333333333333333,
+      "late_shots": 5,
+      "late_rate": 0.1388888888888889,
+      "missed_shots": 1,
+      "missed_rate": 0.027777777777777776,
+      "median_timely_lead_ms": 1.8500003814697266,
+      "iqr_timely_lead_ms": [
+        1.3249988555908203,
+        2.350006103515625
+      ]
+    }
+  },
+  "horizon_2ms": {
+    "horizon_ms": 2.0,
+    "waveform_qc": {
+      "total_waveforms": 240,
+      "right_censored_excluded": 97,
+      "no_valid_onset_or_peak": 0,
+      "too_short_for_horizon": 21,
+      "included_shots": 122
+    },
+    "n_shots_total": 122,
+    "n_sessions_total": 37,
+    "n_frames_total": 9410,
+    "pos_rate_total": 0.10573857598299681,
+    "chrono_split": {
+      "n_train_sessions": 25,
+      "n_test_sessions": 12,
+      "n_train_shots": 79,
+      "n_test_shots": 43,
+      "n_train_frames": 6596,
+      "n_test_frames": 2814,
+      "clock_only_auc": 0.7432635281391602,
+      "clock_only_ap": 0.24699267029555522,
+      "cap_clock_auc": 0.8221731466306251,
+      "cap_clock_ap": 0.36078492703765097,
+      "slow_magnetics_auc": 0.9182710335506495,
+      "slow_magnetics_ap": 0.5582030594611589,
+      "physics_plus_hf_auc": 0.9161747750420828,
+      "physics_plus_hf_ap": 0.5211457402804031,
+      "physics_logreg_auc": 0.932127716988163,
+      "bootstrap_phys_vs_clock": {
+        "n_sessions_resampled": 12,
+        "auc_a_point": 0.7432635281391602,
+        "auc_a_ci95": [
+          0.6477426494424098,
+          0.8988312705059156
+        ],
+        "auc_b_point": 0.9161747750420828,
+        "auc_b_ci95": [
+          0.8510513231796026,
+          0.9573501953603689
+        ],
+        "delta_point": 0.1729112469029226,
+        "delta_ci95": [
+          -0.03508039652748105,
+          0.299979180339029
+        ],
+        "p_value_two_sided": 0.13343328335832083
+      },
+      "bootstrap_phys_vs_cap_clock": {
+        "n_sessions_resampled": 12,
+        "auc_a_point": 0.8221731466306251,
+        "auc_a_ci95": [
+          0.7638246722422537,
+          0.9252006532163535
+        ],
+        "auc_b_point": 0.9161747750420828,
+        "auc_b_ci95": [
+          0.8510513231796026,
+          0.9573501953603689
+        ],
+        "delta_point": 0.09400162841145765,
+        "delta_ci95": [
+          -0.06666279441014758,
+          0.18375272160707026
+        ],
+        "p_value_two_sided": 0.28535732133933034
+      },
+      "bootstrap_hf_vs_slow": {
+        "n_sessions_resampled": 12,
+        "auc_a_point": 0.9182710335506495,
+        "auc_a_ci95": [
+          0.8770516927034422,
+          0.9458249035389893
+        ],
+        "auc_b_point": 0.9161747750420828,
+        "auc_b_ci95": [
+          0.8510513231796026,
+          0.9573501953603689
+        ],
+        "delta_point": -0.0020962585085667618,
+        "delta_ci95": [
+          -0.033532755193712835,
+          0.017391241182799673
+        ],
+        "p_value_two_sided": 0.9030484757621189
+      }
+    },
+    "group_cv_5fold": {
+      "clock_only_auc": 0.7411685283219425,
+      "cap_clock_auc": 0.8614475228190867,
+      "slow_magnetics_auc": 0.9501615027006691,
+      "physics_plus_hf_auc": 0.9549720079900392,
+      "physics_plus_hf_ap": 0.6859736837480853,
+      "bootstrap_phys_vs_cap_clock": {
+        "n_sessions_resampled": 37,
+        "auc_a_point": 0.8614475228190867,
+        "auc_a_ci95": [
+          0.8168687118429632,
+          0.9042760063019079
+        ],
+        "auc_b_point": 0.9549720079900392,
+        "auc_b_ci95": [
+          0.9361354291819105,
+          0.9712581853693324
+        ],
+        "delta_point": 0.09352448517095258,
+        "delta_ci95": [
+          0.05817984408879636,
+          0.12900705582533584
+        ],
+        "p_value_two_sided": 0.0004997501249375312
+      }
+    },
+    "strict_shot_alarm_5pct_far": {
+      "actionable_window_ms": [
+        2.0,
+        4.0
+      ],
+      "threshold_train_calibrated": 0.3675627116558532,
+      "target_train_frame_far": 0.05,
+      "achieved_test_frame_far": 0.03810295905958654,
+      "n_test_shots": 43,
+      "timely_shots": 17,
+      "timely_rate": 0.3953488372093023,
+      "premature_shots": 15,
+      "premature_rate": 0.3488372093023256,
+      "late_shots": 9,
+      "late_rate": 0.20930232558139536,
+      "missed_shots": 2,
+      "missed_rate": 0.046511627906976744,
+      "median_timely_lead_ms": 2.8999996185302734,
+      "iqr_timely_lead_ms": [
+        2.1499996185302734,
+        3.200040817260742
+      ]
+    }
+  }
+}
